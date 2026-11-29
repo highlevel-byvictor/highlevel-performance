@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<link rel="stylesheet" href="file://{{ root }}/assets/fonts.css">
+<style>
+@page{size:148mm 105mm;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Manrope",Arial,sans-serif;color:#0B1630;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pg{width:148mm;height:105mm;position:relative;overflow:hidden;page-break-after:always;background:#fff}
+/* Vorderseite */
+.f{display:grid;grid-template-columns:1fr 50mm;height:100%}
+.f .l{padding:10mm 6mm 8mm 10mm;display:flex;flex-direction:column;justify-content:space-between}
+.f small{font-family:"Poppins";font-weight:700;font-size:7pt;letter-spacing:.18em;color:#1877F2;text-transform:uppercase}
+.f h1{font-family:"Poppins";font-weight:800;font-size:19pt;line-height:1.1;margin-top:2mm}
+.f p{font-size:9pt;line-height:1.45;color:#33405A;margin-top:2mm}
+.f .brand{font-family:"Poppins";font-weight:800;font-size:9pt;letter-spacing:.04em}.f .brand span{color:#1877F2}
+.f .r{background:linear-gradient(160deg,#EEF3FB,#DCE6F7);display:flex;align-items:center;justify-content:center}
+.ph{width:36mm;height:74mm;border-radius:5mm;background:#0B1630;padding:1.4mm;box-shadow:0 3mm 8mm -2mm rgba(10,26,58,.45)}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:4mm}
+/* Rückseite */
+.b{display:grid;grid-template-columns:1fr 62mm;height:100%;padding:9mm 9mm 8mm 10mm;gap:6mm}
+.b .t p{font-size:8.8pt;line-height:1.5;margin-bottom:2mm}
+.b .sig{font-family:"Mr Dafoe";font-size:20pt;color:#0A2A66;line-height:1}
+.b .qr{display:flex;gap:3mm;margin-top:3mm}.b .qr div{text-align:center;font-size:6pt;color:#56627A}.b .qr img{width:22mm;height:22mm;display:block;margin-bottom:1mm}
+.b .adr{border-left:.3mm solid #C9D2E2;padding-left:5mm;display:flex;flex-direction:column;justify-content:center;font-size:10pt;line-height:1.45}
+.b .adr small{font-size:6pt;color:#56627A;margin-bottom:3mm}
+.stamp{position:absolute;right:9mm;top:8mm;width:20mm;height:24mm;border:.3mm dashed #C9D2E2;font-size:6pt;color:#9AA5B8;display:flex;align-items:center;justify-content:center;text-align:center}
+</style></head><body>
+{% for k in karten %}
+<div class="pg"><div class="f"><div class="l"><div><small>Noch online für {{ k.kurz }}</small><h1>Ihr Website-Entwurf wartet noch auf Sie.</h1><p>Vor zehn Tagen habe ich Ihnen einen Brief mit Ihrem neuen Auftritt geschickt. Der Entwurf ist noch online, kostenlos und unverbindlich.</p></div><div class="brand">HIGH LEVEL <span>PERFORMANCE</span> · by Victor</div></div><div class="r"><div class="ph"><img src="file://{{ k.shot_mobile }}"></div></div></div></div>
+<div class="pg"><div class="stamp">Briefmarke /<br>Frankier-<br>vermerk</div><div class="b"><div class="t"><p>{{ k.anrede }}</p><p>{{ k.text }}</p><p>Mit freundlichen Grüßen</p><div class="sig">Viktor Fehl</div><div class="qr"><div><img src="file://{{ k.qr }}">Entwurf ansehen</div><div><img src="file://{{ k.qr_form }}">Rückruf anfordern</div>{% if k.qr_wa %}<div><img src="file://{{ k.qr_wa }}">Per WhatsApp</div>{% endif %}</div></div>
+<div class="adr"><small>High Level Performance · Koppelstraße 28 · 49593 Bersenbrück</small>{% for z in k.anschrift %}{{ z }}<br>{% endfor %}</div></div></div>
+{% endfor %}
+</body></html>

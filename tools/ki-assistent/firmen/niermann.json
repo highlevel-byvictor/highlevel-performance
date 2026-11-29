@@ -1,0 +1,28 @@
+{
+ "id": "niermann",
+ "firma": "Niermann GmbH",
+ "assistent": "Bernd",
+ "branche": "Zimmerei und Holzbau",
+ "ort": "Werlte",
+ "telefon": "05951 22 96",
+ "inhaber_handy": "BEI ONBOARDING EINTRAGEN",
+ "domains": ["holz-niermann.de", "highlevel-performance.de"],
+ "daten": {
+  "adresse": "Sögeler Str. 10, 49757 Werlte",
+  "buerozeiten": "Mo bis Fr 8 bis 13 und 14 bis 17 Uhr, weitere Termine nach Vereinbarung",
+  "geschichte": "Seit 1906 in Werlte (Drechslerei, später Sägewerk). 2011 gründete Zimmerer- und Dachdeckermeister Andreas Niermann die Niermann GmbH mit Schwerpunkt Holzrahmenbau.",
+  "guetezeichen": "RAL-Gütezeichen Holzhausbau",
+  "leistungen": {
+   "Holzrahmenbau": "Vom Ausbauhaus bis zum schlüsselfertigen Haus inkl. Fliesen und Innentüren. Alle Häuser Energiesparhäuser, KfW-Anforderungen erfüllt.",
+   "Dachstühle": "Nach Wunsch des Kunden.",
+   "Umbau, Anbau, Ausbau": "Begleitung von der Planung bis zur Fertigstellung, kurze Bauzeit durch Vorfertigung.",
+   "Modular Building": "Modulgebäude in Holzrahmenbauweise zum Fixpreis mit Termintreue, z. B. Wohnhaus, Büro, Sozialraum.",
+   "Dachdeckerarbeiten": "Eindeckung, Klempnerarbeiten, Dachfenster, Solarkollektoren als Indach- oder Aufdachlösung.",
+   "Trockenbau": "Für Holzrahmenbau und Massivbau, Materialien von SIGA.",
+   "Carports und Terrassen": "Individuell, als fertig abgebundener Bausatz mit Zubehör oder komplett montiert."
+  },
+  "einzugsgebiet": "BEI ONBOARDING VOM KUNDEN BESTÄTIGEN LASSEN",
+  "preisspannen": "keine freigegeben",
+  "karriere": "Zimmerer gesucht, Ausbildung zum Zimmerer möglich"
+ }
+}
