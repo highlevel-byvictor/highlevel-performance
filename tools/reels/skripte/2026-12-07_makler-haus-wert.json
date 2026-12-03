@@ -1,0 +1,56 @@
+{
+ "id": "2026-12-07_makler-haus-wert",
+ "stufe": "TOFU",
+ "branche": "Immobilienmakler",
+ "quelle": "eigene Idee, Plan Woche 1 (Neuausrichtung 03.12.2026)",
+ "hook_overlay": "Was ist mein Haus wert?\nWo landet der Eigentümer?",
+ "segments": [
+  {
+   "text": "Ein Eigentümer googelt: Was ist mein Haus wert?",
+   "keywords": [
+    "wert"
+   ],
+   "query": "man laptop home|laptop search"
+  },
+  {
+   "text": "Landet er bei dir? Oder irgendwo anders?",
+   "keywords": [
+    "dir"
+   ],
+   "query": "computer screen|monitor office"
+  },
+  {
+   "text": "Deine Website kann genau diese Frage beantworten.",
+   "keywords": [
+    "Website"
+   ],
+   "query": "house exterior|residential house"
+  },
+  {
+   "text": "Mit einer eigenen Seite für die Bewertung, deiner Region und einem kurzen Formular.",
+   "keywords": [
+    "Bewertung"
+   ],
+   "query": "neighborhood houses|street houses"
+  },
+  {
+   "text": "Dann fragt er dich. Nicht irgendwen.",
+   "keywords": [
+    "dich"
+   ],
+   "query": "id:318026|handshake"
+  },
+  {
+   "text": "Schreib mir CHECK als Nachricht, dann bekommst du den kostenlosen Guide.",
+   "keywords": [
+    "CHECK"
+   ],
+   "query": "smartphone message|phone typing"
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir CHECK",
+  "sub": "Kostenloser Sichtbarkeits-Guide",
+  "button": "Nachricht schreiben"
+ }
+}

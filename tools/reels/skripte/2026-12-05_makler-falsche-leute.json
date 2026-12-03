@@ -1,0 +1,56 @@
+{
+ "id": "2026-12-05_makler-falsche-leute",
+ "stufe": "TOFU",
+ "branche": "Immobilienmakler",
+ "quelle": "eigene Idee, Plan Woche 1 (Neuausrichtung 03.12.2026)",
+ "hook_overlay": "Makler: Deine Website\nspricht die Falschen an.",
+ "segments": [
+  {
+   "text": "Makler, deine Website spricht die falschen Leute an.",
+   "keywords": [
+    "Makler"
+   ],
+   "query": "id:125777|house keys"
+  },
+  {
+   "text": "Käufer finden deine Objekte sowieso. Auf den Portalen.",
+   "keywords": [
+    "Portalen"
+   ],
+   "query": "smartphone scrolling|phone browsing"
+  },
+  {
+   "text": "Wer dich wirklich sucht, ist der Eigentümer, der verkaufen will.",
+   "keywords": [
+    "Eigentümer"
+   ],
+   "query": "house for sale|family house"
+  },
+  {
+   "text": "Und der fragt sich nur eins: Warum soll ich mein Haus gerade dir geben?",
+   "keywords": [
+    "dir"
+   ],
+   "query": "couple house|man thinking"
+  },
+  {
+   "text": "Zeig ihm, wie du verkaufst. Und gib ihm einen Button für die Bewertungsanfrage.",
+   "keywords": [
+    "Bewertungsanfrage"
+   ],
+   "query": "id:211204|handshake"
+  },
+  {
+   "text": "Schreib mir CHECK als Nachricht, dann schick ich dir den kostenlosen Guide.",
+   "keywords": [
+    "CHECK"
+   ],
+   "query": "smartphone message|phone typing"
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir CHECK",
+  "sub": "Kostenloser Sichtbarkeits-Guide",
+  "button": "Nachricht schreiben"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "id": "2026-12-08_fahrschule-anmeldung",
+ "stufe": "TOFU",
+ "branche": "Fahrschulen",
+ "quelle": "eigene Idee, Plan Woche 1 (Neuausrichtung 03.12.2026)",
+ "hook_overlay": "Fahrschulen: Dein nächster\nFahrschüler ruft nicht an.",
+ "segments": [
+  {
+   "text": "Fahrschulen, hört zu: Euer nächster Fahrschüler ruft nicht an.",
+   "keywords": [
+    "Fahrschüler"
+   ],
+   "query": "driving car|steering wheel"
+  },
+  {
+   "text": "Er schaut auf dem Handy, wann Theorie ist und wie er sich anmeldet.",
+   "keywords": [
+    "anmeldet"
+   ],
+   "query": "id:9490|young man phone"
+  },
+  {
+   "text": "Findet er das nicht sofort, ist er bei der nächsten Fahrschule.",
+   "keywords": [
+    "nächsten"
+   ],
+   "query": "car driving road|driving car"
+  },
+  {
+   "text": "Also: Termine sichtbar, Anmeldung online, und eine Antwort auch am Wochenende.",
+   "keywords": [
+    "online"
+   ],
+   "query": "driving lesson|car interior"
+  },
+  {
+   "text": "So füllt deine Website deine Kurse.",
+   "keywords": [
+    "Kurse"
+   ],
+   "query": "classroom|students class"
+  },
+  {
+   "text": "Schreib mir CHECK als Nachricht und hol dir den kostenlosen Guide.",
+   "keywords": [
+    "CHECK"
+   ],
+   "query": "smartphone message|phone typing"
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir CHECK",
+  "sub": "Kostenloser Sichtbarkeits-Guide",
+  "button": "Nachricht schreiben"
+ }
+}

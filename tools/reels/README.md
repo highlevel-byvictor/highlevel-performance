@@ -6,3 +6,9 @@
 - Skripte: `skripte/*.json` (Woche 1 ab 23.11.2026). Quelle = Gewinner-Video aus der Datenbank (Projekt-Doc „claude/hlp-social-playbook.md“).
 - Test ohne Stimme: `HLP_FAKE_TTS=1 python3 reel.py ...`
 - Videos für Metricool: Branch `tiktok-uploads`, Ordner `hlp/` → `https://raw.githubusercontent.com/highlevel-byvictor/highlevel-performance/tiktok-uploads/hlp/<datei>.mp4`
+
+## Stand 03.12.2026 (Neuausrichtung Websites, die verkaufen)
+- Untertitel einzeilig, groß, Schlüsselwörter Blau #1877F2 (statt Gelb). HLP-Logo (assets/hlp_logo_dunkel.png, unverändert) klein im ersten Frame und auf der Abschlusskarte.
+- Tempo: `--speed 1.0 --tempo 1.18` (ca. 1,18x).
+- Segment mit `"clip": "../clips/<datei>.mp4", "start": <s>` nutzt eine eigene Bildschirmaufnahme statt Pixabay (clips/hlp-website-business-scroll.mp4 = Scroll durch /website-business/).
+- Query `id:<pixabay-id>|fallback` pinnt einen geprüften Pixabay-Clip.

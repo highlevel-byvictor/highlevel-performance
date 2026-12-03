@@ -1,0 +1,56 @@
+{
+ "id": "2026-12-06_kuechenstudio-sofa",
+ "stufe": "TOFU",
+ "branche": "Küchenstudios",
+ "quelle": "eigene Idee, Plan Woche 1 (Neuausrichtung 03.12.2026)",
+ "hook_overlay": "Deine Kunden planen ihre\nKüche abends auf dem Sofa.",
+ "segments": [
+  {
+   "text": "Deine Kunden planen ihre neue Küche abends auf dem Sofa. Am Handy.",
+   "keywords": [
+    "Handy"
+   ],
+   "query": "couple sofa smartphone|woman phone sofa"
+  },
+  {
+   "text": "Dein Studio hat da längst zu.",
+   "keywords": [
+    "zu"
+   ],
+   "query": "kitchen showroom|modern kitchen"
+  },
+  {
+   "text": "Zeigt deine Website dann nur Öffnungszeiten, planen sie woanders weiter.",
+   "keywords": [
+    "woanders"
+   ],
+   "query": "modern kitchen|kitchen interior"
+  },
+  {
+   "text": "Zeig echte Küchen, die du gebaut hast.",
+   "keywords": [
+    "echte"
+   ],
+   "query": "kitchen design|luxury kitchen"
+  },
+  {
+   "text": "Und lass sie direkt einen Beratungstermin anfragen. Auch um elf Uhr abends.",
+   "keywords": [
+    "Beratungstermin"
+   ],
+   "query": "smartphone night|phone night"
+  },
+  {
+   "text": "Schreib mir CHECK als Nachricht und hol dir den kostenlosen Guide.",
+   "keywords": [
+    "CHECK"
+   ],
+   "query": "smartphone message|phone typing"
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir CHECK",
+  "sub": "Kostenloser Sichtbarkeits-Guide",
+  "button": "Nachricht schreiben"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "id": "2026-12-09_zimmerei-generationen",
+ "stufe": "TOFU",
+ "branche": "Zimmereien",
+ "quelle": "eigene Idee, Plan Woche 1 (Neuausrichtung 03.12.2026)",
+ "hook_overlay": "Zimmerei: Deine Dachstühle\nhalten Generationen.",
+ "segments": [
+  {
+   "text": "Deine Dachstühle halten Generationen.",
+   "keywords": [
+    "Generationen"
+   ],
+   "query": "roof construction|carpenter|wood beams"
+  },
+  {
+   "text": "Deine Website sieht aus, als hätte sie seit Jahren keiner angefasst.",
+   "keywords": [
+    "Jahren"
+   ],
+   "query": "computer screen|old computer"
+  },
+  {
+   "text": "Dabei kann man kaum etwas so schön zeigen wie Holzbau.",
+   "keywords": [
+    "Holzbau"
+   ],
+   "query": "wooden house construction|carpenter wood"
+  },
+  {
+   "text": "Zeig deine Projekte, dein Team und was du am liebsten baust.",
+   "keywords": [
+    "Projekte"
+   ],
+   "query": "carpenter|woodworking"
+  },
+  {
+   "text": "Dann rufen die Bauherren an, die genau das wollen.",
+   "keywords": [
+    "Bauherren"
+   ],
+   "query": "house construction|construction site"
+  },
+  {
+   "text": "Schreib mir CHECK als Nachricht und hol dir den kostenlosen Guide.",
+   "keywords": [
+    "CHECK"
+   ],
+   "query": "smartphone message|phone typing"
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir CHECK",
+  "sub": "Kostenloser Sichtbarkeits-Guide",
+  "button": "Nachricht schreiben"
+ }
+}

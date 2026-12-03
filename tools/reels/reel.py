@@ -29,6 +29,27 @@ FONT_DIRS = ["/usr/share/fonts/truetype/google-fonts", os.path.join(os.path.dirn
 BLUE = (24, 119, 242)
 YELLOW = (255, 214, 0)
 NAVY = (11, 22, 48)
+LOGO = os.path.join(os.path.dirname(__file__), "assets", "hlp_logo_dunkel.png")
+
+
+def paste_logo(img, width, cx, top, backdrop=True):
+    """HLP-Logo (unveraendert) klein einsetzen; auf Video mit dezenter dunkler Unterlage."""
+    if not os.path.exists(LOGO):
+        return
+    lg = Image.open(LOGO).convert("RGBA")
+    lg = lg.crop(lg.getbbox())
+    h = int(lg.height * width / lg.width)
+    lg = lg.resize((int(width), h), Image.LANCZOS)
+    x = int(cx - width / 2)
+    if backdrop:
+        pad = int(width * 0.07)
+        bd = Image.new("RGBA", img.size, (0, 0, 0, 0))
+        ImageDraw.Draw(bd).rounded_rectangle([x - pad, top - pad, x + width + pad, top + h + pad], radius=pad, fill=(8, 14, 30, 170))
+        img.alpha_composite(bd) if img.mode == "RGBA" else img.paste(bd, (0, 0), bd)
+    if img.mode == "RGBA":
+        img.alpha_composite(lg, (x, top))
+    else:
+        img.paste(lg, (x, top), lg)
 
 
 def font(size, name="Poppins-Bold.ttf"):
@@ -141,10 +162,14 @@ def trim_silence(src, dst):
 def pixabay_video(query, k, cache, used, min_dur):
     """Echtes Footage (video_type=film), Tags muessen zum Suchbegriff passen. Mehrere Begriffe mit | moeglich."""
     for q0 in [x.strip() for x in query.split("|") if x.strip()]:
-        q = urllib.parse.quote(q0)
-        url = f"https://pixabay.com/api/videos/?key={k['PIXABAY_KEY']}&q={q}&per_page=40&safesearch=true&video_type=film&order=popular"
-        data = http_json(url)
-        words = [w.lower() for w in q0.split() if len(w) > 2]
+        if q0.startswith("id:"):  # bewusst ausgewaehlter Clip
+            data = http_json(f"https://pixabay.com/api/videos/?key={k['PIXABAY_KEY']}&id={q0[3:]}")
+            words = []
+        else:
+            q = urllib.parse.quote(q0)
+            url = f"https://pixabay.com/api/videos/?key={k['PIXABAY_KEY']}&q={q}&per_page=40&safesearch=true&video_type=film&order=popular"
+            data = http_json(url)
+            words = [w.lower() for w in q0.split() if len(w) > 2]
         def ok(h):
             tags = h.get("tags", "").lower()
             return sum(w in tags for w in words) >= (len(words) if len(words) <= 2 else len(words) - 1)
@@ -181,18 +206,21 @@ def wrap(draw, text, fnt, maxw):
 def caption_png(words, keywords, W, H, path, y_frac):
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    size = int(W * 0.075)
+    size = int(W * 0.088)
     f = font(size)
     text = " ".join(w.upper() for w in words)
-    lines = wrap(d, text, f, W * 0.84)
+    while d.textlength(text, font=f) > W * 0.9 and size > 40:
+        size -= 4
+        f = font(size)
+    lines = [text]
     lh = int(size * 1.18)
     y = int(H * y_frac) - lh * len(lines) // 2
     kw = {re.sub(r"\W", "", x).upper() for x in keywords}
     for line in lines:
         x = (W - d.textlength(line, font=f)) / 2
         for tok in line.split(" "):
-            col = YELLOW if re.sub(r"\W", "", tok) in kw else (255, 255, 255)
-            d.text((x, y), tok, font=f, fill=col, stroke_width=max(4, size // 11), stroke_fill=(0, 0, 0))
+            col = BLUE if re.sub(r"\W", "", tok) in kw else (255, 255, 255)
+            d.text((x, y), tok, font=f, fill=col, stroke_width=max(5, size // 9), stroke_fill=(0, 0, 0) if col != BLUE else (255, 255, 255))
             x += d.textlength(tok + " ", font=f)
         y += lh
     img.save(path)
@@ -207,6 +235,7 @@ def hook_png(text, W, H, path):
     lh = int(size * 1.2)
     pad = int(size * 0.45)
     top = int(H * 0.15)
+    paste_logo(img, int(W * 0.30), W / 2, int(H * 0.045))
     boxw = max(d.textlength(l, font=f) for l in lines) + pad * 2
     boxh = lh * len(lines) + pad * 2
     x0 = (W - boxw) / 2
@@ -226,12 +255,11 @@ def cta_png(cta, W, H, path):
         t = x / W
         d.line([(x, 0), (x, 14)], fill=(int(233 * (1 - t) + 56 * t), int(14 * (1 - t) + 200 * t), int(14 * (1 - t) + 255 * t)))
     f1, f2, f3 = font(int(W * 0.05)), font(int(W * 0.085)), font(int(W * 0.042), "Poppins-Regular.ttf")
-    y = int(H * 0.30)
-    for l in ["HIGH LEVEL PERFORMANCE"]:
-        d.text(((W - d.textlength(l, font=f1)) / 2, y), l, font=f1, fill=(255, 255, 255))
-    y += int(W * 0.14)
+    y = int(H * 0.5 - W * 0.42)
+    paste_logo(img, int(W * 0.46), W / 2, y, backdrop=False)
+    y += int(W * 0.30)
     for l in wrap(d, cta["title"], f2, W * 0.86):
-        d.text(((W - d.textlength(l, font=f2)) / 2, y), l, font=f2, fill=YELLOW)
+        d.text(((W - d.textlength(l, font=f2)) / 2, y), l, font=f2, fill=(255, 255, 255))
         y += int(W * 0.11)
     y += int(W * 0.03)
     for l in wrap(d, cta.get("sub", ""), f3, W * 0.8):
@@ -281,11 +309,16 @@ def render(script, out, k, cache, W, H, tag, speech, words, seg_times, clips):
         sub = L / n
         cd = meta["duration"]
         for j in range(n):
-            ss = (j * sub * 1.3) % max(0.1, cd - sub - 0.1)
             o = os.path.join(tmp, f"p{i}_{j}.mp4")
-            sh(["ffmpeg", "-y", "-ss", f"{ss:.2f}", "-t", f"{sub:.3f}", "-i", clip, "-an", "-vf",
-                f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
-                f"fps=30,zoompan=z='min(1+0.0035*on,1.14)':d=1:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={W}x{H}:fps=30,eq=contrast=1.05:saturation=1.08,setsar=1",
+            if meta.get("screen"):
+                ss = min(meta.get("start", 0) + j * sub, max(0, cd - sub - 0.05))
+                vf = (f"split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=30:2,eq=brightness=-0.15[bg];"
+                      f"[b]scale=-2:{int(H * 0.94) if H == W else H}[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,fps=30,setsar=1")
+            else:
+                ss = (j * sub * 1.3) % max(0.1, cd - sub - 0.1)
+                vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
+                      f"fps=30,zoompan=z='min(1+0.0035*on,1.14)':d=1:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={W}x{H}:fps=30,eq=contrast=1.05:saturation=1.08,setsar=1")
+            sh(["ffmpeg", "-y", "-ss", f"{ss:.2f}", "-t", f"{sub:.3f}", "-i", clip, "-an", "-filter_complex", vf,
                 "-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", o])
             parts.append(o)
     ctap = os.path.join(tmp, "cta.png")
@@ -307,13 +340,13 @@ def render(script, out, k, cache, W, H, tag, speech, words, seg_times, clips):
     groups, g = [], []
     for w in words:
         g.append(w)
-        if len(g) == 3 or w[0][-1] in ".,!?:":
+        if len(g) == 2 or len(" ".join(x[0] for x in g)) > 11 or w[0][-1] in ".,!?:":
             groups.append(g)
             g = []
     if g:
         groups.append(g)
     kws = [x for s in script["segments"] for x in s.get("keywords", [])]
-    y_frac = 0.66 if H > W else 0.74
+    y_frac = 0.62 if H > W else 0.70
     for gi, grp in enumerate(groups):
         p = os.path.join(tmp, f"c{gi}.png")
         caption_png([w[0] for w in grp], kws, W, H, p, y_frac)
@@ -393,7 +426,12 @@ def main():
     sh(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", speech])
     used, clips = set(), []
     for (t0, t1), seg in zip(seg_times, s["segments"]):
-        clips.append(pixabay_video(seg["query"], k, a.cache, used, t1 - t0))
+        if seg.get("clip"):
+            cp = os.path.join(os.path.dirname(os.path.abspath(a.script)), seg["clip"]) if not os.path.isabs(seg["clip"]) else seg["clip"]
+            clips.append((cp, {"id": "eigene-aufnahme", "user": "HLP", "pageURL": seg.get("quelle", "eigene Bildschirmaufnahme"),
+                               "duration": dur(cp), "screen": True, "start": seg.get("start", 0)}))
+        else:
+            clips.append(pixabay_video(seg["query"], k, a.cache, used, t1 - t0))
     res = []
     for f in a.formats.split(","):
         W, H = (1080, 1920) if f == "9x16" else (1080, 1080)

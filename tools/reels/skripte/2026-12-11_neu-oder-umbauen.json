@@ -1,0 +1,61 @@
+{
+ "id": "2026-12-11_neu-oder-umbauen",
+ "stufe": "BOFU",
+ "branche": "Mittelstand",
+ "quelle": "eigene Idee, Plan Woche 1 (Neuausrichtung 03.12.2026)",
+ "hook_overlay": "Neu bauen oder umbauen?\nDu siehst beides vorher.",
+ "segments": [
+  {
+   "text": "Deine Website ist nicht schlecht. Sie verkauft nur nicht.",
+   "keywords": [
+    "verkauft"
+   ],
+   "query": "office laptop|business laptop"
+  },
+  {
+   "text": "Wir bauen Websites, die Anfragen bringen. Neu oder aus deiner bestehenden Seite.",
+   "keywords": [
+    "Anfragen"
+   ],
+   "clip": "../clips/hlp-website-business-scroll.mp4",
+   "start": 30,
+   "quelle": "eigene Bildschirmaufnahme highlevel-performance.de/website-business"
+  },
+  {
+   "text": "Mit KI-Chat, eigenem CRM und auf Wunsch einem KI-Telefonassistenten.",
+   "keywords": [
+    "KI-Chat",
+    "CRM"
+   ],
+   "clip": "../clips/hlp-website-business-scroll.mp4",
+   "start": 38,
+   "quelle": "eigene Bildschirmaufnahme highlevel-performance.de/website-business"
+  },
+  {
+   "text": "Für Makler, Küchenstudios, Fahrschulen, Zimmereien und den Mittelstand.",
+   "keywords": [
+    "Makler"
+   ],
+   "query": "modern office building|office team"
+  },
+  {
+   "text": "Dein erster Entwurf ist kostenlos und in 24 Stunden fertig. Am Ende hast du eine Website, nicht zwei.",
+   "keywords": [
+    "kostenlos"
+   ],
+   "query": "woman smartphone|smartphone hand"
+  },
+  {
+   "text": "Schreib mir ENTWURF als Nachricht.",
+   "keywords": [
+    "ENTWURF"
+   ],
+   "query": "smartphone message|phone typing"
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir ENTWURF",
+  "sub": "Kostenloser Website-Entwurf in 24 Stunden",
+  "button": "Nachricht schreiben"
+ }
+}

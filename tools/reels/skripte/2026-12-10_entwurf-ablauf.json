@@ -1,0 +1,62 @@
+{
+ "id": "2026-12-10_entwurf-ablauf",
+ "stufe": "MOFU",
+ "branche": "Mittelstand",
+ "quelle": "eigene Idee, Plan Woche 1 (Neuausrichtung 03.12.2026)",
+ "hook_overlay": "So kommst du an einen\nkostenlosen Website-Entwurf.",
+ "segments": [
+  {
+   "text": "So läuft es, wenn du bei uns einen Website-Entwurf anfragst.",
+   "keywords": [
+    "Website-Entwurf"
+   ],
+   "clip": "../clips/hlp-website-business-scroll.mp4",
+   "start": 9,
+   "quelle": "eigene Bildschirmaufnahme highlevel-performance.de/website-business"
+  },
+  {
+   "text": "Du schreibst mir ENTWURF. Ich schick dir den Link zu einem kurzen Fragebogen.",
+   "keywords": [
+    "ENTWURF"
+   ],
+   "query": "smartphone message|phone typing"
+  },
+  {
+   "text": "Fünf Minuten. Was du machst, für wen und was deine Website können soll.",
+   "keywords": [
+    "Minuten"
+   ],
+   "clip": "../clips/hlp-website-business-scroll.mp4",
+   "start": 52,
+   "quelle": "eigene Bildschirmaufnahme highlevel-performance.de/website-business"
+  },
+  {
+   "text": "Ob neu bauen oder deine bestehende Seite umbauen: Nach 24 Stunden siehst du deinen Entwurf.",
+   "keywords": [
+    "24"
+   ],
+   "clip": "../clips/hlp-website-business-scroll.mp4",
+   "start": 0,
+   "quelle": "eigene Bildschirmaufnahme highlevel-performance.de/website-business"
+  },
+  {
+   "text": "Gefällt er dir, reden wir. Wenn nicht, hast du nichts verloren.",
+   "keywords": [
+    "reden"
+   ],
+   "query": "business meeting|handshake office"
+  },
+  {
+   "text": "Schreib mir ENTWURF als Nachricht.",
+   "keywords": [
+    "ENTWURF"
+   ],
+   "query": "smartphone message|phone typing"
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir ENTWURF",
+  "sub": "Kostenloser Website-Entwurf in 24 Stunden",
+  "button": "Nachricht schreiben"
+ }
+}
