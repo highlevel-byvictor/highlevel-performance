@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-07_hochwertig-wirkt-teurer",
+ "stufe": "TOFU",
+ "quelle": "aiwithvadim DfQqLfhSdov",
+ "hook_overlay": "Eine gute Website sieht nicht nur besser aus.\nSie macht dich wertvoller.",
+ "segments": [
+  {
+   "text": "Eine hochwertige Website sieht nicht nur besser aus. Sie verändert, was Kunden dir zutrauen.",
+   "query": "laptop office|keyboard typing",
+   "keywords": [
+    "zutrauen"
+   ]
+  },
+  {
+   "text": "Stell dir zwei Betriebe vor. Gleiche Arbeit, gleicher Preis.",
+   "query": "craftsman work|carpenter",
+   "keywords": [
+    "Gleiche Arbeit"
+   ]
+  },
+  {
+   "text": "Der eine hat eine alte, langsame Seite. Der andere eine klare, moderne.",
+   "query": "smartphone scrolling|phone hand",
+   "keywords": [
+    "modern"
+   ]
+  },
+  {
+   "text": "Wem traust du eher den höheren Preis zu? Eben.",
+   "query": "couple laptop|woman thinking",
+   "keywords": [
+    "höheren Preis"
+   ]
+  },
+  {
+   "text": "Deine Website ist oft der erste Eindruck. Lange bevor du selbst etwas sagst.",
+   "query": "business meeting|meeting office",
+   "keywords": [
+    "erste Eindruck"
+   ]
+  },
+  {
+   "text": "Schreib mir CHECK als Nachricht und du bekommst den Guide dazu.",
+   "query": "smartphone message|phone typing",
+   "keywords": [
+    "CHECK"
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir CHECK",
+  "sub": "Kostenloser Sichtbarkeits-Guide für Betriebe",
+  "button": "Nachricht schreiben"
+ }
+}

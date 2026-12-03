@@ -1,0 +1,56 @@
+{
+ "id": "2026-12-11_ki-suche",
+ "stufe": "TOFU",
+ "quelle": "hamzahbuilds DfOM_MXgxrr",
+ "hook_overlay": "Deine Kunden fragen nicht mehr\nnur Google.",
+ "segments": [
+  {
+   "text": "Deine Kunden fragen nicht mehr nur Google. Sie fragen auch ChatGPT.",
+   "query": "smartphone search|phone hand",
+   "keywords": [
+    "ChatGPT"
+   ]
+  },
+  {
+   "text": "Welcher Dachdecker in meiner Nähe ist gut? Und die KI nennt ein paar Namen.",
+   "query": "construction roof|roofing",
+   "keywords": [
+    "ein paar Namen"
+   ]
+  },
+  {
+   "text": "Ob du dabei bist, hängt auch an deiner Website.",
+   "query": "laptop website|web design",
+   "keywords": [
+    "Website"
+   ]
+  },
+  {
+   "text": "Steht klar drauf, was du machst, wo, und für wen? Gibt es echte Bewertungen?",
+   "query": "woman laptop|laptop coffee",
+   "keywords": [
+    "was",
+    "wo"
+   ]
+  },
+  {
+   "text": "Je klarer deine Seite, desto leichter kann die KI dich empfehlen.",
+   "query": "business man|man laptop",
+   "keywords": [
+    "empfehlen"
+   ]
+  },
+  {
+   "text": "Schreib mir CHECK als Nachricht und du bekommst den Guide dazu.",
+   "query": "smartphone message|phone typing",
+   "keywords": [
+    "CHECK"
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir CHECK",
+  "sub": "Kostenloser Sichtbarkeits-Guide für Betriebe",
+  "button": "Nachricht schreiben"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-08_pflichten-auf-website",
+ "stufe": "TOFU",
+ "quelle": "woolf.studios DGDVvXzK09L",
+ "hook_overlay": "Gut aussehen reicht nicht.\nDiese Pflichten hat deine Website.",
+ "segments": [
+  {
+   "text": "Eine Website muss nicht nur gut aussehen. Sie muss auch die Regeln einhalten.",
+   "query": "office desk|desk work",
+   "keywords": [
+    "Regeln"
+   ]
+  },
+  {
+   "text": "Erstens: ein vollständiges Impressum. Mit Name, Adresse und Kontakt.",
+   "query": "paperwork office|documents desk",
+   "keywords": [
+    "Impressum"
+   ]
+  },
+  {
+   "text": "Zweitens: eine Datenschutzerklärung, die zu deiner Seite passt.",
+   "query": "laptop typing|keyboard typing",
+   "keywords": [
+    "Datenschutzerklärung"
+   ]
+  },
+  {
+   "text": "Drittens: ein Cookie-Hinweis, sobald du Statistik oder Werbung einbindest.",
+   "query": "computer screen|monitor office",
+   "keywords": [
+    "Cookie-Hinweis"
+   ]
+  },
+  {
+   "text": "Und je nach Angebot auch Barrierefreiheit. Lass das einmal sauber prüfen.",
+   "query": "woman laptop|business woman",
+   "keywords": [
+    "prüfen"
+   ]
+  },
+  {
+   "text": "Schreib mir CHECK als Nachricht und du bekommst den Guide dazu.",
+   "query": "smartphone message|phone typing",
+   "keywords": [
+    "CHECK"
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir CHECK",
+  "sub": "Kostenloser Sichtbarkeits-Guide für Betriebe",
+  "button": "Nachricht schreiben"
+ }
+}

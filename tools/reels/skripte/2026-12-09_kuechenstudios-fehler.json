@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-09_kuechenstudios-fehler",
+ "stufe": "TOFU",
+ "quelle": "noah.pscheidt DeoWe1ftQIC",
+ "hook_overlay": "Küchenstudios machen alle\ndenselben Fehler.",
+ "segments": [
+  {
+   "text": "Küchenstudios machen auf ihrer Website fast alle denselben Fehler.",
+   "query": "modern kitchen|kitchen interior",
+   "keywords": [
+    "denselben Fehler"
+   ]
+  },
+  {
+   "text": "Sie zeigen Katalogbilder. Die gleichen Bilder wie zehn andere Studios.",
+   "query": "kitchen design|kitchen",
+   "keywords": [
+    "Katalogbilder"
+   ]
+  },
+  {
+   "text": "Dabei will der Kunde sehen, was du wirklich eingebaut hast. Echte Küchen, echte Kunden.",
+   "query": "kitchen cooking|cooking pan",
+   "keywords": [
+    "Echte Küchen"
+   ]
+  },
+  {
+   "text": "Und dann fehlt der nächste Schritt. Kein Button für den Beratungstermin.",
+   "query": "smartphone hand|phone hand",
+   "keywords": [
+    "Beratungstermin"
+   ]
+  },
+  {
+   "text": "Zeig deine Arbeit und mach es leicht, dich zu buchen.",
+   "query": "carpenter work|craftsman",
+   "keywords": [
+    "leicht"
+   ]
+  },
+  {
+   "text": "Schreib mir CHECK als Nachricht und du bekommst den Guide dazu.",
+   "query": "smartphone message|phone typing",
+   "keywords": [
+    "CHECK"
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir CHECK",
+  "sub": "Kostenloser Sichtbarkeits-Guide für Betriebe",
+  "button": "Nachricht schreiben"
+ }
+}

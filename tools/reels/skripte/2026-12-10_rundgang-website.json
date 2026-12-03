@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-10_rundgang-website",
+ "stufe": "MOFU",
+ "quelle": "schettlerundschmehl De9zbQMAKRn",
+ "hook_overlay": "Komm mit durch eine Website,\ndie Anfragen bringt.",
+ "segments": [
+  {
+   "text": "Ich nehm dich mit durch eine Website, die Anfragen bringt. Von oben nach unten.",
+   "query": "computer screen|monitor office",
+   "keywords": [
+    "Anfragen"
+   ]
+  },
+  {
+   "text": "Ganz oben: Was du machst, wo du es machst, und ein Button.",
+   "query": "laptop website|computer screen",
+   "keywords": [
+    "Button"
+   ]
+  },
+  {
+   "text": "Darunter echte Bilder deiner Arbeit und echte Bewertungen.",
+   "query": "craftsman work|construction worker",
+   "keywords": [
+    "echte Bilder"
+   ]
+  },
+  {
+   "text": "Unten rechts ein KI-Chat, der Fragen beantwortet, auch abends um zehn.",
+   "query": "smartphone night|phone night",
+   "keywords": [
+    "KI-Chat"
+   ]
+  },
+  {
+   "text": "Und jede Anfrage landet direkt in deinem eigenen CRM. Nichts geht verloren.",
+   "query": "office computer|business laptop",
+   "keywords": [
+    "CRM"
+   ]
+  },
+  {
+   "text": "Schreib mir ENTWURF als Nachricht und ich bau dir das als kostenlosen Entwurf.",
+   "query": "smartphone message|phone typing",
+   "keywords": [
+    "ENTWURF"
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir ENTWURF",
+  "sub": "Kostenloser Website-Entwurf in 24 Stunden",
+  "button": "Nachricht schreiben"
+ }
+}

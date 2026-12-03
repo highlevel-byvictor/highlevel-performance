@@ -1,0 +1,57 @@
+{
+ "id": "2026-12-13_entwurf-sichern",
+ "stufe": "BOFU",
+ "quelle": "noah.pscheidt Dfe504ConFz",
+ "hook_overlay": "Sichere dir deinen kostenlosen\nWebsite-Entwurf.",
+ "segments": [
+  {
+   "text": "Sichere dir deinen kostenlosen Website-Entwurf. Fertig in 24 Stunden.",
+   "query": "laptop office|designer desk",
+   "keywords": [
+    "kostenlosen",
+    "24 Stunden"
+   ]
+  },
+  {
+   "text": "Du schreibst mir, ich schau mir deinen Betrieb an, und am nächsten Tag siehst du deine neue Seite.",
+   "query": "designer computer|team office",
+   "keywords": [
+    "neue Seite"
+   ]
+  },
+  {
+   "text": "Mit KI-Chat, eigenem CRM und auf Wunsch einem KI-Telefonassistenten.",
+   "query": "call center|headset office",
+   "keywords": [
+    "KI-Chat",
+    "CRM"
+   ]
+  },
+  {
+   "text": "Dazu Support rund um die Uhr und eine faire Gebühr für Hosting und Pflege.",
+   "query": "team office|office team",
+   "keywords": [
+    "rund um die Uhr"
+   ]
+  },
+  {
+   "text": "Deine alte Seite wird ersetzt. Am Ende hast du eine Website, nicht zwei.",
+   "query": "laptop coffee|tablet coffee",
+   "keywords": [
+    "eine Website"
+   ]
+  },
+  {
+   "text": "Schreib mir ENTWURF als Nachricht und wir legen los.",
+   "query": "smartphone message|phone typing",
+   "keywords": [
+    "ENTWURF"
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir ENTWURF",
+  "sub": "Kostenloser Website-Entwurf in 24 Stunden",
+  "button": "Nachricht schreiben"
+ }
+}

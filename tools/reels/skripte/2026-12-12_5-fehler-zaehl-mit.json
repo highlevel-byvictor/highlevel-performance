@@ -1,0 +1,56 @@
+{
+ "id": "2026-12-12_5-fehler-zaehl-mit",
+ "stufe": "TOFU",
+ "quelle": "netzdevs DfIAj8ISrDC",
+ "hook_overlay": "5 Website-Fehler in 20 Sekunden.\nZähl mit.",
+ "segments": [
+  {
+   "text": "Fünf Website-Fehler in zwanzig Sekunden. Zähl mit, wie viele du hast.",
+   "query": "countdown timer|stopwatch",
+   "keywords": [
+    "Zähl mit"
+   ]
+  },
+  {
+   "text": "Eins: Auf dem Handy musst du zoomen. Zwei: Die Seite lädt ewig.",
+   "query": "smartphone hand|phone scrolling",
+   "keywords": [
+    "zoomen",
+    "lädt ewig"
+   ]
+  },
+  {
+   "text": "Drei: Keine Telefonnummer zum Antippen. Vier: Nur Katalogbilder statt echter Arbeit.",
+   "query": "phone call|smartphone call",
+   "keywords": [
+    "Telefonnummer"
+   ]
+  },
+  {
+   "text": "Fünf: Das letzte Update ist Jahre her.",
+   "query": "old computer|calendar",
+   "keywords": [
+    "Jahre"
+   ]
+  },
+  {
+   "text": "Zwei oder mehr? Dann verlierst du gerade Anfragen.",
+   "query": "man thinking|business man",
+   "keywords": [
+    "Anfragen"
+   ]
+  },
+  {
+   "text": "Schreib mir CHECK als Nachricht und du bekommst den Guide dazu.",
+   "query": "smartphone message|phone typing",
+   "keywords": [
+    "CHECK"
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir CHECK",
+  "sub": "Kostenloser Sichtbarkeits-Guide für Betriebe",
+  "button": "Nachricht schreiben"
+ }
+}
