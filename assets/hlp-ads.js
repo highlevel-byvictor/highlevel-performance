@@ -91,7 +91,7 @@
 
   /* Newsletter nur per Double-Opt-in: Bestätigungsmail, Eintrag in Brevo erst nach Klick */
   /* Brevo-Listen: business = 13 (Sichtbarkeit), website = Website-Leads von /website-business/ */
-  var DOI_LISTS = { business: { l: 'business', id: '13' }, website: { l: 'website', id: '23' } };
+  var DOI_LISTS = { business: { l: 'business', id: '13' }, website: { l: 'website', id: '23' }, zimmerei: { l: 'zimmerei', id: '24' } };
   var DOI_HOOK = 'https://connect.pabbly.com/webhook-listener/webhook/IjU3NjAwNTZmMDYzZTA0MzE1MjY4NTUzNyI_3D_pc/IjU3NjcwNTY4MDYzZjA0MzI1MjY0NTUzMTUxM2Ii_pc';
   function doi(email, name, liste){
     var L = DOI_LISTS[liste] || DOI_LISTS.business;
@@ -102,7 +102,7 @@
       var o = new URLSearchParams();
       o.append('email', email); o.append('vorname', vn); o.append('liste', L.l); o.append('list_id', L.id); o.append('datum', iso); o.append('token', tk);
       o.append('betreff', 'Bitte bestätigen Sie Ihre Anmeldung'); o.append('headline', 'Fast geschafft' + (vn ? ', ' + vn : '') + '!');
-      o.append('text', 'Bitte bestätigen Sie mit einem Klick, dass Sie den Newsletter von High Level Performance erhalten möchten. Danach bekommen Sie alle paar Tage eine kurze E-Mail ' + (L.l === 'website' ? 'mit Tipps, wie Ihre Website Anfragen bringt statt nur gut auszusehen.' : 'mit Strategien, die Ihrem Betrieb neue Kunden bringen.'));
+      o.append('text', 'Bitte bestätigen Sie mit einem Klick, dass Sie den Newsletter von High Level Performance erhalten möchten. Danach bekommen Sie alle paar Tage eine kurze E-Mail ' + ((L.l === 'website' || L.l === 'zimmerei') ? 'mit Tipps, wie Ihre Website Anfragen bringt statt nur gut auszusehen.' : 'mit Strategien, die Ihrem Betrieb neue Kunden bringen.'));
       o.append('button', 'Anmeldung bestätigen'); o.append('hinweis', 'Sie haben sich nicht angemeldet? Dann ignorieren Sie diese E-Mail einfach. Ohne Bestätigung tragen wir Sie nicht ein.');
       o.append('bild', 'https://www.highlevel-performance.de/assets/mail/img/b01.jpg');
       fetch(DOI_HOOK, { method: 'POST', mode: 'no-cors', body: o, keepalive: true });
@@ -113,10 +113,11 @@
   function hook(fd, formular){
     if(!CFG.WEBHOOK) return;
     try{
-      var o = new URLSearchParams();
+      var o = new URLSearchParams(), zim = /^\/zimmerei(\/|$)/.test(location.pathname);
       fd.forEach(function(v, k){ if(typeof v === 'string' && k !== 'website' && k !== 'ok') o.append(k, v); });
+      o.set('kampagne', zim ? 'zimmerei' : (formular === 'website-entwurf' ? 'mittelstand' : 'business'));
       if(!o.get('newsletter')) o.set('newsletter', 'nein');
-      if(o.get('newsletter') === 'ja'){ doi(o.get('email'), o.get('vorname') || o.get('name'), formular === 'website-entwurf' ? 'website' : 'business'); o.set('newsletter', 'doi'); }
+      if(o.get('newsletter') === 'ja'){ doi(o.get('email'), o.get('vorname') || o.get('name'), formular === 'website-entwurf' ? (zim ? 'zimmerei' : 'website') : 'business'); o.set('newsletter', 'doi'); }
       if(!o.get('quelle')) o.set('quelle', quelle() || 'direkt');
       o.set('formular', formular); o.set('seite', location.href.split('#')[0]); o.set('zeit', new Date().toLocaleString('de-DE', { timeZone: 'Europe/Berlin' })); o.set('datum', new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Berlin' }));
       var hook = formular === 'website-entwurf' ? CFG.WEBHOOK_WEBSITE : CFG.WEBHOOK; // Website-Leads eigener Workflow
