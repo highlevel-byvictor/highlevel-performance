@@ -6,6 +6,7 @@ Prüft im fertig gerenderten Zuschnitt (Desktop + Handy):
   2. Text über Gesichtern: kein Element darf über einem Gesicht liegen.
   3. Verdeckter Text: Überschriften/Absätze/Buttons dürfen von nichts überdeckt werden.
   4. Horizontales Überlaufen der Seite.
+  5. SEO-Grundlage (seo.py): Titel, Beschreibung, eine H1, Firmendaten als JSON-LD, Alt-Texte, Bildgrößen.
 Aufruf: python3 tools/vorschau/qa.py vorschau/<slug>    (Exit 1 bei Fehlern)
 """
 import sys, json
@@ -170,4 +171,9 @@ if __name__ == "__main__":
         e = check_page(br, d, shots=sys.argv[2] if len(sys.argv) > 2 else None)
         br.close()
     print("\n".join(e) if e else "QA OK: keine abgeschnittenen Köpfe, kein verdeckter Text.")
-    sys.exit(1 if e else 0)
+    # 5. SEO-Grundlage (Titel, Beschreibung, H1, Firmendaten, Alt-Texte, Bildgrößen)
+    sys.path.insert(0, str(Path(__file__).parent))
+    import seo
+    rows = seo.check((d / "index.html").read_text()) + seo.check_ordner(d)
+    print("SEO:\n" + seo.bericht(rows))
+    sys.exit(1 if e or any(a == "FEHLER" for a, _ in rows) else 0)

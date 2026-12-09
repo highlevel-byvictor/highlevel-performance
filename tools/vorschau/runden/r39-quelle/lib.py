@@ -177,12 +177,13 @@ def hlp_anfrage(s):
 <button class="w2" type="submit">Kostenlosen Rückruf anfordern</button><p class="msg w2" hidden></p></form></div></section>'''
 
 def page(s, body):
+    import seo as _seo  # tools/vorschau/seo.py: Firmendaten (JSON-LD), Open Graph, noindex im Entwurf
     note = '<div class="hlp-note"><b>Grober Entwurf</b> · Erstellt von High Level Performance. Bei einer Zusammenarbeit arbeiten wir jede Seite viel intensiver aus. <a href="#hlp-anfrage">Entwurf gefällt mir →</a><button aria-label="Hinweis schließen">×</button></div>'
     mcall = f'<div class="mcall"><a href="tel:{s["tel_i"]}">{PH}Anrufen</a><a href="#kontakt">{s["cta"]}</a></div>'
     bot = s['bot']
     import json
     botjs = '<script>window.BOT=' + json.dumps(bot, ensure_ascii=False) + ';window.HLP_E=' + json.dumps({'firma': s['firma'], 'runde': s.get('runde','Akquise DM 01.12.2026')}, ensure_ascii=False) + '</script>'
-    return f'''<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>{E(s['title'])}</title><meta name="description" content="{E(s['desc'])}"><style><!--FONTS-->
+    return f'''<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">{_seo.head_tags(s)}<style><!--FONTS-->
 <!--KIT_CSS-->
 <!--LIB_CSS-->
 <!--LIB14_CSS-->
