@@ -1,0 +1,57 @@
+{
+ "id": "2026-12-12_makler-schild",
+ "stufe": "TOFU",
+ "branche": "Immobilienmakler",
+ "quelle": "Muster abdi_zerlegt https://www.instagram.com/reel/DdZYrncMm3W/ (Bauschild, Meinung)",
+ "hook_overlay": "Überall hängen Makler-Schilder.\nNenn mir einen Namen.",
+ "segments": [
+  {
+   "text": "In jedem Ort hängen Verkaufsschilder von Maklern. Nenn mir einen Namen davon.",
+   "keywords": [
+    "Makler"
+   ],
+   "query": "house for sale|real estate sign"
+  },
+  {
+   "text": "Siehst du. Das Schild macht neugierig. Entschieden wird woanders.",
+   "keywords": [
+    "woanders"
+   ],
+   "query": "residential street|suburb houses"
+  },
+  {
+   "text": "Der Eigentümer von nebenan googelt dich. Abends, auf dem Handy.",
+   "keywords": [
+    "googelt"
+   ],
+   "query": "woman smartphone sofa|smartphone couch"
+  },
+  {
+   "text": "Und findet eine Liste mit Objekten. Für ihn steht da nichts.",
+   "keywords": [
+    "nichts"
+   ],
+   "query": "smartphone scrolling|phone browsing"
+  },
+  {
+   "text": "Zeig ihm, wie du verkaufst. Und gib ihm einen Button: Was ist mein Haus wert?",
+   "keywords": [
+    "Haus",
+    "wert"
+   ],
+   "query": "id:211204|handshake"
+  },
+  {
+   "text": "Schreib mir CHECK als Nachricht und hol dir den kostenlosen Guide.",
+   "keywords": [
+    "CHECK"
+   ],
+   "query": "smartphone message|phone typing"
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir CHECK",
+  "sub": "Kostenloser Sichtbarkeits-Guide",
+  "button": "Nachricht schreiben"
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "2026-12-18_2027-anfragen",
+ "stufe": "BOFU",
+ "branche": "Mittelstand",
+ "quelle": "Muster turnxmedia https://www.instagram.com/reel/DcblHk6N0h9/ (Kunden prüfen dich online, Meinung)",
+ "hook_overlay": "Mehr Anfragen 2027,\naber an der Website nichts ändern?",
+ "segments": [
+  {
+   "text": "Du willst 2027 mehr Anfragen, änderst aber nichts an deiner Website? Dann wird das nichts.",
+   "keywords": [
+    "2027",
+    "Anfragen"
+   ],
+   "query": "office laptop|business laptop"
+  },
+  {
+   "text": "Jeder neue Kunde schaut sich zuerst deine Seite an. Bevor er anruft.",
+   "keywords": [
+    "zuerst"
+   ],
+   "query": "woman smartphone|smartphone hand"
+  },
+  {
+   "text": "Wir bauen Websites, die verkaufen. Neu, oder aus deiner bestehenden Seite.",
+   "keywords": [
+    "verkaufen"
+   ],
+   "clip": "../clips/hlp-website-business-scroll.mp4",
+   "start": 30,
+   "quelle": "eigene Bildschirmaufnahme highlevel-performance.de/website-business"
+  },
+  {
+   "text": "Für Makler, Küchenstudios, Fahrschulen, Zimmereien und den Mittelstand.",
+   "keywords": [
+    "Makler"
+   ],
+   "query": "modern office building|office team"
+  },
+  {
+   "text": "Dein erster Entwurf ist kostenlos und in 24 Stunden fertig.",
+   "keywords": [
+    "kostenlos",
+    "24"
+   ],
+   "clip": "../clips/hlp-website-business-scroll.mp4",
+   "start": 52,
+   "quelle": "eigene Bildschirmaufnahme highlevel-performance.de/website-business"
+  },
+  {
+   "text": "Schreib mir ENTWURF als Nachricht.",
+   "keywords": [
+    "ENTWURF"
+   ],
+   "query": "smartphone message|phone typing"
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir ENTWURF",
+  "sub": "Kostenloser Website-Entwurf in 24 Stunden",
+  "button": "Nachricht schreiben"
+ }
+}

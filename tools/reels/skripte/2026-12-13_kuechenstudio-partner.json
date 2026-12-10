@@ -1,0 +1,56 @@
+{
+ "id": "2026-12-13_kuechenstudio-partner",
+ "stufe": "TOFU",
+ "branche": "Küchenstudios",
+ "quelle": "Muster crizz.a.gain https://www.tiktok.com/@crizz.a.gain/video/7698333008926936352 (Einheitsseiten, Meinung)",
+ "hook_overlay": "Ich baue keine Küchenstudio-Seite\nmehr mit „Ihr Partner für Küchen“.",
+ "segments": [
+  {
+   "text": "Ich weigere mich, noch eine Küchenstudio-Website mit „Ihr Partner für Küchen“ zu bauen.",
+   "keywords": [
+    "Küchenstudio-Website"
+   ],
+   "query": "modern kitchen|kitchen interior"
+  },
+  {
+   "text": "Das steht bei jedem. Und niemand ruft deswegen an.",
+   "keywords": [
+    "jedem"
+   ],
+   "query": "man phone thinking|smartphone scrolling"
+  },
+  {
+   "text": "Küchen kauft man mit den Augen. Also zeig echte Küchen, die du geplant hast.",
+   "keywords": [
+    "Augen"
+   ],
+   "query": "id:386567|kitchen interior"
+  },
+  {
+   "text": "Erklär, wie die Planung bei dir abläuft. Und lass Kunden den Beratungstermin online buchen.",
+   "keywords": [
+    "Beratungstermin"
+   ],
+   "query": "id:1028|woman laptop"
+  },
+  {
+   "text": "Dann kommen Leute, die wirklich eine Küche wollen.",
+   "keywords": [
+    "Küche"
+   ],
+   "query": "id:386586|kitchen countertop"
+  },
+  {
+   "text": "Schreib mir CHECK als Nachricht und hol dir den kostenlosen Guide.",
+   "keywords": [
+    "CHECK"
+   ],
+   "query": "smartphone message|phone typing"
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir CHECK",
+  "sub": "Kostenloser Sichtbarkeits-Guide",
+  "button": "Nachricht schreiben"
+ }
+}

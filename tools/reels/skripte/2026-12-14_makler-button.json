@@ -1,0 +1,57 @@
+{
+ "id": "2026-12-14_makler-button",
+ "stufe": "TOFU",
+ "branche": "Immobilienmakler",
+ "quelle": "Muster theblur.io https://www.instagram.com/reel/DfXPLGZMMuM/ (Button-Text, Story/Anleitung)",
+ "hook_overlay": "Makler: Was steht auf dem\nwichtigsten Button deiner Seite?",
+ "segments": [
+  {
+   "text": "Makler, was steht auf dem wichtigsten Button deiner Website?",
+   "keywords": [
+    "Button"
+   ],
+   "query": "laptop website|website laptop"
+  },
+  {
+   "text": "Bei den meisten: Kontakt. Das ist kein Angebot. Das ist ein Wegweiser.",
+   "keywords": [
+    "Kontakt"
+   ],
+   "query": "smartphone scrolling|phone browsing"
+  },
+  {
+   "text": "Der Eigentümer will nur eins wissen: Was ist mein Haus wert?",
+   "keywords": [
+    "Haus",
+    "wert"
+   ],
+   "query": "family house|house exterior"
+  },
+  {
+   "text": "Also schreib genau das auf den Button. Dahinter ein kurzes Formular mit Region und Objekt.",
+   "keywords": [
+    "Formular"
+   ],
+   "query": "woman laptop home|laptop typing"
+  },
+  {
+   "text": "Ein Satz Unterschied. Und der Eigentümer weiß sofort, was er bekommt.",
+   "keywords": [
+    "Eigentümer"
+   ],
+   "query": "id:125777|house keys"
+  },
+  {
+   "text": "Schreib mir CHECK als Nachricht und hol dir den kostenlosen Guide.",
+   "keywords": [
+    "CHECK"
+   ],
+   "query": "smartphone message|phone typing"
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir CHECK",
+  "sub": "Kostenloser Sichtbarkeits-Guide",
+  "button": "Nachricht schreiben"
+ }
+}

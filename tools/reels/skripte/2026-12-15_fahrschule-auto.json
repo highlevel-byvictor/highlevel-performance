@@ -1,0 +1,57 @@
+{
+ "id": "2026-12-15_fahrschule-auto",
+ "stufe": "TOFU",
+ "branche": "Fahrschulen",
+ "quelle": "Muster lukasbruckmann https://www.instagram.com/reel/DfSl7SVFOG3/ (Fahrzeugbeschriftung, Meinung)",
+ "hook_overlay": "Keiner meldet sich an, weil er hinter\neurem Fahrschulauto stand.",
+ "segments": [
+  {
+   "text": "Keiner meldet sich bei euch an, weil er an der Ampel hinter eurem Fahrschulauto stand.",
+   "keywords": [
+    "Fahrschulauto"
+   ],
+   "query": "car traffic light|city traffic"
+  },
+  {
+   "text": "Das Auto macht euch bekannt. Angemeldet wird auf dem Handy.",
+   "keywords": [
+    "Handy"
+   ],
+   "query": "id:9490|young man phone"
+  },
+  {
+   "text": "Und da vergleicht er drei Fahrschulen in zwei Minuten.",
+   "keywords": [
+    "drei",
+    "Fahrschulen"
+   ],
+   "query": "smartphone scrolling|phone browsing"
+  },
+  {
+   "text": "Wer zeigt, wann der nächste Kurs startet, und wo man sich direkt anmeldet, bekommt ihn.",
+   "keywords": [
+    "anmeldet"
+   ],
+   "query": "driving lesson|car interior"
+  },
+  {
+   "text": "Der Rest wartet auf einen Anruf, der nicht kommt.",
+   "keywords": [
+    "Anruf"
+   ],
+   "query": "phone desk|office phone"
+  },
+  {
+   "text": "Schreib mir CHECK als Nachricht und hol dir den kostenlosen Guide.",
+   "keywords": [
+    "CHECK"
+   ],
+   "query": "smartphone message|phone typing"
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir CHECK",
+  "sub": "Kostenloser Sichtbarkeits-Guide",
+  "button": "Nachricht schreiben"
+ }
+}

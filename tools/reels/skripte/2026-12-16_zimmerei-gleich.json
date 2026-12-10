@@ -1,0 +1,57 @@
+{
+ "id": "2026-12-16_zimmerei-gleich",
+ "stufe": "TOFU",
+ "branche": "Zimmereien",
+ "quelle": "Muster chefmodus https://www.instagram.com/reel/DVyzv4cDF7X/ (Abheben in Branche, Meinung)",
+ "hook_overlay": "Alle Zimmereien zeigen dasselbe:\neinen Dachstuhl vor blauem Himmel.",
+ "segments": [
+  {
+   "text": "Alle Zimmereien zeigen dasselbe: einen Dachstuhl vor blauem Himmel.",
+   "keywords": [
+    "Dachstuhl"
+   ],
+   "query": "id:214663|roof construction"
+  },
+  {
+   "text": "Und für den Bauherrn sehen dann alle gleich aus.",
+   "keywords": [
+    "gleich"
+   ],
+   "query": "man laptop thinking|laptop browsing"
+  },
+  {
+   "text": "Erzähl lieber, was hinter dem Projekt steckt. Welches Holz, welche Lösung, welches Team.",
+   "keywords": [
+    "Holz",
+    "Team"
+   ],
+   "query": "id:4973|woodworking"
+  },
+  {
+   "text": "Zeig, welche Aufträge du willst. Und mach den Weg zur Anfrage kurz.",
+   "keywords": [
+    "Aufträge"
+   ],
+   "query": "id:166807|carpenter"
+  },
+  {
+   "text": "Dann ruft der Bauherr an, der genau dich will.",
+   "keywords": [
+    "dich"
+   ],
+   "query": "man phone call|phone call"
+  },
+  {
+   "text": "Schreib mir CHECK als Nachricht und hol dir den kostenlosen Guide.",
+   "keywords": [
+    "CHECK"
+   ],
+   "query": "smartphone message|phone typing"
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir CHECK",
+  "sub": "Kostenloser Sichtbarkeits-Guide",
+  "button": "Nachricht schreiben"
+ }
+}

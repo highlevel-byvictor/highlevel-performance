@@ -12,3 +12,7 @@
 - Tempo: `--speed 1.0 --tempo 1.18` (ca. 1,18x).
 - Segment mit `"clip": "../clips/<datei>.mp4", "start": <s>` nutzt eine eigene Bildschirmaufnahme statt Pixabay (clips/hlp-website-business-scroll.mp4 = Scroll durch /website-business/).
 - Query `id:<pixabay-id>|fallback` pinnt einen geprüften Pixabay-Clip.
+
+## Stand 10.12.2026 (Woche 2, 12.–18.12.)
+- Skripte `2026-12-12_*` bis `2026-12-18_*`, je ein Gewinner-Muster aus `claude/hlp-gewinner-datenbank.csv` (Feld `quelle`).
+- Metricool `createScheduledPostForReview` geht im aktuellen Plan nicht (kein Team-Management, 403). Fallback: `createScheduledPost` mit `draft: true`, Viktor gibt im Planer frei.

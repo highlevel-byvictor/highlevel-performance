@@ -1,0 +1,60 @@
+{
+ "id": "2026-12-17_makler-aufbau",
+ "stufe": "MOFU",
+ "branche": "Immobilienmakler",
+ "quelle": "Muster ayzz.thedesigner https://www.instagram.com/reel/Dcly790oumZ/ (Aufbau Landingpage, Anleitung)",
+ "hook_overlay": "Der Aufbau einer Makler-Website,\ndie Eigentümer überzeugt.",
+ "segments": [
+  {
+   "text": "So ist eine Makler-Website aufgebaut, die Eigentümer überzeugt.",
+   "keywords": [
+    "Makler-Website"
+   ],
+   "query": "id:15356|modern house"
+  },
+  {
+   "text": "Oben: deine Region und ein Satz, warum du verkaufst. Dazu der Button zur Bewertung.",
+   "keywords": [
+    "Region",
+    "Bewertung"
+   ],
+   "query": "laptop website|website laptop"
+  },
+  {
+   "text": "Darunter: verkaufte Objekte mit echten Fotos und echte Bewertungen.",
+   "keywords": [
+    "verkaufte"
+   ],
+   "query": "id:143861|modern house"
+  },
+  {
+   "text": "Dann dein Ablauf. Vom ersten Gespräch bis zum Notartermin.",
+   "keywords": [
+    "Ablauf"
+   ],
+   "query": "id:211204|handshake"
+  },
+  {
+   "text": "Unten rechts ein KI-Chat, der auch abends antwortet. Und jede Anfrage landet in deinem CRM.",
+   "keywords": [
+    "KI-Chat",
+    "CRM"
+   ],
+   "clip": "../clips/hlp-website-business-scroll.mp4",
+   "start": 38,
+   "quelle": "eigene Bildschirmaufnahme highlevel-performance.de/website-business"
+  },
+  {
+   "text": "Willst du das für dein Büro sehen? Schreib mir ENTWURF.",
+   "keywords": [
+    "ENTWURF"
+   ],
+   "query": "smartphone message|phone typing"
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir ENTWURF",
+  "sub": "Kostenloser Website-Entwurf in 24 Stunden",
+  "button": "Nachricht schreiben"
+ }
+}
