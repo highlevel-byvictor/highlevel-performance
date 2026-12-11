@@ -106,14 +106,14 @@ def b_kaeffchen(s):
         sub='Willkommen im ersten barrierefreien Café in Viersen: Frühstück für den kleinen und großen Appetit, Kuchen, Torten und herzhafte Snacks. Ohne Schwellen und Stufen, drinnen wie draußen in unserer Brunnen-Lounge.'))
         + marquee(['Winterfrühstück', 'Belgische Waffeln', 'Frühstücksbuffet am Samstag', 'Kuchen & Torten', 'Flammkuchen', 'Baguettes & Sandwiches', 'Bioland-Wein', 'Torten auf Bestellung'], 'wm')
         + angebot('winter', 'Neu im Winter', 'Die kalte Jahreszeit <em>lädt zum Genießen ein.</em>', 'Zwei Angebote, die unwiderstehlich sind: Besuchen Sie uns zum Frühstück, für eine Auszeit am Nachmittag oder zum Kaffeeklatsch mit Familie und Freunden.', [
-            ('a1.jpg', '10,50 €', 'Winterfrühstück', 'Körnerbrötchen, Honigkuchen und Schwarzbrot, dazu Käse, roher Schinken, winterliches Apfelkraut, Marmelade und Butter. Dazu eine kleine Quarkspeise mit knusprigem Zimt-Granola.', '50% 50%'),
+            ('a1.jpg', '10,50 €', 'Winterfrühstück', 'Körnerbrötchen, Honigkuchen und Schwarzbrot, dazu Käse, roher Schinken, winterliches Apfelkraut, Marmelade und Butter. Dazu eine kleine Quarkspeise mit knusprigem Zimt-Granola.', '50% 15%'),
             ('a2.jpg', 'Sa & So', 'Belgische Waffeln', 'Samstag und Sonntag ist Waffeltag: frisch gebackene Belgische Waffeln mit heißen Kirschen und Sahne für 7,50 €.', '50% 50%'),
             ('a3.jpg', 'Jeden Samstag', 'Frühstücksbuffet', 'Jeden Samstag von 9 bis 12 Uhr: das käffchen-Frühstücksbuffet. Am besten vorher einen Tisch reservieren.', '50% 50%')])
         + cards('essen', 'Essen & Trinken', 'Immer neue Köstlichkeiten <em>mit Mmmh-Faktor.</em>', 'Täglich frisch zubereitet. Was in die Gläser und Tassen kommt, liefern größtenteils integrative Partnerbetriebe.', [
             ('c1.jpg', 'Kuchen & Torten', 'Kuchen, Torten, Eis & Co. für kleine und große Leckerschlecker. Keine Zeit zum Backen? Torten und Blechkuchen gibt es auch auf Bestellung.', '50% 50%'),
             ('c2.jpg', 'Kaffee & Getränke', 'Frisch gerösteter Kaffee, duftende heiße Schokolade, frische Säfte, ein kühles Bierchen oder erlesener Wein.', '50% 50%'),
             ('c3.jpg', 'Herzhafte Snacks', 'Sandwiches, Baguettes, Flammkuchen und Salate, täglich frisch für zwischendurch und mittendrin.', '50% 50%'),
-            ('c4.jpg', 'Bioland-Wein', 'Unseren Wein der Lebenshilfe Bad Dürkheim können Sie auch flaschenweise kaufen oder bei einer Weinprobe kennenlernen.', '50% 50%')])
+            ('c4.jpg', 'Bioland-Wein', 'Unseren Wein der Lebenshilfe Bad Dürkheim können Sie auch flaschenweise kaufen oder bei einer Weinprobe kennenlernen.', '50% 62%')])
         + story('ueber', 'Wir über uns', 'Ein Café, <em>das etwas Besonderes ist.</em>', [
             'Das käffchen ist ein Inklusionsbetrieb: Menschen mit und ohne Behinderung arbeiten bei uns auf Augenhöhe gemeinsam in einem Team. Das Unternehmen ist als gemeinnützig anerkannt.',
             'Wir sind das erste Tochterunternehmen der LHV dienst und leistung GmbH, alleiniger Gesellschafter ist der Verein Lebenshilfe Kreis Viersen. Als Inklusionsbetrieb sind wir Mitglied in der Bundesarbeitsgemeinschaft Inklusionsfirmen.'],
@@ -125,7 +125,7 @@ def b_kaeffchen(s):
             ('Büffet am Abend', 'Ein raffiniertes Büffet für Familienfeiern und Firmenevents. Montags ab 20 Personen auch geschlossen.'),
             ('Nach Trauerfeiern', 'Wir gestalten Ihnen gerne einen trostreichen Rahmen.')])
         + gallery('galerie', 'Galerie', 'Bilder aus <em>dem käffchen.</em>', [
-            ('g1.jpg', 'w2 h2r', '50% 50%'), ('g2.jpg', 'h2r', '50% 40%'), ('g3.jpg', '', '50% 50%'), ('g4.jpg', '', '50% 50%'), ('g5.jpg', 'w2', '50% 50%'), ('g6.jpg', '', '50% 50%'), ('g7.jpg', '', '50% 50%')])
+            ('g1.jpg', 'w2 h2r', '45% 55%'), ('g2.jpg', 'h2r', '50% 40%'), ('g3.jpg', '', '50% 50%'), ('g4.jpg', '', '50% 50%'), ('g5.jpg', 'w2', '50% 50%'), ('g6.jpg', '', '50% 50%'), ('g7.jpg', '', '50% 50%')])
         + contact(s) + footer(s))
 
 P2, D2 = '#1d7fb8', '#2b2420'
@@ -161,7 +161,7 @@ S['social'] = [('Instagram', 'https://www.instagram.com/kaeffchenviersen/')]
 def b_grill(s):
     return (hd(s) + hero_g(s, dict(imgs=[('m1.jpg', ('Our Classic', 'Das legendäre Rodizio vom Spieß'), True),
                                        ('m2.jpg', ('Das Restaurant', 'Rund 80 Sitzplätze am Freudenberg'), False),
-                                       ('m3.jpg', ('Willkommen', 'Freudenbergstraße 385'), False)],
+                                       ('m3.jpg', ('Feiern', 'Platz für Ihre Gesellschaft'), False)],
         pos={'m1.jpg': '50% 60%', 'm2.jpg': '50% 50%', 'm3.jpg': '50% 50%'}, steam={'m1.jpg': '50%'},
         ubar=[('Lavastein', 'Grill statt Vorgaren'), ('Wochen', 'abgehangenes Rindfleisch'), ('10 – 200', 'Personen bei Events')],
         ey='Grillhouse Freudenberg · Fresh Premium Beef · Dorsten – Schermbeck',
@@ -206,7 +206,7 @@ S['bot'] = BOT('Mila', 'Ihr Grillhouse-Team', 'im Grillhouse', [
     ('Machen Sie Catering?', 'Ja, für 10 bis 200 Personen, bei uns im Grillhouse oder bei Ihnen. Ab 20 Personen liefern wir frei Haus.')],
     ['#karte', '#ueber', '#events', '#kontakt'])
 S['img'] = {'logo.png': (GH + '00.png', 700),
-    'm1.jpg': (GH + '41.jpg', 1280), 'm2.jpg': (GH + '55.jpg', 1024), 'm3.jpg': (GH + '51.jpg', 1024),
+    'm1.jpg': (GH + '41.jpg', 1280), 'm2.jpg': (GH + '55.jpg', 1024), 'm3.jpg': (GH + '37.jpg', 1600),
     'yt.jpg': (GH + '01.jpg', 1280), 'st.jpg': (GH + '43.jpg', 1024),
     'c1.jpg': (GH + '26.jpg', 900), 'c2.jpg': (GH + '47.jpg', 900), 'c3.jpg': (GH + '35.jpg', 774),
     'g1.jpg': (GH + '41.jpg', 1280), 'g2.jpg': (GH + '53.jpg', 512), 'g3.jpg': (GH + '57.jpg', 900), 'g4.jpg': (GH + '47.jpg', 900), 'g5.jpg': (GH + '37.jpg', 1400)}
