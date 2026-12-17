@@ -16,3 +16,9 @@
 ## Stand 10.12.2026 (Woche 2, 12.–18.12.)
 - Skripte `2026-12-12_*` bis `2026-12-18_*`, je ein Gewinner-Muster aus `claude/hlp-gewinner-datenbank.csv` (Feld `quelle`).
 - Metricool `createScheduledPostForReview` geht im aktuellen Plan nicht (kein Team-Management, 403). Fallback: `createScheduledPost` mit `draft: true`, Viktor gibt im Planer frei.
+
+## Stand 17.12.2026 (Woche 3, Sa 19.12. bis Fr 25.12.)
+- Mehrere Bilder pro Satz: Segment mit `"shots": [{"query": "id:123", "fx": 0.6, "start": 2}, {"clip": "../clips/x.mp4", "start": 0}]`. `fx` = Bildmitte des Motivs (0 links, 1 rechts), `start` = Einstieg in Sekunden.
+- Eigene Beispiel-Websites (fiktiv, im Bild als „Beispiel-Website“ gekennzeichnet) unter `demo/`: `node demo/aufnahme.js SHOTS`, dann `python3 demo/szenen.py SHOTS clips` → `clips/beispiel_*.mp4`. Fotos: Pixabay.
+- Aussprache kostenlos prüfen: Sprachspur lokal mit faster-whisper (small) transkribieren.
+- Wochentage: Die Pläne Woche 1 und 2 haben die Wochentage um einen Tag verschoben (12.12.2026 ist ein Samstag). Datum gilt.

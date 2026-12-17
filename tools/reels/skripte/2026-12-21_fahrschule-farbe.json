@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-21_fahrschule-farbe",
+ "stufe": "TOFU",
+ "branche": "Fahrschulen",
+ "quelle": "Muster noah.pscheidt https://www.instagram.com/reel/DgkVnMiNWsP/ (Akzentfarbe, Anleitung)",
+ "hook_overlay": "Fahrschulen: Auf eurer Website\nfehlt eine Farbe.",
+ "segments": [
+  {
+   "text": "Fahrschulen, auf eurer Website fehlt wahrscheinlich eine Farbe.",
+   "keywords": [
+    "Farbe"
+   ],
+   "shots": [
+    {
+     "query": "id:133699"
+    }
+   ]
+  },
+  {
+   "text": "Alles ist blau. Das Logo, das Menü. Und der Button zum Anmelden auch.",
+   "keywords": [
+    "blau"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_fahrschule_vorher.mp4",
+     "start": 1,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    },
+    {
+     "clip": "../clips/beispiel_fahrschule_vorher_scroll.mp4",
+     "start": 2,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Auf dem Handy wischt man da einfach drüber.",
+   "keywords": [
+    "Handy"
+   ],
+   "shots": [
+    {
+     "query": "id:202987"
+    }
+   ]
+  },
+  {
+   "text": "Gebt dem Button eine Farbe, die sonst nirgends vorkommt.",
+   "keywords": [
+    "Button"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_fahrschule_nachher.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Jetzt sieht jeder sofort, wo es zur Anmeldung geht.",
+   "keywords": [
+    "Anmeldung"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_fahrschule_nachher_scroll.mp4",
+     "start": 2,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Macht den Test: Handy raus, eure Seite auf. Was springt euch zuerst ins Auge?",
+   "keywords": [
+    "Test"
+   ],
+   "shots": [
+    {
+     "query": "id:208770"
+    }
+   ]
+  },
+  {
+   "text": "Schreib mir CHECK als Nachricht und hol dir den kostenlosen Guide.",
+   "keywords": [
+    "CHECK"
+   ],
+   "shots": [
+    {
+     "query": "id:9490"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir CHECK",
+  "sub": "Kostenloser Sichtbarkeits-Guide",
+  "button": "Nachricht schreiben"
+ }
+}

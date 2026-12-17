@@ -231,7 +231,10 @@ def hook_png(text, W, H, path):
     d = ImageDraw.Draw(img)
     size = int(W * 0.068)
     f = font(size)
-    lines = wrap(d, text, f, W * 0.82)
+    while max(d.textlength(l, font=f) for l in text.split("\n")) > W * 0.86 and size > 44:
+        size -= 2
+        f = font(size)
+    lines = wrap(d, text, f, W * 0.88)
     lh = int(size * 1.2)
     pad = int(size * 0.45)
     top = int(H * 0.15)
@@ -303,20 +306,25 @@ def render(script, out, k, cache, W, H, tag, speech, words, seg_times, clips):
     cta_len = CTA_LEN
     # 1) Bildspur: jeder Abschnitt in 2-3-Sekunden-Schnitte zerlegt
     parts = []
-    for i, ((t0, t1), (clip, meta)) in enumerate(zip(seg_times, clips)):
+    for i, ((t0, t1), shots) in enumerate(zip(seg_times, clips)):
         L = t1 - t0
-        n = max(1, round(L / CUT))
+        n = max(len(shots), round(L / CUT))
         sub = L / n
-        cd = meta["duration"]
-        for j in range(n):
-            o = os.path.join(tmp, f"p{i}_{j}.mp4")
+        for jj in range(n):
+            # Mehrere Bilder pro Satz ("shots"): gleichmaessig auf die Schnitte verteilt
+            si = jj * len(shots) // n
+            clip, meta = shots[si]
+            j = jj - next(x for x in range(n) if x * len(shots) // n == si)
+            cd = meta["duration"]
+            o = os.path.join(tmp, f"p{i}_{jj}.mp4")
             if meta.get("screen"):
                 ss = min(meta.get("start", 0) + j * sub, max(0, cd - sub - 0.05))
                 vf = (f"split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=30:2,eq=brightness=-0.15[bg];"
                       f"[b]scale=-2:{int(H * 0.94) if H == W else H}[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,fps=30,setsar=1")
             else:
-                ss = (j * sub * 1.3) % max(0.1, cd - sub - 0.1)
-                vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
+                ss = (meta.get("start", 0) + j * sub * 1.3) % max(0.1, cd - sub - 0.1)
+                # "fx" = Bildmitte des Motivs (0 links, 1 rechts), damit der Hochkant-Ausschnitt sitzt
+                vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}:'max(0,min(iw-{W},iw*{meta.get('fx', 0.5)}-{W}/2))':(ih-{H})/2,"
                       f"fps=30,zoompan=z='min(1+0.0035*on,1.14)':d=1:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={W}x{H}:fps=30,eq=contrast=1.05:saturation=1.08,setsar=1")
             sh(["ffmpeg", "-y", "-ss", f"{ss:.2f}", "-t", f"{sub:.3f}", "-i", clip, "-an", "-filter_complex", vf,
                 "-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", o])
@@ -376,14 +384,14 @@ def render(script, out, k, cache, W, H, tag, speech, words, seg_times, clips):
         n_in += 1
         mix.append("[mu]")
     if whoosh:
-        cuts = sorted({round(t0 + j * (t1 - t0) / max(1, round((t1 - t0) / CUT)), 2) for t0, t1 in seg_times for j in range(max(1, round((t1 - t0) / CUT)))} - {0.0}) + [total]
+        cuts = sorted({round(t0 + j * (t1 - t0) / len(sh_), 2) for (t0, t1), sh_ in zip(seg_times, clips) for j in range(len(sh_))} - {0.0}) + [total]
         for ci, t in enumerate(cuts):
             ain += ["-i", whoosh]
             d = int(max(0, t - 0.15) * 1000)
             af.append(f"[{n_in}:a]volume=0.22,adelay={d}|{d}[w{ci}]")
             n_in += 1
             mix.append(f"[w{ci}]")
-    af.append("".join(mix) + f"amix=inputs={len(mix)}:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo[a]")
+    af.append("".join(mix) + f"amix=inputs={len(mix)}:normalize=0,loudnorm=I=-12.8:TP=-1.5:LRA=11,volume=1.3dB,alimiter=limit=0.84,aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo[a]")
     fin = os.path.join(out, f"{script['id']}_{tag}.mp4")
     sh(["ffmpeg", "-y", "-i", vid, *ain, "-filter_complex", ";".join(af), "-map", "0:v", "-map", "[a]",
         "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", fin])
@@ -426,17 +434,22 @@ def main():
     sh(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", speech])
     used, clips = set(), []
     for (t0, t1), seg in zip(seg_times, s["segments"]):
-        if seg.get("clip"):
-            cp = os.path.join(os.path.dirname(os.path.abspath(a.script)), seg["clip"]) if not os.path.isabs(seg["clip"]) else seg["clip"]
-            clips.append((cp, {"id": "eigene-aufnahme", "user": "HLP", "pageURL": seg.get("quelle", "eigene Bildschirmaufnahme"),
-                               "duration": dur(cp), "screen": True, "start": seg.get("start", 0)}))
-        else:
-            clips.append(pixabay_video(seg["query"], k, a.cache, used, t1 - t0))
+        shots = seg.get("shots") or [seg]
+        got = []
+        for sh_ in shots:
+            if sh_.get("clip"):
+                cp = sh_["clip"] if os.path.isabs(sh_["clip"]) else os.path.join(os.path.dirname(os.path.abspath(a.script)), sh_["clip"])
+                got.append((cp, {"id": "eigene-aufnahme", "user": "HLP", "pageURL": sh_.get("quelle", "eigene Bildschirmaufnahme"),
+                                 "duration": dur(cp), "screen": True, "start": sh_.get("start", 0)}))
+            else:
+                cp, m = pixabay_video(sh_["query"], k, a.cache, used, (t1 - t0) / len(shots))
+                got.append((cp, {**m, "fx": sh_.get("fx", 0.5), "start": sh_.get("start", 0)}))
+        clips.append(got)
     res = []
     for f in a.formats.split(","):
         W, H = (1080, 1920) if f == "9x16" else (1080, 1080)
         res.append(render(s, a.out, k, a.cache, W, H, f, speech, words, seg_times, clips))
-    credits = [{"pixabay_id": m["id"], "user": m["user"], "page": m["pageURL"]} for _, m in clips]
+    credits = [{"pixabay_id": m["id"], "user": m["user"], "page": m["pageURL"]} for shots in clips for _, m in shots]
     json.dump({"files": res, "dauer_s": round(seg_times[-1][1] + CTA_LEN, 1), "stock": credits},
               open(os.path.join(a.out, f"{s['id']}_info.json"), "w"), ensure_ascii=False, indent=1)
     print(json.dumps(res))

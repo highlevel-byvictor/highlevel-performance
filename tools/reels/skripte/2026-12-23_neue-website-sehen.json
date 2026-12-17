@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-23_neue-website-sehen",
+ "stufe": "BOFU",
+ "branche": "Mittelstand",
+ "quelle": "Muster ferry.emirer https://www.instagram.com/reel/DaqGGTKMCMW/ (POV: zum ersten Mal die neue Website, Story)",
+ "hook_overlay": "POV: Du siehst zum ersten Mal\ndeine neue Website.",
+ "segments": [
+  {
+   "text": "Stell dir vor, du siehst deine neue Website, bevor du irgendwas bezahlst.",
+   "keywords": [
+    "bevor"
+   ],
+   "shots": [
+    {
+     "query": "id:215751",
+     "fx": 0.42,
+     "start": 0
+    },
+    {
+     "clip": "../clips/beispiel_kueche_hero.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Mit deinem Betrieb, deinen Bildern und deiner Region.",
+   "keywords": [
+    "Betrieb",
+    "Region"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_makler_verkauft.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    },
+    {
+     "clip": "../clips/beispiel_fahrschule_nachher.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Mit einem KI-Chat, der Fragen beantwortet. Und jede Anfrage landet in deinem CRM.",
+   "keywords": [
+    "KI-Chat",
+    "CRM"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/hlp-website-business-scroll.mp4",
+     "start": 5,
+     "quelle": "eigene Bildschirmaufnahme highlevel-performance.de/website-business"
+    },
+    {
+     "clip": "../clips/hlp-website-business-scroll.mp4",
+     "start": 38,
+     "quelle": "eigene Bildschirmaufnahme highlevel-performance.de/website-business"
+    }
+   ]
+  },
+  {
+   "text": "Neu gebaut. Oder aus der Seite, die du schon hast.",
+   "keywords": [
+    "Neu"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_makler_a_ohne.mp4",
+     "start": 1,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    },
+    {
+     "clip": "../clips/beispiel_makler_hero.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Der erste Entwurf ist kostenlos und in 24 Stunden fertig.",
+   "keywords": [
+    "kostenlos",
+    "24"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/hlp-website-business-scroll.mp4",
+     "start": 52,
+     "quelle": "eigene Bildschirmaufnahme highlevel-performance.de/website-business"
+    }
+   ]
+  },
+  {
+   "text": "Schreib mir ENTWURF als Nachricht.",
+   "keywords": [
+    "ENTWURF"
+   ],
+   "shots": [
+    {
+     "query": "id:204527"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir ENTWURF",
+  "sub": "Kostenloser Website-Entwurf in 24 Stunden",
+  "button": "Nachricht schreiben"
+ }
+}

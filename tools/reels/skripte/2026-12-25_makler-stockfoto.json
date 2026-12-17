@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-25_makler-stockfoto",
+ "stufe": "TOFU",
+ "branche": "Immobilienmakler",
+ "quelle": "Muster berkan.ki https://www.instagram.com/reel/DfAxOdYtbzc/ (Lila Farbverlauf heißt KI, Meinung)",
+ "hook_overlay": "Schlüssel, Handschlag, Skyline.\nDas heißt: Stockfoto.",
+ "segments": [
+  {
+   "text": "Schlüssel. Handschlag. Skyline. Das heißt: Stockfoto.",
+   "keywords": [
+    "Schlüssel",
+    "Handschlag",
+    "Skyline",
+    "Stockfoto"
+   ],
+   "shots": [
+    {
+     "query": "id:125777",
+     "fx": 0.5,
+     "start": 1.6
+    },
+    {
+     "query": "id:46284",
+     "fx": 0.5,
+     "start": 1.6
+    },
+    {
+     "query": "id:91744",
+     "fx": 0.48,
+     "start": 0
+    },
+    {
+     "query": "id:110923",
+     "fx": 0.5,
+     "start": 0
+    }
+   ]
+  },
+  {
+   "text": "Makler, genau diese Bilder sieht der Eigentümer auch bei deiner Konkurrenz.",
+   "keywords": [
+    "Konkurrenz"
+   ],
+   "shots": [
+    {
+     "query": "id:130652",
+     "fx": 0.45,
+     "start": 8
+    }
+   ]
+  },
+  {
+   "text": "Und dann soll er sich ausgerechnet an dich erinnern?",
+   "keywords": [
+    "dich"
+   ],
+   "shots": [
+    {
+     "query": "id:137250",
+     "fx": 0.72,
+     "start": 1.5
+    }
+   ]
+  },
+  {
+   "text": "Zeig dein Gesicht. Dein Büro. Und Häuser, die du hier in der Region verkauft hast.",
+   "keywords": [
+    "Gesicht",
+    "Büro",
+    "Region"
+   ],
+   "shots": [
+    {
+     "query": "id:50176"
+    },
+    {
+     "clip": "../clips/beispiel_makler_verkauft.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Das kann dir keiner nachmachen.",
+   "keywords": [
+    "keiner"
+   ],
+   "shots": [
+    {
+     "query": "id:279849"
+    }
+   ]
+  },
+  {
+   "text": "Schreib mir CHECK als Nachricht und hol dir den kostenlosen Guide.",
+   "keywords": [
+    "CHECK"
+   ],
+   "shots": [
+    {
+     "query": "id:168343",
+     "fx": 0.6,
+     "start": 0
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir CHECK",
+  "sub": "Kostenloser Sichtbarkeits-Guide",
+  "button": "Nachricht schreiben"
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-24_zimmerei-heiligabend",
+ "stufe": "TOFU",
+ "branche": "Zimmereien",
+ "quelle": "Muster lukasbruckmann https://www.instagram.com/reel/Dg5lsJ-OPWA/ (Zwei Chefs, ein Urlaub, Story)",
+ "hook_overlay": "Zwei Zimmermeister, ein Heiligabend.\nNur einer hat frei.",
+ "segments": [
+  {
+   "text": "Zwei Zimmermeister. Ein Heiligabend. Nur einer hat wirklich frei.",
+   "keywords": [
+    "Heiligabend",
+    "frei"
+   ],
+   "shots": [
+    {
+     "query": "id:166808",
+     "fx": 0.5,
+     "start": 1.4
+    },
+    {
+     "query": "id:21061"
+    }
+   ]
+  },
+  {
+   "text": "Beim einen klingelt das Handy noch beim Essen.",
+   "keywords": [
+    "klingelt"
+   ],
+   "shots": [
+    {
+     "query": "id:389998"
+    },
+    {
+     "query": "id:304045",
+     "fx": 0.5,
+     "start": 1.4
+    }
+   ]
+  },
+  {
+   "text": "Beim anderen beantwortet der KI-Chat auf der Website die ersten Fragen.",
+   "keywords": [
+    "KI-Chat"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/hlp-website-business-scroll.mp4",
+     "start": 7.5,
+     "quelle": "eigene Bildschirmaufnahme highlevel-performance.de/website-business"
+    }
+   ]
+  },
+  {
+   "text": "Die Anfrage wartet im CRM, bis er wieder da ist.",
+   "keywords": [
+    "CRM"
+   ],
+   "shots": [
+    {
+     "query": "id:197",
+     "fx": 0.62,
+     "start": 12
+    }
+   ]
+  },
+  {
+   "text": "Das Handwerk ist gleich gut. Aber bei einem arbeitet die Website mit.",
+   "keywords": [
+    "Handwerk",
+    "Website"
+   ],
+   "shots": [
+    {
+     "query": "id:4974",
+     "start": 5
+    },
+    {
+     "query": "id:138403",
+     "fx": 0.5,
+     "start": 10
+    }
+   ]
+  },
+  {
+   "text": "Frohe Weihnachten. Und wenn du nächstes Jahr frei haben willst, schreib mir CHECK.",
+   "keywords": [
+    "Weihnachten",
+    "CHECK"
+   ],
+   "shots": [
+    {
+     "query": "id:3565"
+    },
+    {
+     "query": "id:142899"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir CHECK",
+  "sub": "Kostenloser Sichtbarkeits-Guide",
+  "button": "Nachricht schreiben"
+ }
+}

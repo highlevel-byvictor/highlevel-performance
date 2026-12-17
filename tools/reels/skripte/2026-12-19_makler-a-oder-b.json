@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-19_makler-a-oder-b",
+ "stufe": "TOFU",
+ "branche": "Immobilienmakler",
+ "quelle": "Muster 28thdesign https://www.instagram.com/reel/Dg5Xb-EP_0y/ (A/B-Vergleich, Frage)",
+ "hook_overlay": "Haus verkaufen. Zwei Makler.\nWen rufst du an?",
+ "segments": [
+  {
+   "text": "Du willst dein Haus verkaufen. Zwei Makler. Wen rufst du an?",
+   "keywords": [
+    "Zwei",
+    "Makler"
+   ],
+   "shots": [
+    {
+     "query": "id:9741"
+    },
+    {
+     "query": "id:130647"
+    }
+   ]
+  },
+  {
+   "text": "Makler A: Herzlich willkommen auf unserer Homepage. Dazu eine Objektsuche.",
+   "keywords": [
+    "A"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_makler_a_scroll.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Makler B fragt: Was ist Ihr Haus wert? Und zeigt, was er nebenan verkauft hat.",
+   "keywords": [
+    "B",
+    "wert"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_makler_b_scroll.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Beide können richtig gut sein. Angerufen wird der, der deine Frage beantwortet.",
+   "keywords": [
+    "Angerufen"
+   ],
+   "shots": [
+    {
+     "query": "id:214734"
+    },
+    {
+     "query": "id:202987"
+    }
+   ]
+  },
+  {
+   "text": "Und deine eigene Seite? A oder B? Schreib es in die Kommentare.",
+   "keywords": [
+    "A",
+    "B"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_makler_a_scroll.mp4",
+     "start": 3,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    },
+    {
+     "clip": "../clips/beispiel_makler_b_scroll.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Schreib mir CHECK als Nachricht und hol dir den kostenlosen Guide.",
+   "keywords": [
+    "CHECK"
+   ],
+   "shots": [
+    {
+     "query": "id:142641"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir CHECK",
+  "sub": "Kostenloser Sichtbarkeits-Guide",
+  "button": "Nachricht schreiben"
+ }
+}

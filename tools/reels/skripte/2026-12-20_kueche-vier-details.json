@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-20_kueche-vier-details",
+ "stufe": "TOFU",
+ "branche": "Küchenstudios",
+ "quelle": "Muster berkan.ki https://www.instagram.com/reel/Dgxp_5GzvMU/ (Details, die teurer wirken, Liste)",
+ "hook_overlay": "4 Details, und deine Küchen-Website\nwirkt sofort hochwertiger.",
+ "segments": [
+  {
+   "text": "Vier Details, und deine Küchenstudio-Website wirkt sofort hochwertiger.",
+   "keywords": [
+    "Vier",
+    "hochwertiger"
+   ],
+   "shots": [
+    {
+     "query": "id:386567"
+    },
+    {
+     "query": "id:374582"
+    }
+   ]
+  },
+  {
+   "text": "Eins: Ein großes Bild. Nicht zehn kleine.",
+   "keywords": [
+    "Eins"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_kueche_hero.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Zwei: Wenig Text. Niemand kauft eine Küche wegen einem Absatz.",
+   "keywords": [
+    "Zwei"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_kueche_schrift.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Drei: Platz. Gute Küchen brauchen Luft, auch auf dem Handy.",
+   "keywords": [
+    "Drei",
+    "Platz"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_kueche_luft.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Vier: Ein einziger Button. Beratungstermin buchen.",
+   "keywords": [
+    "Vier",
+    "Button"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_kueche_button.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Und zeig Küchen, die du selbst geplant hast. Keine aus dem Katalog.",
+   "keywords": [
+    "selbst"
+   ],
+   "shots": [
+    {
+     "query": "id:386574"
+    },
+    {
+     "query": "id:109879"
+    }
+   ]
+  },
+  {
+   "text": "Schreib mir CHECK als Nachricht und hol dir den kostenlosen Guide.",
+   "keywords": [
+    "CHECK"
+   ],
+   "shots": [
+    {
+     "query": "id:174003"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir CHECK",
+  "sub": "Kostenloser Sichtbarkeits-Guide",
+  "button": "Nachricht schreiben"
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-22_makler-provision",
+ "stufe": "MOFU",
+ "branche": "Immobilienmakler",
+ "quelle": "Muster abdi_zerlegt https://www.instagram.com/reel/Dd1lUs2sWUc/ (Preis erklären statt vergleichen, Meinung)",
+ "hook_overlay": "Makler: Wofür nimmst du\neigentlich Provision?",
+ "segments": [
+  {
+   "text": "Makler, wofür nimmst du eigentlich deine Provision?",
+   "keywords": [
+    "Provision"
+   ],
+   "shots": [
+    {
+     "query": "id:198898",
+     "fx": 0.82,
+     "start": 14
+    },
+    {
+     "query": "id:214734"
+    }
+   ]
+  },
+  {
+   "text": "Genau das fragt sich der Eigentümer. Er sagt es dir nur nicht.",
+   "keywords": [
+    "Eigentümer"
+   ],
+   "shots": [
+    {
+     "query": "id:215189",
+     "fx": 0.6,
+     "start": 0
+    }
+   ]
+  },
+  {
+   "text": "Also beantworte es auf deiner Website, bevor er dich anruft. Schritt für Schritt.",
+   "keywords": [
+    "Website"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_makler_hero.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    },
+    {
+     "clip": "../clips/beispiel_makler_schritte.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Bewertung. Fotos. Besichtigungen. Käufer prüfen. Notar.",
+   "keywords": [
+    "Bewertung",
+    "Fotos",
+    "Besichtigungen",
+    "Notar"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_makler_schritte.mp4",
+     "start": 1,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Wer sieht, was du alles machst, versteht auch, was es kostet.",
+   "keywords": [
+    "versteht"
+   ],
+   "shots": [
+    {
+     "query": "id:95122",
+     "fx": 0.42,
+     "start": 0
+    }
+   ]
+  },
+  {
+   "text": "Willst du das für dein Büro sehen? Schreib mir ENTWURF.",
+   "keywords": [
+    "ENTWURF"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_makler_form.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    },
+    {
+     "query": "id:142641"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir ENTWURF",
+  "sub": "Kostenloser Website-Entwurf in 24 Stunden",
+  "button": "Nachricht schreiben"
+ }
+}
