@@ -113,12 +113,16 @@
   function hook(fd, formular){
     if(!CFG.WEBHOOK) return;
     try{
-      var o = new URLSearchParams(), zim = /^\/zimmerei(\/|$)/.test(location.pathname);
+      var o = new URLSearchParams(), zim = /^\/(zimmerei|handwerk)(\/|$)/.test(location.pathname);
       fd.forEach(function(v, k){ if(typeof v === 'string' && k !== 'website' && k !== 'ok') o.append(k, v); });
       o.set('kampagne', zim ? 'zimmerei' : (formular === 'website-entwurf' ? 'mittelstand' : 'business'));
       if(!o.get('newsletter')) o.set('newsletter', 'nein');
       if(o.get('newsletter') === 'ja'){ doi(o.get('email'), o.get('vorname') || o.get('name'), formular === 'website-entwurf' ? (zim ? 'zimmerei' : 'website') : 'business'); o.set('newsletter', 'doi'); }
       if(!o.get('quelle')) o.set('quelle', quelle() || 'direkt');
+      /* Einzelfelder für Google-Tabelle und Lead-SMS: Kampagne, Suchbegriff, Ziel, Betriebsgröße */
+      quelle().split(' | ').forEach(function(t){ var i = t.indexOf('='), k = t.slice(0, i); if((k === 'utm_campaign' || k === 'utm_term') && !o.get(k)) o.set(k, t.slice(i + 1)); });
+      if(!o.get('ziel')) o.set('ziel', [o.get('q_ziel'), o.get('q_projekt'), o.get('q_start') && 'Start: ' + o.get('q_start'), o.get('q_budget') && 'Budget: ' + o.get('q_budget')].filter(Boolean).join(', '));
+      if(!o.get('team') && o.get('q_groesse')) o.set('team', o.get('q_groesse'));
       o.set('formular', formular); o.set('seite', location.href.split('#')[0]); o.set('zeit', new Date().toLocaleString('de-DE', { timeZone: 'Europe/Berlin' })); o.set('datum', new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Berlin' }));
       var hook = formular === 'website-entwurf' ? CFG.WEBHOOK_WEBSITE : CFG.WEBHOOK; // Website-Leads eigener Workflow
       fetch(hook, { method: 'POST', mode: 'no-cors', body: o, keepalive: true });
