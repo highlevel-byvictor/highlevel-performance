@@ -172,7 +172,7 @@ def page(c, form, scripts, metricool):
     return f"""<!doctype html><html lang="de"><head><script>if(location.protocol==="http:"&&/highlevel-performance\\.de$/.test(location.hostname))location.replace("https://"+location.host+location.pathname+location.search+location.hash)</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{c["title"]}</title><meta name="description" content="{c["desc"]}"><link rel="canonical" href="https://www.highlevel-performance.de/{c["slug"]}/">
 <link rel="preload" href="../assets/fonts/inter-tight-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/fonts.css"><style>{CSS}</style>{metricool}</head><body>
+<link rel="stylesheet" href="../assets/fonts.css"><style>{CSS}{c.get("theme","")}</style>{metricool}</head><body>
 <div class="top">Kostenloser Entwurf in 24 Stunden · Erst sehen, dann zahlen</div>
 <header><div class="w"><nav>{c["nav"]}</nav>{LOGO}<a class="pill p-b" href="#fragebogen">Entwurf anfordern</a></div></header>
 <main>
@@ -215,6 +215,7 @@ STEPS = [("Fragebogen ausfüllen", "5 Minuten: Betrieb, Leistungen, Region und w
 MQ = ["Sichtbarkeit und Websites, die selbst verkaufen.", "Marketing mit HLP, leicht gemacht."]
 
 HANDWERK = dict(
+    theme='\n:root{--acc:#9A5B2A;--acc2:#D9A066;--grad:linear-gradient(90deg,#7A4520,#C98B4F 60%,#E2B67E);--soft:#F4EDE3;--line:#E6DCCD;--mut:#6E6458}\nbody{background:#FFFCF7}\nheader{background:rgba(255,252,247,.92);border-bottom-color:var(--line)}\n.panel{background:linear-gradient(135deg,#4A2A12,#7A4520 50%,#B87A44)}\n.p-o{color:#7A4520}\n.dark::before{background:linear-gradient(90deg,#1E140C 35%,rgba(30,20,12,.35))}\n.dark{background-color:#1E140C}\n.proof i{background:#E2B67E;box-shadow:0 0 0 4px rgba(226,182,126,.3)}\n.res div{background:var(--soft)}\n.chip input:checked+span{background:#4A2A12;border-color:#4A2A12}\n.formbox .btn,.p-b{background:#2A1A0E}\nfooter{background:#F4EDE3}\n.mq div{color:#E2D3BF}\n.feat:hover,.feat.on{border-color:#C98B4F}\n',
     slug="handwerk",
     title="Gute Leute und Aufträge für Zimmereien | High Level Performance",
     desc="Das Leuchtturm-System für Zimmereien und Holzbau im Nordwesten: Website mit Bewerbung in 60 Sekunden plus Anzeigen. Kostenloser Entwurf in 24 Stunden.",
