@@ -470,7 +470,7 @@ footer a{color:var(--mut)}
       const o=new URLSearchParams({name,email:em,tel,firma:String(fd.get('kuenstlername')||'').trim()||'-',formular:'artists-landingpage',kuenstlername:String(fd.get('kuenstlername')||''),instagram:String(fd.get('instagram')||''),newsletter:nl,quelle:utm(),seite:'artists',...a,antworten:summary,datum:new Date().toLocaleString('sv-SE',{timeZone:'Europe/Berlin'})});
       try{ await fetch(ARTISTS_WEBHOOK,{method:'POST',mode:'no-cors',body:o}); ok=true; }catch(_){}
     }
-    if(!ok){ btn.disabled=false; btn.textContent='Sichtbarkeits-Check anfragen'; show('Das hat leider nicht geklappt. Schreib uns gern direkt an <a href="mailto:info@highlevel-performance.de">info@highlevel-performance.de</a> oder per WhatsApp an <a href="https://wa.me/4915561068899">+49 15561 068899</a>.',false); return; }
+    if(!ok){ btn.disabled=false; btn.textContent='Sichtbarkeits-Check anfragen'; show('Das hat leider nicht geklappt. Schreib uns gern direkt an <a href="mailto:info@highlevel-performance.de">info@highlevel-performance.de</a> oder per WhatsApp an <a href="https://wa.me/4915901036387">+49 1590 1036387</a>.',false); return; }
     try{ if(window.fbq) fbq('track','Lead',{content_name:'Erstgespräch Artists-Seite',content_category:'artists'}); }catch(_){}
     if(nl==='ja'){
       const vn=name.split(' ')[0], iso=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Berlin'});

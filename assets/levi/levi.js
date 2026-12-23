@@ -7,7 +7,7 @@
   // Stimme an/aus: auf highlevel-performance.de aus (nur Chat). Für Kunden mit Sprach-Budget auf true setzen.
   var VOICE = !!(window.LEVI_VOICE);
   var SDK = (document.currentScript && document.currentScript.src || '').replace(/levi\.js.*$/, 'elevenlabs-client.js');
-  var TEL = '+49 15561 068899', MAIL = 'info@highlevel-performance.de';
+  var TEL = '+49 1590 1036387', MAIL = 'info@highlevel-performance.de';
 
   var store = {
     get: function (k) { try { return localStorage.getItem('levi_' + k); } catch (e) { return null; } },

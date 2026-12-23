@@ -108,5 +108,5 @@ if(!f.checkValidity()){f.reportValidity();return}
 var fs=f.querySelector('input[type=file]').files;if(fs.length>5){m.textContent='Bitte maximal 5 Dateien.';m.hidden=false;return}
 for(var i=0;i<fs.length;i++){if(fs[i].size>10*1024*1024){m.textContent='Eine Datei ist größer als 10 MB.';m.hidden=false;return}}
 b.disabled=true;m.hidden=true;
-fetch(f.action,{method:'POST',body:new FormData(f)}).then(function(r){return r.json()}).then(function(j){if(!j.ok)throw 0;f.reset();m.textContent=f.dataset.thanks;m.hidden=false}).catch(function(){m.innerHTML='Das hat leider nicht geklappt. Schreib uns an <a href="mailto:info@highlevel-performance.de">info@highlevel-performance.de</a> oder ruf an: <a href="tel:+4915561068899">+49 15561 068899</a>.';m.hidden=false}).finally(function(){b.disabled=false})});
+fetch(f.action,{method:'POST',body:new FormData(f)}).then(function(r){return r.json()}).then(function(j){if(!j.ok)throw 0;f.reset();m.textContent=f.dataset.thanks;m.hidden=false}).catch(function(){m.innerHTML='Das hat leider nicht geklappt. Schreib uns an <a href="mailto:info@highlevel-performance.de">info@highlevel-performance.de</a> oder ruf an: <a href="tel:+4915901036387">+49 1590 1036387</a>.';m.hidden=false}).finally(function(){b.disabled=false})});
 </script></body></html>
