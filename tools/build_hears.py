@@ -2,7 +2,7 @@
 """Baut die Landingpages im Stil hears.com:
   /handwerk-neu/  (Zimmerer)   Formular + Skripte aus handwerk/index.html
   /website-neu/   (alle)       Formular + Skripte aus website-business/index.html
-Beide noindex, bis Viktor freigibt."""
+Live seit 23.12.2026; alte Versionen liegen unter /handwerk-alt/ und /website-business-alt/."""
 import re, shutil, pathlib
 
 R = pathlib.Path(__file__).resolve().parent.parent
@@ -170,7 +170,7 @@ def page(c, form, scripts, metricool):
         r = c["res"]
         res = f'<section class="sec" id="ergebnis"><div class="w" style="text-align:center"><h2>{r["h"]}</h2><p class="sub" style="margin-inline:auto">{r["p"]}</p><div class="res">' + "".join(f'<div><b class="g">{n}</b><span>{t}</span></div>' for n, t in r["nums"]) + f'<div class="ph"><img src="../assets/{r["img"]}" alt="" loading="lazy"></div></div></div></section>'
     return f"""<!doctype html><html lang="de"><head><script>if(location.protocol==="http:"&&/highlevel-performance\\.de$/.test(location.hostname))location.replace("https://"+location.host+location.pathname+location.search+location.hash)</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{c["title"]}</title><meta name="description" content="{c["desc"]}"><meta name="robots" content="noindex,nofollow">
+<title>{c["title"]}</title><meta name="description" content="{c["desc"]}"><link rel="canonical" href="https://www.highlevel-performance.de/{c["slug"]}/">
 <link rel="preload" href="../assets/fonts/inter-tight-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/fonts.css"><style>{CSS}</style>{metricool}</head><body>
 <div class="top">Kostenloser Entwurf in 24 Stunden · Erst sehen, dann zahlen</div>
@@ -215,6 +215,7 @@ STEPS = [("Fragebogen ausfüllen", "5 Minuten: Betrieb, Leistungen, Region und w
 MQ = ["Sichtbarkeit und Websites, die selbst verkaufen.", "Marketing mit HLP, leicht gemacht."]
 
 HANDWERK = dict(
+    slug="handwerk",
     title="Gute Leute und Aufträge für Zimmereien | High Level Performance",
     desc="Das Leuchtturm-System für Zimmereien und Holzbau im Nordwesten: Website mit Bewerbung in 60 Sekunden plus Anzeigen. Kostenloser Entwurf in 24 Stunden.",
     nav='<a href="#leistungen">Leistungen</a><a href="#ergebnis">Ergebnis</a><a href="#pakete">Pakete</a><a href="#faq">Fragen</a>',
@@ -256,6 +257,7 @@ HANDWERK = dict(
 )
 
 WEBSITE = dict(
+    slug="website-business",
     title="Websites, die selbst verkaufen | High Level Performance",
     desc="Websites und Onlineshops für Handwerk, Dienstleister und Händler: mit KI-Assistent, eigenem CRM und Marketingstrategie. Kostenloser Entwurf in 24 Stunden.",
     nav='<a href="#leistungen">Leistungen</a><a href="#pakete">Pakete</a><a href="#ablauf">Ablauf</a><a href="#faq">Fragen</a>',
@@ -308,5 +310,5 @@ def build(slug, cfg, src, form_start, wrap, danke):
         shutil.copy(R / danke, out / "danke/index.html")
     print("ok", slug)
 
-build("handwerk-neu", HANDWERK, "handwerk/index.html", '<div class="formbox">', False, "handwerk/danke/index.html")
-build("website-neu", WEBSITE, "website-business/index.html", '<form id="lpForm"', True, "website-business/danke/index.html")
+build("handwerk", HANDWERK, "handwerk-alt/index.html", '<div class="formbox">', False, "handwerk-alt/danke/index.html")
+build("website-business", WEBSITE, "website-business-alt/index.html", '<form id="lpForm"', True, "website-business-alt/danke/index.html")
