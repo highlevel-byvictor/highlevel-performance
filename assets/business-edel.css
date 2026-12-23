@@ -1,0 +1,302 @@
+/* Business-Seite: ruhiges, helles Design (Dez. 2026). Nur Gestaltung, keine Inhalte. Zum Zurücknehmen den <link> in business/index.html entfernen. */
+@font-face{font-family:IT;src:url(fonts/inter-tight-latin-300-normal.woff2) format("woff2");font-weight:300;font-display:swap}
+@font-face{font-family:IT;src:url(fonts/inter-tight-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:IT;src:url(fonts/inter-tight-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:IT;src:url(fonts/inter-tight-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+body.biz,body:has(#business){--f-body:IT,"Helvetica Neue",Arial,sans-serif;--f-mono:IT,"Helvetica Neue",Arial,sans-serif;--b-bg:#fff;--b-ink:#111;--b-muted:#666;--b-line:#e6e6e6;--b-navy:#111;background:#fff;color:#111}
+body #business{--soft:#f6f6f7;--r:20px;--f-brand:IT,"Helvetica Neue",Arial,sans-serif;background:#fff;color:#111;font-family:var(--f-body);font-size:17px;line-height:1.55}
+body #business .wrap{max-width:1360px;padding-inline:clamp(20px,3.4vw,48px)}
+body #business .logo .l1,body #business .logo .l2{font-family:Poppins,"Helvetica Neue",Arial,sans-serif}
+
+/* Schrift */
+body #business :is(h1,h2){font-family:var(--f-brand);font-weight:400;letter-spacing:-.035em;color:#111;text-shadow:none}
+body #business h2{font-size:clamp(34px,4.1vw,56px);line-height:1.08}
+body #business h3{font-family:var(--f-brand);font-weight:400;letter-spacing:-.025em;color:#111;font-size:clamp(22px,2vw,28px);line-height:1.18}
+body #business :is(h1,h2) em{font-style:normal;color:var(--b-blue);background:none;-webkit-text-fill-color:currentColor}
+body #business .eyebrow{font:400 15px/1.3 var(--f-body);letter-spacing:0;text-transform:none;color:#666;margin-bottom:16px}
+body #business .eyebrow::before{display:none}
+body #business .sec-head{max-width:820px;margin-bottom:clamp(32px,4vw,52px)}
+body #business .sec-head p{color:#666;font-size:18px;max-width:60ch;margin-top:16px}
+body #business .sec{padding-block:clamp(72px,8.5vw,128px);background:#fff;color:#111}
+
+/* Knöpfe */
+body #business .btn{font:500 14px/1 var(--f-body);letter-spacing:.03em;text-transform:uppercase;border-radius:999px;min-height:52px;padding:0 28px;justify-content:center;text-align:center;box-shadow:none;transition:background .25s,color .25s,transform .25s}
+body #business .btn-blue{background:#111;color:#fff;border:1px solid #111}
+body #business .btn-blue:hover{background:var(--b-blue);border-color:var(--b-blue);transform:translateY(-1px)}
+body #business .btn-ghost{background:#fff;color:#111;border:1px solid #d6d6d6}
+body #business .btn-ghost:hover{border-color:#111;color:#111}
+body #business .btn::before,body #business .btn::after{display:none}
+
+/* Technik-Deko aus */
+body #business :is(.bolts,#sysNet,.sys-bg,.ak-spark,.scan){display:none!important}
+body #business .b-hero h1 em svg{display:none}
+
+/* Kopfzeile */
+body #business .b-nav{background:rgba(255,255,255,.94);border-bottom:1px solid #ececec}
+body #business .b-nav nav{font-size:14px;font-weight:400;gap:26px}
+body #business .b-nav nav a{color:#111}
+body #business .b-nav .btn{min-height:42px;padding:0 20px;font-size:12.5px}
+
+/* Hero */
+body #business .b-hero{background:#fff;padding-block:clamp(28px,3.4vw,48px) clamp(48px,6vw,88px)}
+body #business .b-hero::before,body #business .b-hero::after,body #business .b-hero .hero-bg{display:none!important}
+body #business .b-hero .wrap{grid-template-columns:1fr 1fr;gap:clamp(32px,4.5vw,72px)}
+body #business .b-hero h1{font-size:clamp(42px,5vw,76px);line-height:1.02}
+body #business .b-hero h1 em{white-space:normal}
+body #business .b-hero .lead{font-size:18px;color:#555}
+body #business .b-hero .lead b{font-weight:500;color:#111}
+body #business .bz-hero-ck{color:#111;font-weight:400;font-size:15px;text-underline-offset:4px}
+body #business .b-hero .note{font-size:14px;color:#666}
+
+/* Zahlenleiste */
+body #business .nx-stats{background:#fff;border:0;color:#111;padding-block:0 clamp(24px,3vw,40px)}
+body #business .nx-stats .wrap{gap:16px}
+body #business .nx-stats .wrap>div{background:var(--soft);border:0;border-radius:var(--r);padding:26px;text-align:left;box-shadow:none}
+body #business .nx-stats b{font:300 clamp(40px,4.4vw,64px)/1 var(--f-brand);letter-spacing:-.05em;color:#111;background:none;-webkit-text-fill-color:#111;text-shadow:none}
+body #business .nx-stats span{color:#666;font-size:15px}
+
+/* Karten allgemein */
+body #business :is(.ref,.bv,.bz-ew-card,.svc,.tm,.plan,.sys-step,.nx-vn-col,.bz-fw-col,.bz-ab-pic,.bz-hb-answer,.bz-tip,.ak-card){background:#fff;color:#111;border:1px solid #e6e6e6;border-radius:var(--r);box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+body #business :is(.ref,.bv,.bz-ew-card,.svc,.tm,.plan,.sys-step,.nx-vn-col,.bz-fw-col,.bz-ab-pic,.bz-hb-answer,.bz-tip,.ak-card)::before,
+body #business :is(.ref,.bv,.bz-ew-card,.svc,.tm,.plan,.sys-step,.bz-hb-answer,.ak-card)::after{display:none}
+
+/* ---- Feinschliff je Abschnitt ---- */
+body #business svg:is([class*=bolt]){display:none!important}
+body #business .sec::before,body #business .sec::after{display:none!important}
+
+/* Hero: Text links, Film rechts */
+body #business .nx-hero .wrap{align-items:center;gap:clamp(32px,4.5vw,72px)}
+@media (min-width:1000px){
+body #business .nx-hero .wrap{grid-template-columns:1.06fr .94fr!important}
+body #business .nx-hero-vid.bz-wide.bz-sq .spot-box{max-width:none}
+body #business .b-hero h1{font-size:clamp(44px,4.7vw,74px)}
+}
+body #business .spot-box{border-radius:var(--r)!important;box-shadow:none;background:var(--soft)}
+body #business .spot-play{background:#fff;color:#111;border:0;font:500 15px/1 var(--f-body);backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:0 6px 24px -10px rgba(0,0,0,.35);padding:7px 20px 7px 7px}
+body #business .spot-play:hover{background:#fff}
+body #business .spot-play span{width:40px;height:40px;background:#111;color:#fff;animation:none;box-shadow:none}
+body #business .spot-play svg{width:16px;height:16px}
+body #business .nx-vid-cap{font-size:14px;letter-spacing:0;text-transform:none;color:#666}
+
+/* Referenzen */
+body #business .ref{padding:14px 14px 24px}
+body #business .ref-logo{border:0;background:var(--soft);border-radius:14px}
+body #business .ref-logo.dark{background:#111}
+body #business .ref>:not(.ref-logo){margin-left:8px;margin-right:8px}
+body #business .ref-meta{font-size:14px;letter-spacing:0;text-transform:none;color:#666}
+body #business .ref h3{font-size:22px}
+body #business .ref-link{color:#111;font-weight:400}
+body #business .ref-more{background:var(--soft);border-color:var(--soft);padding:26px}
+body #business .ref-more>*{margin-inline:0!important}
+body #business .ref-more .ref-did{color:#666}
+body #business .refs-btn{background:#fff;border:1px solid #d6d6d6;color:#111;box-shadow:none}
+body #business .refs-btn:hover{background:#111;color:#fff;border-color:#111}
+
+/* Zitat */
+body #business .hlp-quote{background:#fff;padding:clamp(40px,5vw,72px) clamp(20px,3.4vw,48px)}
+body #business .hlp-quote figure{max-width:1264px;background:var(--soft);border-radius:24px;padding:clamp(32px,6vw,88px) clamp(24px,6vw,88px)}
+body #business .hlp-quote blockquote{font-family:var(--f-brand);font-weight:300;letter-spacing:-.04em;color:#111;font-size:clamp(30px,4.3vw,62px)}
+body #business .hlp-quote figcaption{font-family:var(--f-body);color:#666}
+body #business .hlp-quote figcaption b{color:#111;font-weight:500}
+
+/* Vorher / Nachher, Für wen */
+body #business .nx-vn-mid span{background:#111;box-shadow:none;font-size:18px}
+body #business :is(.nx-vn-col,.bz-fw-col){padding:clamp(24px,2.6vw,38px)}
+body #business :is(.nx-vn-col,.bz-fw-col) li{color:#111;font-weight:400;font-size:17px}
+body #business :is(.nx-vn-col.no,.bz-fw-col.no){background:var(--soft);border-color:var(--soft)}
+body #business :is(.nx-vn-col.no,.bz-fw-col.no) li{color:#666}
+
+/* Geschichten */
+body #business .hs-card{border-radius:var(--r);box-shadow:none}
+body #business .hs-card:hover{box-shadow:none}
+body #business .hs-card::after{background:linear-gradient(180deg,rgba(17,17,17,0),rgba(17,17,17,.9) 55%,#111)}
+body #business .hs-play{background:#fff;color:#111;box-shadow:none;width:58px;height:58px;margin:-29px 0 0 -29px}
+body #business .hs-play svg,body #business .hs-play svg *{fill:#111}
+body #business .hs-cap b{font-weight:400;font-size:22px;letter-spacing:-.025em}
+body #business .hs-cap em{color:rgba(255,255,255,.75)}
+
+/* Diagnose und Einwände */
+body #business .bz-hb-answer{background:var(--soft);border-color:var(--soft);padding:clamp(24px,2.6vw,38px)}
+body #business .bz-hb-answer b{color:#111;font-weight:400;font-size:26px;letter-spacing:-.025em}
+body #business .bz-hb-answer p{color:#666}
+body #business .bz-ew-card{padding:clamp(22px,2.2vw,32px)}
+body #business .bz-ew-card q{font-weight:400;font-size:22px;line-height:1.22;letter-spacing:-.02em;color:#111}
+body #business .bz-ew-card p{color:#666}
+body #business .bz-proof{background:var(--soft);color:#444;border:0;border-radius:12px;font-weight:400}
+
+/* 3 Schritte */
+body #business .sys-row::before{display:none!important}
+body #business .sys-row .sys-step{background:#fff!important;border:1px solid #e6e6e6!important;border-radius:var(--r)!important;box-shadow:none!important;backdrop-filter:none;-webkit-backdrop-filter:none}
+body #business .sys-step .n{width:auto;height:auto;display:block;background:none;border:0;box-shadow:none;color:#666;font-size:15px;margin:22px 0 6px!important;border-radius:0}
+body #business .sys-step p{color:#666;max-width:none}
+body #business .bz-step-img{-webkit-mask-image:none!important;mask-image:none!important;opacity:1;height:250px!important;margin-bottom:0!important;border-radius:0}
+body #business .bz-inbox{background:#111}
+body #business .bz-inbox .bi-badge{box-shadow:none}
+
+/* Leistungen, Team */
+body #business .svc-img{margin-bottom:0}
+body #business .svc-img::before{background:none!important}
+body #business :is(.svc-img,.tm-img)::after{display:none}
+body #business .svc .ic{display:none}
+body #business .svc h3{padding-top:24px}
+body #business .svc p,body #business .tm p{color:#666}
+body #business .team-head h3{font-size:clamp(28px,3vw,42px)}
+body #business .tm figcaption b{font-weight:400;font-size:22px;letter-spacing:-.025em;color:#111}
+body #business .tm-role{color:#666;font-size:14px;letter-spacing:0;text-transform:none}
+
+/* Anfragesystem: ein ruhiges Farbfeld */
+body #business .aktion{background:#fff;padding:0 clamp(12px,1.7vw,24px)}
+body #business .aktion::before,body #business .aktion::after{display:none}
+body #business .aktion>svg{display:none}
+body #business .aktion .ak-grid{max-width:1392px;border-radius:28px;background:linear-gradient(135deg,#0f5fd0,#1877F2 55%,#38C8FF);padding:clamp(28px,4.4vw,64px)}
+body #business .aktion h2,body #business .aktion h2 em{color:#fff}
+body #business .aktion .ak-copy>p,body #business .aktion .ak-copy>p b{color:rgba(255,255,255,.94);font-weight:400}
+body #business .ak-live{background:rgba(0,0,0,.18);border:0;color:#fff;font-size:14px;letter-spacing:0;text-transform:none}
+body #business .ak-live i{background:#fff;animation:none}
+body #business .ak-feat li{background:rgba(0,0,0,.2);border:0;color:#fff}
+body #business .ak-feat b{font-weight:500}
+body #business .ak-card{border:0;padding:clamp(24px,2.6vw,38px)}
+body #business .ak-card .ak-k{color:#666;font-size:14px;letter-spacing:0;text-transform:none}
+body #business .ak-card .ak-price{color:#111;font-weight:300;letter-spacing:-.05em;text-shadow:none}
+body #business .ak-card :is(.ak-price small,.ak-was,.ak-was b,.ak-fine){color:#666;letter-spacing:0}
+body #business .ak-card .ak-was b{color:#111;font-weight:500}
+body #business .ak-card .ak-gs{background:var(--soft);border:0;color:#666;border-radius:14px}
+body #business .ak-card .ak-gs b{color:#111;font-weight:500;letter-spacing:0;text-transform:none}
+
+/* Über Viktor */
+body #business .nx-pic{border-radius:var(--r);box-shadow:none}
+body #business .nx-firms div{background:var(--soft);box-shadow:none;border-radius:16px}
+body #business .nx-firms b{color:#111;font-weight:400;font-size:20px}
+body #business .nx-firms span{color:#666}
+body #business .nx-firms img{left:auto;width:38%;-webkit-mask-image:none;mask-image:none}
+
+/* Stimmen */
+body #business .bv blockquote{font-weight:400;font-size:18px;color:#111}
+body #business .bv figcaption b{font-weight:500}
+body #business .bv figcaption span{color:#666;font-size:13.5px;letter-spacing:0;text-transform:none}
+body #business .bv-note a{color:#111;font-weight:400}
+body #business .bv-rail{margin-top:32px}
+
+/* Selbst-Check */
+body #business .bz-ck-box{background:var(--soft);color:#111;border-radius:28px;box-shadow:none}
+body #business .bz-ck-bg{display:none}
+body #business .bz-ck-intro{text-shadow:none}
+body #business .bz-ck-intro::after{content:"";display:block;margin-top:28px;border-radius:var(--r);aspect-ratio:4/5;max-height:560px;width:100%;background:url(biz-check-handwerker-v1.jpg) 60% 30%/cover}
+body #business .bz-ck-intro p{color:#666}
+body #business .bz-ck legend{font-weight:400;font-size:20px;letter-spacing:-.02em;color:#111}
+body #business .bz-ck label{background:#fff;border:1px solid #e6e6e6;color:#111;min-height:48px}
+body #business .bz-ck label:has(input:checked){background:#fff;border-color:#111;box-shadow:inset 0 0 0 1px #111}
+body #business .bz-ck input{accent-color:#111}
+
+/* Pakete */
+body #business .plan{padding:clamp(26px,2.8vw,40px)}
+body #business .plans{max-width:none!important}
+body #business .plan.top{background:var(--soft);border-color:var(--soft)}
+body #business .plan .tag{color:#666;font-size:14px;letter-spacing:0;text-transform:none}
+body #business .plan .badge{background:linear-gradient(90deg,#1877F2,#38C8FF);color:#fff;border:0;font-size:13px}
+body #business .plan h3{font-size:clamp(30px,3vw,42px)}
+body #business .plan .for{color:#666}
+body #business .plan li{color:#111}
+
+/* Versprechen */
+body #business .nx-g-box{background:var(--soft);border:0;border-radius:28px;box-shadow:none}
+body #business .nx-g-box h2{font-size:clamp(34px,4.1vw,56px);font-weight:400}
+body #business .nx-g-seal{background:#fff;color:#111;box-shadow:none}
+body #business .nx-g-seal b{font-weight:300;letter-spacing:-.05em}
+body #business .nx-g-seal span{color:#666;letter-spacing:0;text-transform:none;font-size:14px}
+body #business .nx-g-pic::after{display:none}
+
+/* Ablauf */
+body #business .bz-ab-pic img{-webkit-mask-image:none!important;mask-image:none!important;height:280px;margin-bottom:0}
+body #business .bz-ab-row li.bz-ab-pic::before{display:none}
+body #business .bz-ab-row li.bz-ab-pic b{font-weight:400;font-size:24px;letter-spacing:-.025em;margin-top:22px}
+body #business .bz-ab-pic span{color:#666}
+body #business .bz-tip{background:var(--soft);border-color:var(--soft)}
+body #business .bz-tip b{font-weight:400;font-size:22px;letter-spacing:-.02em}
+body #business .bz-tip strong{font-weight:500}
+
+/* Fragen: Liste statt Chat-Blasen */
+body #business .chat{max-width:none;gap:0;border-top:1px solid #e6e6e6}
+body #business .chat .q{justify-self:stretch;max-width:none;width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;background:none;color:#111;border-radius:0;border-bottom:1px solid #e6e6e6;padding:24px 0;font-weight:400;font-size:clamp(18px,1.6vw,22px);letter-spacing:-.015em;box-shadow:none}
+body #business .chat .q::after{font-size:24px;font-weight:300;color:#111;opacity:1}
+body #business .chat .q:has(+.a:not([hidden])){border-bottom-color:transparent}
+body #business .chat .a{justify-self:stretch;max-width:none;background:none;border:0;border-bottom:1px solid #e6e6e6;border-radius:0;box-shadow:none;color:#666;padding:0 60px 26px 0;font-size:17px}
+
+/* Kontakt */
+body #business .contact{background:var(--soft);color:#111;border-radius:28px;box-shadow:none;padding:clamp(24px,4.4vw,64px)!important}
+body #business .contact::before,body #business .contact>.sys-bolts{display:none!important}
+body #business .contact>.ct-bg{display:none!important}
+body #business .contact>div::after{content:"";display:block;margin-top:32px;border-radius:var(--r);aspect-ratio:4/3;background:url(biz-cta-v4-desktop.jpg) 36% 20%/cover}
+body #business .contact h2{font-size:clamp(34px,4.1vw,56px);font-weight:400}
+body #business .contact :is(p,li){color:#666}
+body #business .contact ul li{color:#111}
+body #business .contact ul li::before{content:"✓ ";color:var(--b-blue)}
+body #business .contact form{background:#fff;border:0;border-radius:var(--r);box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;padding:clamp(20px,2.6vw,38px)}
+body #business .contact form label{color:#666;font-size:14px}
+body #business :is(.contact,.rvf,.b-nl) :is(input:not([type=checkbox]):not([type=radio]),select,textarea){background:#fff;color:#111;border:1px solid #dcdcdc;border-radius:12px;font:16px/1.4 var(--f-body);min-height:50px;box-shadow:none}
+body #business :is(.contact,.rvf,.b-nl) :is(input,select,textarea)::placeholder{color:#8a8a8a}
+body #business :is(.contact,.rvf,.b-nl) :is(input,select,textarea):focus{outline:2px solid #111;outline-offset:0}
+body #business .contact select option{color:#111;background:#fff}
+body #business .contact form .f-opt span{color:#666}
+
+/* Bewerten, Newsletter, Fuß */
+body #business .rvf-box{background:var(--soft);border:0;border-radius:28px;box-shadow:none}
+body #business .rvf label,body #business .rvf legend{font-weight:400;color:#444}
+body #business .rvf a{color:#111}
+body #business .b-nl .nl-box{background:var(--soft);color:#111;border-radius:28px;box-shadow:none}
+body #business .b-nl .nl-box::before,body #business .b-nl .nl-box::after{display:none}
+body #business .b-nl .nl-k{color:#666;font-size:15px;letter-spacing:0;text-transform:none}
+body #business .b-nl :is(p,.nl-ok){color:#666}
+body #business .b-nl .nl-ok a{color:#111}
+body #business .b-nl .btn{background:#111;color:#fff}
+body #business .b-foot{background:#fff;border-top:1px solid #ececec;color:#666}
+
+/* Handy */
+@media (max-width:640px){
+body #business .b-hero h1{font-size:clamp(38px,11vw,46px)}
+body #business h2{font-size:clamp(31px,8.6vw,38px)}
+body #business .btn{min-height:50px;padding:0 20px;font-size:13px;line-height:1.25}
+body #business .sec{padding-block:64px}
+body #business .bz-ck-intro::after{aspect-ratio:4/3}
+body #business .chat .a{padding-right:0}
+}
+
+/* Nacharbeit */
+body #business .nx-stats::before,body #business .nx-stats::after{display:none!important}
+body #business .sys-row{gap:20px}
+body #business .sys-row .sys-step{margin-right:0!important}
+body #business .bz-proof{padding:12px 16px!important}
+body #business .plan .tag,body #business .tm-role{text-transform:none!important}
+body #business .chat .who{color:#111;font-size:14px;letter-spacing:0;text-transform:none}
+body #business .bz-ab-row li.bz-ab-pic{align-content:start}
+body #business .contact select{appearance:none;-webkit-appearance:none;padding-right:40px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23111' stroke-width='1.5'/%3E%3C/svg%3E") right 16px center/12px 8px no-repeat}
+body #business .aktion{-webkit-mask-image:none!important;mask-image:none!important}
+body #business .aktion .ak-grid{-webkit-mask-image:none;mask-image:none}
+body #business .contact form label select,body #business .contact form select:not([type=x]):not([type=y]){background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23111' stroke-width='1.5'/%3E%3C/svg%3E") right 16px center/12px 8px no-repeat}
+body #business .nx-firms b{line-height:1.2}
+body #business .nx-firms img{object-position:75% 50%}
+body #business .ak-card .ak-price small{line-height:1.3}
+body #business .bz-hb-answer b{line-height:1.2;display:block;margin-bottom:10px}
+body #business .bz-ck legend{line-height:1.3}
+@media (max-width:640px){
+body #business .tm{padding-left:14px;border-radius:var(--r)}
+body #business .tm-img{border-radius:14px}
+}
+body #business :is(#b-kontakt,#b-pakete,#b-ablauf,#b-faq){scroll-margin-top:110px}
+
+/* Haupt-Buttons immer HLP-Blau */
+body #business .btn-blue,body #business .b-nl .btn{background:var(--b-blue);border-color:var(--b-blue);color:#fff}
+body #business .btn-blue:hover,body #business .b-nl .btn:hover{background:#0f5fd0;border-color:#0f5fd0;color:#fff}
+body #business .aktion .btn-blue{color:#fff}
+
+/* Karten „Kommt Ihnen davon etwas bekannt vor?“: Foto + Markenblau */
+body #business .bz-ew-card.bz-kennt{position:relative;isolation:isolate;overflow:hidden;min-height:500px;justify-content:flex-end;gap:12px;border:0;background:#0A2A66;color:#fff}
+body #business .bz-kennt img{position:absolute;inset:0 0 auto 0;width:100%;height:68%;object-fit:cover;z-index:-2;filter:saturate(.55) contrast(1.12) brightness(.82);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+body #business .bz-ew-card.bz-kennt::after{content:"";display:block;position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,42,102,.28) 0%,rgba(24,119,242,.12) 26%,rgba(11,48,122,.72) 52%,#0A2A66 67%,#071d4a 100%)}
+body #business .bz-ew-card.bz-kennt:hover img{transform:scale(1.05)}
+body #business .bz-ew-card.bz-kennt q{color:#fff;font-size:24px}
+body #business .bz-ew-card.bz-kennt p{color:rgba(255,255,255,.88)}
+@media (max-width:640px){body #business .bz-ew-card.bz-kennt{min-height:480px}}
+@media (prefers-reduced-motion:reduce){body #business .bz-kennt img{transition:none}}
+body #business .bz-kennt img{object-position:50% 12%}
+@media (min-width:600px) and (max-width:900px){body #business .bz-hb-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
