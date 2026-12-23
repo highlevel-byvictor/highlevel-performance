@@ -18,6 +18,7 @@ def parts(path, form_start, form_wrap):
         form = form + "</div>"  # form_start beginnt bei <div class="formbox">
     scripts = s[s.index("</footer>") + len("</footer>"):].replace("</body></html>", "").replace("</body>", "").replace("</html>", "")
     scripts = re.sub(r"<script>\(function\(\)\{var p=document.getElementById\('prog'\).*?</script>", "", scripts, flags=re.S)
+    scripts = re.sub(r'<div id="stick">.*?</div>', "", scripts, flags=re.S)
     m = re.search(r'<script>function loadScript.*?</script>', s, re.S)
     return form, scripts, (m.group(0) if m else "")
 
