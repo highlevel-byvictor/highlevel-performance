@@ -22,6 +22,25 @@ def parts(path, form_start, form_wrap):
     m = re.search(r'<script>function loadScript.*?</script>', s, re.S)
     return form, scripts, (m.group(0) if m else "")
 
+BLAU = '\n/* Haupt-Buttons immer im HLP-Blau */\n.pill,.formbox .btn{background:#1877F2;color:#fff;border-color:#1877F2}\n.pill:hover,.formbox .btn:hover{background:#0F66D8}\n.panel .pill{box-shadow:0 0 0 2px #fff}\n'
+
+
+def seo_kopf(c):
+    """Vorschaubild und strukturierte Daten; Firmendaten kommen aus webdesign-osnabrueck/."""
+    import json, os
+    B = "https://www.highlevel-performance.de/"; u = f'{B}{c["slug"]}/'
+    src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "webdesign-osnabrueck", "index.html"), encoding="utf-8").read()
+    org = next(g for g in json.loads(re.search(r'ld\+json">(.*?)</script>', src, re.S).group(1))["@graph"] if g["@type"] == "ProfessionalService")
+    plain = lambda x: re.sub("<[^>]+>", "", x)
+    svc = "Websites und Anzeigen für Zimmereien" if c["slug"] == "handwerk" else "Websites und Onlineshops für Betriebe"
+    g = [org, {"@type": "WebPage", "@id": u, "url": u, "name": c["title"], "description": c["desc"], "inLanguage": "de-DE", "about": {"@id": B + "#organisation"}},
+         {"@type": "Service", "name": svc, "serviceType": "Webdesign", "provider": {"@id": B + "#organisation"}, "url": u},
+         {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": plain(q), "acceptedAnswer": {"@type": "Answer", "text": plain(a)}} for q, a in c["faq"]]}]
+    return (f'<meta property="og:type" content="website"><meta property="og:url" content="{u}"><meta property="og:title" content="{c["title"]}"><meta property="og:description" content="{c["desc"]}">'
+            f'<meta property="og:image" content="{B}assets/{c["hero_img"]}"><meta property="og:locale" content="de_DE"><meta name="twitter:card" content="summary_large_image">'
+            '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": g}, ensure_ascii=False) + '</script>')
+
+
 CSS = r"""
 @font-face{font-family:IT;src:url(../assets/fonts/inter-tight-latin-300-normal.woff2) format("woff2");font-weight:300;font-display:swap}
 @font-face{font-family:IT;src:url(../assets/fonts/inter-tight-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
@@ -171,9 +190,9 @@ def page(c, form, scripts, metricool):
         r = c["res"]
         res = f'<section class="sec" id="ergebnis"><div class="w" style="text-align:center"><h2>{r["h"]}</h2><p class="sub" style="margin-inline:auto">{r["p"]}</p><div class="res">' + "".join(f'<div><b class="g">{n}</b><span>{t}</span></div>' for n, t in r["nums"]) + f'<div class="ph"><img src="../assets/{r["img"]}" alt="" loading="lazy"></div></div></div></section>'
     return f"""<!doctype html><html lang="de"><head><script>if(location.protocol==="http:"&&/highlevel-performance\\.de$/.test(location.hostname))location.replace("https://"+location.host+location.pathname+location.search+location.hash)</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{c["title"]}</title><meta name="description" content="{c["desc"]}"><link rel="canonical" href="https://www.highlevel-performance.de/{c["slug"]}/">
+<title>{c["title"]}</title><meta name="description" content="{c["desc"]}"><link rel="canonical" href="https://www.highlevel-performance.de/{c["slug"]}/">{seo_kopf(c)}
 <link rel="preload" href="../assets/fonts/inter-tight-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/fonts.css"><style>{CSS}{c.get("theme","")}</style>{metricool}</head><body>
+<link rel="stylesheet" href="../assets/fonts.css"><style>{CSS}{c.get("theme","")}{BLAU}</style>{metricool}</head><body>
 <div class="top">Kostenloser Entwurf in 24 Stunden · Erst sehen, dann zahlen</div>
 <header><div class="w"><nav>{c["nav"]}</nav>{LOGO}<a class="pill p-b" href="#fragebogen">Entwurf anfordern</a></div></header>
 <main>
@@ -218,7 +237,7 @@ MQ = ["Sichtbarkeit und Websites, die selbst verkaufen.", "Marketing mit HLP, le
 HANDWERK = dict(
     theme='\n:root{--acc:#9A5B2A;--acc2:#D9A066;--grad:linear-gradient(90deg,#7A4520,#C98B4F 60%,#E2B67E);--soft:#F4EDE3;--line:#E6DCCD;--mut:#6E6458}\nbody{background:#FFFCF7}\nheader{background:rgba(255,252,247,.92);border-bottom-color:var(--line)}\n.panel{background:linear-gradient(135deg,#4A2A12,#7A4520 50%,#B87A44)}\n.p-o{color:#7A4520}\n.dark::before{background:linear-gradient(90deg,#1E140C 35%,rgba(30,20,12,.35))}\n.dark{background-color:#1E140C}\n.proof i{background:#E2B67E;box-shadow:0 0 0 4px rgba(226,182,126,.3)}\n.res div{background:var(--soft)}\n.chip input:checked+span{background:#4A2A12;border-color:#4A2A12}\n.formbox .btn,.p-b{background:#2A1A0E}\nfooter{background:#F4EDE3}\n.mq div{color:#E2D3BF}\n.feat:hover,.feat.on{border-color:#C98B4F}\n',
     slug="handwerk",
-    title="Gute Leute und Aufträge für Zimmereien | High Level Performance",
+    title="Gute Leute und Aufträge für Zimmereien und Holzbau",
     desc="Das Leuchtturm-System für Zimmereien und Holzbau im Nordwesten: Website mit Bewerbung in 60 Sekunden plus Anzeigen. Kostenloser Entwurf in 24 Stunden.",
     nav='<a href="#leistungen">Leistungen</a><a href="#ergebnis">Ergebnis</a><a href="#pakete">Pakete</a><a href="#faq">Fragen</a>',
     hero_img="vm-p05.jpg", hero_pos="center 40%",
