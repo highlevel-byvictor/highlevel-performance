@@ -19,7 +19,16 @@
 
   function gt(){ window.dataLayer = window.dataLayer || []; if(!window.gtag){ window.gtag = function(){ dataLayer.push(arguments); }; } return window.gtag; }
 
+  /* Microsoft Clarity (Projekt "High Level Performance") nur mit Statistik-Einwilligung */
+  var CLARITY_ID = 'zxsz9p6pnp';
+  function clarity(c){
+    if(!c || !c.stat || !CLARITY_ID || window.clarity || document.querySelector('script[src*="clarity.ms/tag"]')) return;
+    (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src='https://www.clarity.ms/tag/'+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,'clarity','script',CLARITY_ID);
+    window.clarity('consent');
+  }
+
   function load(c){
+    clarity(c);
     if(c && c.mkt && !CFG.ADS_ID) meta(c);
     if(!c || !c.mkt || !CFG.ADS_ID || loaded) return;
     loaded = true;
@@ -75,7 +84,7 @@
     d.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;display:flex;justify-content:center;font:400 14px/1.5 Manrope,Arial,sans-serif';
     d.innerHTML = '<div style="max-width:720px;background:#fff;color:#0B1630;border:1px solid #DCE5F3;border-radius:16px;padding:18px 20px;box-shadow:0 24px 60px -20px rgba(10,42,102,.45)">'
       + '<b style="font:700 16px Poppins,Arial,sans-serif">Cookies &amp; Datenschutz</b>'
-      + '<p style="margin:6px 0 12px;color:#4A5874">Wir nutzen technisch notwendige Speicherung. Mit Ihrer Zustimmung setzen wir zusätzlich Statistik (Google Analytics) und Marketing (Meta-Pixel, Google Ads) ein, um unsere Seite und Werbung zu verbessern. Mehr in der <a href="/datenschutz/" style="color:#1877F2">Datenschutzerklärung</a>.</p>'
+      + '<p style="margin:6px 0 12px;color:#4A5874">Wir nutzen technisch notwendige Speicherung. Mit Ihrer Zustimmung setzen wir zusätzlich Statistik (Google Analytics, Microsoft Clarity) und Marketing (Meta-Pixel, Google Ads) ein, um unsere Seite und Werbung zu verbessern. Mehr in der <a href="/datenschutz/" style="color:#1877F2">Datenschutzerklärung</a>.</p>'
       + '<div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end">'
       + '<button type="button" data-c="no" style="font:600 14px Poppins,Arial;padding:10px 16px;border-radius:10px;border:1px solid #DCE5F3;background:#fff;color:#0B1630;cursor:pointer">Nur notwendige</button>'
       + '<button type="button" data-c="all" style="font:600 14px Poppins,Arial;padding:10px 16px;border-radius:10px;border:0;background:#1877F2;color:#fff;cursor:pointer">Alle akzeptieren</button>'
@@ -128,6 +137,9 @@
       fetch(hook, { method: 'POST', mode: 'no-cors', body: o, keepalive: true });
     }catch(e){}
   }
+
+  /* Clarity auf allen Seiten mit diesem Skript starten, wenn die Statistik-Einwilligung schon vorliegt */
+  (function(){ var c0 = getConsent(); if(c0) setTimeout(function(){ clarity(c0); }, 0); })();
 
   window.HLP_ADS = { load: load, conv: conv, quelle: quelle, banner: banner, hook: hook, doi: doi, config: CFG };
   load(getConsent());
