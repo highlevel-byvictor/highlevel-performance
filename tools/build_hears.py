@@ -242,7 +242,7 @@ HANDWERK = dict(
     nav='<a href="#leistungen">Leistungen</a><a href="#ergebnis">Ergebnis</a><a href="#pakete">Pakete</a><a href="#faq">Fragen</a>',
     hero_img="vm-p05.jpg", hero_pos="center 40%",
     h1="Mehr Aufträge. Und die Leute dafür.",
-    lead="Für Zimmereien in ganz Deutschland: eine Website, über die man sich in 60 Sekunden bewirbt, und Anzeigen, die die richtigen Leute dorthin bringen.",
+    lead="Für Zimmereien in ganz Deutschland: Wir bauen Ihre Website neu oder um, mit eigenen Fotos und Videos. Auf Wunsch kommt unser Kamerateam zu Ihnen und dreht vor Ort.",
     proof="Zimmerei aus dem Emsland: 30 Anfragen und 4 neue Mitarbeiter",
     vid_h="Ihr Betrieb gehört auf den Berg, nicht unter den Tisch.",
     vid_p="Eine Lampe stellt man nicht unter den Tisch, sondern so, dass alle ihr Licht sehen. Ihr Betrieb hat Können, gute Arbeit und gute Leute. Wir machen das sichtbar, wie ein Leuchtturm: für Kunden und für Fachkräfte.",
