@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-31_website-2027",
+ "stufe": "BOFU",
+ "branche": "Mittelstand (alle Branchen)",
+ "quelle": "Muster tokul.solutions https://www.tiktok.com/@tokul.solutions/video/7667146725215178016 (Keine Anfragen? Kostenloser Check, Angebot)",
+ "hook_overlay": "Bringt deine Website auch 2027\nwieder keine Anfragen?",
+ "segments": [
+  {
+   "text": "Bringt deine Website auch 2027 wieder keine Anfragen?",
+   "keywords": [
+    "keine",
+    "Anfragen"
+   ],
+   "shots": [
+    {
+     "query": "id:215751"
+    }
+   ]
+  },
+  {
+   "text": "Dann lass uns das ändern. Wir bauen Websites, die verkaufen. Neu oder aus deiner bestehenden Seite.",
+   "keywords": [
+    "verkaufen"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/hlp-website-business-scroll.mp4",
+     "start": 0,
+     "quelle": "eigene Bildschirmaufnahme"
+    }
+   ]
+  },
+  {
+   "text": "Mit KI-Chat, der Fragen beantwortet, und einem CRM, in dem jede Anfrage landet.",
+   "keywords": [
+    "KI-Chat",
+    "CRM"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/hlp-website-business-scroll.mp4",
+     "start": 6,
+     "quelle": "eigene Bildschirmaufnahme"
+    }
+   ]
+  },
+  {
+   "text": "Für Makler, Küchenstudios, Fahrschulen und Zimmereien.",
+   "keywords": [
+    "Makler"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_makler_hero.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    },
+    {
+     "clip": "../clips/beispiel_kueche_hero.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    },
+    {
+     "clip": "../clips/beispiel_fahrschule_nachher.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    },
+    {
+     "clip": "../clips/beispiel_zimmerei_nachher.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Und den ersten Entwurf siehst du kostenlos, bevor du dich entscheidest.",
+   "keywords": [
+    "kostenlos"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_zimmerei_geschichte.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Schreib mir ENTWURF als Nachricht.",
+   "keywords": [
+    "ENTWURF"
+   ],
+   "shots": [
+    {
+     "query": "id:204527"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir ENTWURF",
+  "sub": "Erster Website-Entwurf kostenlos",
+  "button": "Nachricht schreiben"
+ }
+}

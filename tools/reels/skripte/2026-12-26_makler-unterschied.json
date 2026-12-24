@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-26_makler-unterschied",
+ "stufe": "TOFU",
+ "branche": "Immobilienmakler",
+ "quelle": "Muster lukasbruckmann https://www.instagram.com/reel/DhBUX8bAnys/ (Drumherum entscheidet, Meinung)",
+ "hook_overlay": "Zwei Makler. Der Unterschied\nist nicht die Arbeit.",
+ "segments": [
+  {
+   "text": "Zwei Makler in deiner Stadt. Der Unterschied ist nicht, wie gut sie verkaufen.",
+   "keywords": [
+    "Unterschied"
+   ],
+   "shots": [
+    {
+     "query": "id:9741"
+    },
+    {
+     "query": "id:130647"
+    }
+   ]
+  },
+  {
+   "text": "Das können beide. Nur sieht der Eigentümer das nicht.",
+   "keywords": [
+    "Eigentümer"
+   ],
+   "shots": [
+    {
+     "query": "id:214734"
+    }
+   ]
+  },
+  {
+   "text": "Er sieht das Drumherum. Und zuerst sieht er deine Website.",
+   "keywords": [
+    "Website"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_makler_a_ohne.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Begrüßung und Objektsuche? Dann bist du austauschbar.",
+   "keywords": [
+    "austauschbar"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_makler_a_scroll.mp4",
+     "start": 1,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Hauswert-Button, verkaufte Häuser aus der Region, dein Ablauf. Dann bist du der, den er anruft.",
+   "keywords": [
+    "anruft"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_makler_hero.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    },
+    {
+     "clip": "../clips/beispiel_makler_verkauft.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    },
+    {
+     "clip": "../clips/beispiel_makler_schritte.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Schreib mir CHECK als Nachricht und hol dir den kostenlosen Guide.",
+   "keywords": [
+    "CHECK"
+   ],
+   "shots": [
+    {
+     "query": "id:142641"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir CHECK",
+  "sub": "Kostenloser Sichtbarkeits-Guide",
+  "button": "Nachricht schreiben"
+ }
+}

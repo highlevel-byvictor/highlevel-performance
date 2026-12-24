@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Macht aus den Vollseiten-PNGs (aufnahme.js) Scroll-Clips 1080x1920 mit Kennzeichnung „Beispiel-Website“.
-Aufruf: python3 szenen.py SHOTS_ORDNER ZIEL_ORDNER. Szene = Seite, Buchstabe (oder ""), Keyframes (Sekunde, y)."""
+Aufruf: python3 szenen.py SHOTS_ORDNER ZIEL_ORDNER [szene1,szene2]. Szene = Seite, Buchstabe (oder ""), Keyframes (Sekunde, y)."""
 import subprocess, sys, os
 from PIL import Image, ImageDraw, ImageFont
 F = "/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf"
@@ -20,6 +20,15 @@ SZ = {
  "fahrschule_vorher_scroll": ("fahrschule_a", "", [(0, 100), (4, 1318)]),
  "fahrschule_nachher": ("fahrschule_b", "", [(0, 0), (6, 40)]),
  "fahrschule_nachher_scroll": ("fahrschule_b", "", [(0, 1180), (5, 1318)]),
+ # Woche 4 (26.12.2026 bis 01.01.2027)
+ "zimmerei_vorher": ("zimmerei_a", "", [(0, 0), (6, 40)]),
+ "zimmerei_vorher_scroll": ("zimmerei_a", "", [(0, 300), (5, 1450)]),
+ "zimmerei_nachher": ("zimmerei_b", "", [(0, 0), (6, 60)]),
+ "zimmerei_geschichte": ("zimmerei_b", "", [(0, 1850), (5, 2700)]),
+ "zimmerei_ablauf": ("zimmerei_b", "", [(0, 4300), (5, 4700)]),
+ "kueche_v1": ("kueche_1", "1", [(0, 0), (6, 40)]),
+ "kueche_v2": ("kueche_2", "2", [(0, 0), (6, 40)]),
+ "kueche_v3": ("kueche_3", "3", [(0, 0), (6, 40)]),
 }
 def badge(letter, p):
     im = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
@@ -31,7 +40,9 @@ def badge(letter, p):
         d.text((920, 180), letter, font=g, fill="white", anchor="mm")
     im.save(p)
 shots, out = sys.argv[1:3]; os.makedirs(out, exist_ok=True)
+only = sys.argv[3].split(",") if len(sys.argv) > 3 else None  # optional: nur diese Szenen
 for n, (page, let, kf) in SZ.items():
+    if only and n not in only: continue
     e = str(kf[-1][1])
     for (t0, y0), (t1, y1) in reversed(list(zip(kf, kf[1:]))):
         u = f"((t-{t0})/{t1 - t0})"; e = f"if(lt(t,{t1}),{y0}+({y1 - y0})*{u}*{u}*(3-2*{u}),{e})"

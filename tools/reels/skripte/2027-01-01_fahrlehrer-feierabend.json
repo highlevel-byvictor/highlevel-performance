@@ -1,0 +1,91 @@
+{
+ "id": "2027-01-01_fahrlehrer-feierabend",
+ "stufe": "TOFU",
+ "branche": "Fahrschulen",
+ "quelle": "Muster lukasbruckmann https://www.instagram.com/reel/DfaUrdEjIBa/ (Ehrliche Frage: Feierabend, Frage)",
+ "hook_overlay": "Ehrliche Frage an Fahrlehrer:\nWann hattest du Feierabend?",
+ "segments": [
+  {
+   "text": "Ehrliche Frage an Fahrlehrer: Wann hattest du zuletzt Feierabend ohne Handy?",
+   "keywords": [
+    "Feierabend"
+   ],
+   "shots": [
+    {
+     "query": "id:133699"
+    }
+   ]
+  },
+  {
+   "text": "Abends kommen die Nachrichten. Wann ist der nächste Kurs? Wie melde ich mich an?",
+   "keywords": [
+    "Nachrichten"
+   ],
+   "shots": [
+    {
+     "query": "id:202987"
+    },
+    {
+     "query": "id:9490"
+    }
+   ]
+  },
+  {
+   "text": "Immer dieselben Fragen. Und du beantwortest jede selbst.",
+   "keywords": [
+    "selbst"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_fahrschule_vorher_scroll.mp4",
+     "start": 1,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Stell die Antworten auf die Website: Kurstermine, Ablauf, Anmeldung online.",
+   "keywords": [
+    "Anmeldung"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_fahrschule_nachher_scroll.mp4",
+     "start": 1,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Und was dann noch offen ist, beantwortet ein KI-Chat. Auch um zehn Uhr abends.",
+   "keywords": [
+    "KI-Chat"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_fahrschule_nachher.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Guter Vorsatz für 2027? Schreib mir CHECK als Nachricht und hol dir den kostenlosen Guide.",
+   "keywords": [
+    "CHECK"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_fahrschule_nachher.mp4",
+     "start": 2,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir CHECK",
+  "sub": "Kostenloser Sichtbarkeits-Guide",
+  "button": "Nachricht schreiben"
+ }
+}

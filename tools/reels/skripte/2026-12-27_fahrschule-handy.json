@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-27_fahrschule-handy",
+ "stufe": "TOFU",
+ "branche": "Fahrschulen",
+ "quelle": "Muster hamzahbuilds https://www.instagram.com/reel/De0Mqqnpnor/ (Handy-Ansicht, vorher/nachher)",
+ "hook_overlay": "Fahrschulen: So sieht eure\nSeite auf dem Handy aus.",
+ "segments": [
+  {
+   "text": "Fahrschulen, so sieht eure Website auf dem Handy aus.",
+   "keywords": [
+    "Handy"
+   ],
+   "shots": [
+    {
+     "query": "id:202987"
+    }
+   ]
+  },
+  {
+   "text": "Erst ein großes Bild. Dann scrollen, scrollen. Die Kurstermine kommen ganz unten.",
+   "keywords": [
+    "Kurstermine"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_fahrschule_vorher.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    },
+    {
+     "clip": "../clips/beispiel_fahrschule_vorher_scroll.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Dabei hat ein Siebzehnjähriger nur eine Frage: Wann geht es los?",
+   "keywords": [
+    "Wann"
+   ],
+   "shots": [
+    {
+     "query": "id:9490"
+    }
+   ]
+  },
+  {
+   "text": "Also gehören der nächste Kurstermin und ein auffälliger Anmelde-Button nach oben.",
+   "keywords": [
+    "Kurstermin"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_fahrschule_nachher_scroll.mp4",
+     "start": 1,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Ein Blick, ein Tipp, angemeldet.",
+   "keywords": [
+    "angemeldet"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_fahrschule_nachher.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Schreib mir CHECK als Nachricht und hol dir den kostenlosen Guide.",
+   "keywords": [
+    "CHECK"
+   ],
+   "shots": [
+    {
+     "query": "id:208770"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir CHECK",
+  "sub": "Kostenloser Sichtbarkeits-Guide",
+  "button": "Nachricht schreiben"
+ }
+}

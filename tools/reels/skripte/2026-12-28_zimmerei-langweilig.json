@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-28_zimmerei-langweilig",
+ "stufe": "TOFU",
+ "branche": "Zimmereien",
+ "quelle": "Muster jpwebstudio https://www.tiktok.com/@jpwebstudio/video/7695316665868799264 (Handwerker-Website nicht langweilig, Showcase vorher/nachher)",
+ "hook_overlay": "Wer sagt, dass eine Zimmerei-\nWebsite langweilig sein muss?",
+ "segments": [
+  {
+   "text": "Wer sagt eigentlich, dass eine Zimmerei-Website langweilig sein muss?",
+   "keywords": [
+    "langweilig"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_zimmerei_vorher.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Herzlich willkommen, kompetenter Partner, eine Liste mit Leistungen. Kennt man.",
+   "keywords": [
+    "Kennt"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_zimmerei_vorher_scroll.mp4",
+     "start": 1,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Jetzt dieselbe Zimmerei. Nur anders gezeigt.",
+   "keywords": [
+    "anders"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_zimmerei_nachher.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Ein Projekt mit seiner Geschichte. Holz aus der eigenen Halle.",
+   "keywords": [
+    "Geschichte"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_zimmerei_geschichte.mp4",
+     "start": 1,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Ein klarer Ablauf bis zum Aufrichten. Und ein Button: Projekt anfragen.",
+   "keywords": [
+    "Projekt",
+    "anfragen"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_zimmerei_ablauf.mp4",
+     "start": 1,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Gleiche Arbeit. Aber jetzt sieht man sie.",
+   "keywords": [
+    "sieht"
+   ],
+   "shots": [
+    {
+     "query": "id:4974"
+    }
+   ]
+  },
+  {
+   "text": "Schreib mir CHECK als Nachricht und hol dir den kostenlosen Guide.",
+   "keywords": [
+    "CHECK"
+   ],
+   "shots": [
+    {
+     "query": "id:168343"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir CHECK",
+  "sub": "Kostenloser Sichtbarkeits-Guide",
+  "button": "Nachricht schreiben"
+ }
+}

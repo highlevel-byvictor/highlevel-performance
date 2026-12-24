@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-29_kueche-welcher-button",
+ "stufe": "TOFU",
+ "branche": "Küchenstudios",
+ "quelle": "Muster webdesign.melissa https://www.instagram.com/reel/DffDEiAAuD9/ (1, 2 oder 3, Farbe entscheidet Klick)",
+ "hook_overlay": "Küchenstudios: 1, 2 oder 3?\nWelchen Button tippst du?",
+ "segments": [
+  {
+   "text": "Küchenstudios: Eins, zwei oder drei? Welchen Button tippst du an?",
+   "keywords": [
+    "Button"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_kueche_v1.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    },
+    {
+     "clip": "../clips/beispiel_kueche_v2.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    },
+    {
+     "clip": "../clips/beispiel_kueche_v3.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Eins: passt schön zur Küche. Und verschwindet genau deshalb.",
+   "keywords": [
+    "verschwindet"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_kueche_v1.mp4",
+     "start": 1,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Drei: elegant. Aber man übersieht ihn leicht.",
+   "keywords": [
+    "übersieht"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_kueche_v3.mp4",
+     "start": 1,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Zwei: eine eigene Farbe, die sonst nirgends vorkommt.",
+   "keywords": [
+    "eigene",
+    "Farbe"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_kueche_v2.mp4",
+     "start": 1,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Meine Wahl ist zwei. Ein Button muss auffallen, nicht passen.",
+   "keywords": [
+    "auffallen"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_kueche_button.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Schreib mir CHECK als Nachricht und hol dir den kostenlosen Guide.",
+   "keywords": [
+    "CHECK"
+   ],
+   "shots": [
+    {
+     "query": "id:174003"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir CHECK",
+  "sub": "Kostenloser Sichtbarkeits-Guide",
+  "button": "Nachricht schreiben"
+ }
+}

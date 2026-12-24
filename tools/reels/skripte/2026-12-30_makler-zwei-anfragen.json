@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-30_makler-zwei-anfragen",
+ "stufe": "MOFU",
+ "branche": "Immobilienmakler",
+ "quelle": "Muster lukasbruckmann https://www.instagram.com/reel/DfknvR3huMe/ (Zwei Betriebe, dieselbe Anfrage, Story)",
+ "hook_overlay": "Zwei Makler, dieselbe Anfrage.\nNur einer bekommt den Termin.",
+ "segments": [
+  {
+   "text": "Zwei Makler bekommen am Sonntagabend dieselbe Anfrage: Was ist mein Haus wert?",
+   "keywords": [
+    "dieselbe",
+    "Anfrage"
+   ],
+   "shots": [
+    {
+     "query": "id:215189"
+    },
+    {
+     "clip": "../clips/beispiel_makler_form.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Der eine sieht sie am Montag im Postfach. Zwischen allen anderen Mails.",
+   "keywords": [
+    "Montag"
+   ],
+   "shots": [
+    {
+     "query": "id:95122"
+    }
+   ]
+  },
+  {
+   "text": "Beim anderen antwortet der KI-Chat auf der Website sofort und fragt nach Ort und Haustyp.",
+   "keywords": [
+    "KI-Chat"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_makler_form.mp4",
+     "start": 1,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Die Anfrage landet im CRM. Mit Erinnerung für den Rückruf am Montag früh.",
+   "keywords": [
+    "CRM"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_makler_schritte.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Was meinst du, wer den Termin bekommt?",
+   "keywords": [
+    "Termin"
+   ],
+   "shots": [
+    {
+     "query": "id:211204"
+    }
+   ]
+  },
+  {
+   "text": "Willst du das für dein Büro sehen? Schreib mir ENTWURF als Nachricht.",
+   "keywords": [
+    "ENTWURF"
+   ],
+   "shots": [
+    {
+     "query": "id:142641"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir ENTWURF",
+  "sub": "Erster Website-Entwurf kostenlos",
+  "button": "Nachricht schreiben"
+ }
+}

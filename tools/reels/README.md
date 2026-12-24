@@ -22,3 +22,8 @@
 - Eigene Beispiel-Websites (fiktiv, im Bild als „Beispiel-Website“ gekennzeichnet) unter `demo/`: `node demo/aufnahme.js SHOTS`, dann `python3 demo/szenen.py SHOTS clips` → `clips/beispiel_*.mp4`. Fotos: Pixabay.
 - Aussprache kostenlos prüfen: Sprachspur lokal mit faster-whisper (small) transkribieren.
 - Wochentage: Die Pläne Woche 1 und 2 haben die Wochentage um einen Tag verschoben (12.12.2026 ist ein Samstag). Datum gilt.
+
+## Stand 24.12.2026 (Woche 4, Sa 26.12.2026 bis Fr 01.01.2027)
+- Neue Beispiel-Seiten: `demo/zimmerei_a.html` (vorher), `demo/zimmerei_b.html` (nachher), `demo/kueche_1..3.html` (drei Button-Varianten). Aufnahme: `node demo/aufnahme2.js SHOTS`, dann `python3 demo/szenen.py SHOTS clips szene1,szene2` (drittes Argument = nur diese Szenen).
+- Pixabay liefert beim Download per Python teils 429. Ausweg: Clip vorher mit curl nach `~/.hlp/cache/px_<id>.mp4` laden, Renderer nimmt dann den Cache. Renders nacheinander, nicht parallel.
+- Ab 18.12.2026 fest eingeplant (draft false, autoPublish true), nicht mehr als Entwurf.
