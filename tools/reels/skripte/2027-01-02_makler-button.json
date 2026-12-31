@@ -1,0 +1,90 @@
+{
+ "id": "2027-01-02_makler-button",
+ "stufe": "TOFU",
+ "branche": "Immobilienmakler",
+ "quelle": "Muster noah.pscheidt https://www.instagram.com/reel/Dgzwv-goVh4/ (Dir fehlt nicht X, dir fehlt Y; Anleitung vorher/nachher)",
+ "hook_overlay": "Makler: Eurer Website fehlen\nkeine Fotos. Ihr fehlt ein Button.",
+ "segments": [
+  {
+   "text": "Makler, eurer Website fehlen keine Fotos. Ihr fehlt ein Button.",
+   "keywords": [
+    "Button"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_makler_a_ohne.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Oben eine Begrüßung, darunter die Objektsuche. Das ist für Käufer. Anrufen soll dich aber der Eigentümer.",
+   "keywords": [
+    "Eigentümer"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_makler_a_ohne.mp4",
+     "start": 2.5,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Und der will nur eins wissen: Was ist mein Haus wert?",
+   "keywords": [
+    "Haus",
+    "wert"
+   ],
+   "shots": [
+    {
+     "query": "id:15356"
+    }
+   ]
+  },
+  {
+   "text": "Also genau das auf einen Button. Ganz oben, in einer Farbe, die sonst nirgends vorkommt.",
+   "keywords": [
+    "ganz",
+    "oben"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_makler_hero.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Dahinter ein kurzes Formular mit Ort und Haustyp. Fertig.",
+   "keywords": [
+    "Formular"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_makler_form.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Schreib mir CHECK als Nachricht und hol dir den kostenlosen Guide.",
+   "keywords": [
+    "CHECK"
+   ],
+   "shots": [
+    {
+     "query": "id:142641"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir CHECK",
+  "sub": "Kostenloser Sichtbarkeits-Guide",
+  "button": "Nachricht schreiben"
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "id": "2027-01-06_makler-aufstellen",
+ "stufe": "MOFU",
+ "branche": "Immobilienmakler",
+ "quelle": "Muster lukasbruckmann https://www.instagram.com/reel/DfnL232N8Ls/ (So würde ich ... heute digital aufstellen; Anleitung)",
+ "hook_overlay": "So würde ich ein Maklerbüro\n2027 digital aufstellen.",
+ "segments": [
+  {
+   "text": "So würde ich ein Maklerbüro 2027 digital aufstellen.",
+   "keywords": [
+    "2027"
+   ],
+   "shots": [
+    {
+     "query": "id:15356"
+    }
+   ]
+  },
+  {
+   "text": "Erstens: eine Startseite, die nach dem Hauswert fragt. Nicht nach der Objektsuche.",
+   "keywords": [
+    "Hauswert"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_makler_hero.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Zweitens: Häuser, die du in der Region verkauft hast. Mit echten Fotos.",
+   "keywords": [
+    "verkauft"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_makler_verkauft.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Drittens: dein Ablauf bis zum Notar, Schritt für Schritt.",
+   "keywords": [
+    "Ablauf"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_makler_schritte.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Viertens: ein KI-Chat, der abends antwortet. Und ein CRM, das dich an jeden Rückruf erinnert.",
+   "keywords": [
+    "KI-Chat",
+    "CRM"
+   ],
+   "shots": [
+    {
+     "query": "id:95122"
+    },
+    {
+     "clip": "../clips/beispiel_makler_form.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Willst du das für dein Büro sehen? Schreib mir ENTWURF als Nachricht.",
+   "keywords": [
+    "ENTWURF"
+   ],
+   "shots": [
+    {
+     "query": "id:142641"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir ENTWURF",
+  "sub": "Kostenloser Website-Entwurf",
+  "button": "Nachricht schreiben"
+ }
+}

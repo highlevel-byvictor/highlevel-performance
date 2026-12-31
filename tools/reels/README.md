@@ -27,3 +27,8 @@
 - Neue Beispiel-Seiten: `demo/zimmerei_a.html` (vorher), `demo/zimmerei_b.html` (nachher), `demo/kueche_1..3.html` (drei Button-Varianten). Aufnahme: `node demo/aufnahme2.js SHOTS`, dann `python3 demo/szenen.py SHOTS clips szene1,szene2` (drittes Argument = nur diese Szenen).
 - Pixabay liefert beim Download per Python teils 429. Ausweg: Clip vorher mit curl nach `~/.hlp/cache/px_<id>.mp4` laden, Renderer nimmt dann den Cache. Renders nacheinander, nicht parallel.
 - Ab 18.12.2026 fest eingeplant (draft false, autoPublish true), nicht mehr als Entwurf.
+
+## Stand 31.12.2026 (Woche 5, Sa 02.01. bis Fr 08.01.2027)
+- Neue Beispiel-Seiten: `demo/zimmerei_form_a.html` (altes Kontaktformular), `demo/zimmerei_form_b.html` (drei Fragen + „Projekt anfragen“). Aufnahme: `node demo/aufnahme3.js SHOTS`, dann `python3 demo/szenen.py SHOTS clips zimmerei_form_vorher,zimmerei_form_nachher`.
+- `reel.py`: Pixabay-API bei 429 bis zu sechsmal mit Wartezeit neu versuchen. Clips vorher per curl in `~/.hlp/cache/px_<id>.mp4` laden hilft weiter.
+- Upload auf `tiktok-uploads` ohne Checkout: blobloser Shallow-Fetch, Commit mit temporärem Index (`git read-tree FETCH_HEAD`, `update-index --cacheinfo`, `commit-tree`).

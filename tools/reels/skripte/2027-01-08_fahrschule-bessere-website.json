@@ -1,0 +1,87 @@
+{
+ "id": "2027-01-08_fahrschule-bessere-website",
+ "stufe": "TOFU",
+ "branche": "Fahrschulen",
+ "quelle": "Muster hamzahbuilds https://www.instagram.com/reel/Dfv2tNOATuR/ (Die bessere Website bekommt die Buchung; Meinung + vorher/nachher)",
+ "hook_overlay": "Die bessere Website\nbekommt die Anmeldung.",
+ "segments": [
+  {
+   "text": "Fahrschulen: Die mit der besseren Website bekommt die Anmeldung. Auch wenn ihr besser ausbildet.",
+   "keywords": [
+    "Anmeldung"
+   ],
+   "shots": [
+    {
+     "query": "id:133699"
+    }
+   ]
+  },
+  {
+   "text": "Der Fahrschüler sieht nicht, wie geduldig ihr seid. Er sieht zuerst eure Seite.",
+   "keywords": [
+    "zuerst"
+   ],
+   "shots": [
+    {
+     "query": "id:9490"
+    }
+   ]
+  },
+  {
+   "text": "Hier sucht er den nächsten Kurs.",
+   "keywords": [
+    "sucht"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_fahrschule_vorher_scroll.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Hier steht er ganz oben, mit Button zur Anmeldung.",
+   "keywords": [
+    "ganz",
+    "oben"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_fahrschule_nachher.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Gleiche Ausbildung. Aber nur eine bekommt die Anmeldung.",
+   "keywords": [
+    "eine"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_fahrschule_nachher_scroll.mp4",
+     "start": 1,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Schreib mir CHECK als Nachricht und hol dir den kostenlosen Guide.",
+   "keywords": [
+    "CHECK"
+   ],
+   "shots": [
+    {
+     "query": "id:208770"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir CHECK",
+  "sub": "Kostenloser Sichtbarkeits-Guide",
+  "button": "Nachricht schreiben"
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "id": "2027-01-07_betrieb-2010",
+ "stufe": "BOFU",
+ "branche": "Mittelstand (alle Branchen)",
+ "quelle": "Muster ferry.emirer https://www.instagram.com/reel/DeClRQIseIr/ (Starker Betrieb, Website in 2010 hängengeblieben; Vorher-Nachher + Angebot)",
+ "hook_overlay": "Starker Betrieb.\nWebsite von 2010.",
+ "segments": [
+  {
+   "text": "Ein Betrieb mit richtig guter Arbeit. Nur die Website ist in 2010 stehen geblieben.",
+   "keywords": [
+    "2010"
+   ],
+   "shots": [
+    {
+     "query": "id:214663"
+    },
+    {
+     "clip": "../clips/beispiel_zimmerei_vorher.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Willkommen, eine Leistungsliste, ein Kontakt-Button.",
+   "keywords": [
+    "Leistungsliste"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_zimmerei_vorher_scroll.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Derselbe Betrieb, neu gezeigt: echte Projekte, ein klarer Ablauf, ein Button zur Anfrage.",
+   "keywords": [
+    "neu"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_zimmerei_nachher.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    },
+    {
+     "clip": "../clips/beispiel_zimmerei_geschichte.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Dazu ein KI-Chat für Fragen und ein CRM, in dem jede Anfrage landet.",
+   "keywords": [
+    "KI-Chat",
+    "CRM"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/hlp-website-business-scroll.mp4",
+     "start": 6,
+     "quelle": "eigene Bildschirmaufnahme"
+    }
+   ]
+  },
+  {
+   "text": "Neu gebaut oder aus deiner bestehenden Seite. Den ersten Entwurf siehst du kostenlos, in 24 Stunden.",
+   "keywords": [
+    "kostenlos"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/hlp-website-business-scroll.mp4",
+     "start": 0,
+     "quelle": "eigene Bildschirmaufnahme"
+    }
+   ]
+  },
+  {
+   "text": "Schreib mir ENTWURF als Nachricht.",
+   "keywords": [
+    "ENTWURF"
+   ],
+   "shots": [
+    {
+     "query": "id:204527"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir ENTWURF",
+  "sub": "Kostenloser Website-Entwurf",
+  "button": "Nachricht schreiben"
+ }
+}

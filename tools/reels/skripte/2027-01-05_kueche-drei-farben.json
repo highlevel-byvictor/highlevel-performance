@@ -1,0 +1,88 @@
+{
+ "id": "2027-01-05_kueche-drei-farben",
+ "stufe": "TOFU",
+ "branche": "Küchenstudios",
+ "quelle": "Muster paulxwieg https://www.instagram.com/reel/Dfeug0mRwbV/ (Zwei Grundfarben plus laute Akzentfarbe; Anleitung)",
+ "hook_overlay": "Küchenstudios: Eure Website\nbraucht genau drei Farben.",
+ "segments": [
+  {
+   "text": "Küchenstudios, eure Website braucht genau drei Farben.",
+   "keywords": [
+    "drei",
+    "Farben"
+   ],
+   "shots": [
+    {
+     "query": "id:386567"
+    }
+   ]
+  },
+  {
+   "text": "Zwei ruhige aus euren eigenen Küchen. Zum Beispiel Holz und ein warmes Weiß.",
+   "keywords": [
+    "ruhige"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_kueche_hero.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Und eine laute. Die gibt es nur einmal: auf dem Button für den Beratungstermin.",
+   "keywords": [
+    "Beratungstermin"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_kueche_button.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "So bleiben die Küchen der Star. Und trotzdem sieht jeder sofort, wo es weitergeht.",
+   "keywords": [
+    "Küchen"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_kueche_luft.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Macht den Test am Handy: Findet ihr euren Button in einer Sekunde?",
+   "keywords": [
+    "einer",
+    "Sekunde"
+   ],
+   "shots": [
+    {
+     "query": "id:208770"
+    }
+   ]
+  },
+  {
+   "text": "Schreib mir CHECK als Nachricht und hol dir den kostenlosen Guide.",
+   "keywords": [
+    "CHECK"
+   ],
+   "shots": [
+    {
+     "query": "id:174003"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir CHECK",
+  "sub": "Kostenloser Sichtbarkeits-Guide",
+  "button": "Nachricht schreiben"
+ }
+}

@@ -29,6 +29,9 @@ SZ = {
  "kueche_v1": ("kueche_1", "1", [(0, 0), (6, 40)]),
  "kueche_v2": ("kueche_2", "2", [(0, 0), (6, 40)]),
  "kueche_v3": ("kueche_3", "3", [(0, 0), (6, 40)]),
+ # Woche 5 (02.01. bis 08.01.2027)
+ "zimmerei_form_vorher": ("zimmerei_form_a", "", [(0, 0), (1.5, 0), (4, 420)]),
+ "zimmerei_form_nachher": ("zimmerei_form_b", "", [(0, 0), (1.5, 0), (4, 440)]),
 }
 def badge(letter, p):
     im = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0)); d = ImageDraw.Draw(im)

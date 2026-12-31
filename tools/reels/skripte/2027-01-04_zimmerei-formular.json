@@ -1,0 +1,93 @@
+{
+ "id": "2027-01-04_zimmerei-formular",
+ "stufe": "TOFU",
+ "branche": "Zimmereien",
+ "quelle": "Muster jakob..rankt https://www.tiktok.com/@jakob..rankt/video/7672740953572134177 (Kontaktformular-Fehler; als Anleitung vorher/nachher)",
+ "hook_overlay": "Zimmereien: Euer Kontaktformular\nfragt das Falsche.",
+ "segments": [
+  {
+   "text": "Zimmereien, euer Kontaktformular fragt das Falsche.",
+   "keywords": [
+    "Falsche"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_zimmerei_form_vorher.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Name, E-Mail, Ihre Nachricht. Und dann sitzt der Bauherr vor einem leeren Feld.",
+   "keywords": [
+    "leeren",
+    "Feld"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_zimmerei_form_vorher.mp4",
+     "start": 2.5,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Er weiß nicht, was er schreiben soll. Also schreibt er gar nichts.",
+   "keywords": [
+    "gar",
+    "nichts"
+   ],
+   "shots": [
+    {
+     "query": "id:95122"
+    }
+   ]
+  },
+  {
+   "text": "Stellt ihm drei kurze Fragen: Was planen Sie? Wo steht das Haus? Wann soll es losgehen?",
+   "keywords": [
+    "drei"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_zimmerei_form_nachher.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Antippen statt Aufsatz. Und ihr wisst vor dem Rückruf schon, worum es geht.",
+   "keywords": [
+    "Rückruf"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_zimmerei_form_nachher.mp4",
+     "start": 3.5,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    },
+    {
+     "query": "id:166807"
+    }
+   ]
+  },
+  {
+   "text": "Schreib mir CHECK als Nachricht und hol dir den kostenlosen Guide.",
+   "keywords": [
+    "CHECK"
+   ],
+   "shots": [
+    {
+     "query": "id:168343"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir CHECK",
+  "sub": "Kostenloser Sichtbarkeits-Guide",
+  "button": "Nachricht schreiben"
+ }
+}

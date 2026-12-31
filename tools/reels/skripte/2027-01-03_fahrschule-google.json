@@ -1,0 +1,98 @@
+{
+ "id": "2027-01-03_fahrschule-google",
+ "stufe": "TOFU",
+ "branche": "Fahrschulen",
+ "quelle": "Muster dbwmedia https://www.tiktok.com/@dbwmedia/video/7675994677035781409 (Stell dir vor: Google Platz 1 und keine Anfrage; Story)",
+ "hook_overlay": "Bei Google ganz oben.\nUnd keiner meldet sich an.",
+ "segments": [
+  {
+   "text": "Stell dir vor: Deine Fahrschule steht bei Google ganz oben. Und keiner meldet sich an.",
+   "keywords": [
+    "ganz",
+    "oben"
+   ],
+   "shots": [
+    {
+     "query": "id:202987"
+    }
+   ]
+  },
+  {
+   "text": "Der Siebzehnjährige klickt drauf. Großes Bild. Er scrollt und sucht.",
+   "keywords": [
+    "sucht"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_fahrschule_vorher.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    },
+    {
+     "clip": "../clips/beispiel_fahrschule_vorher_scroll.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Wann ist der nächste Kurs? Steht ganz unten.",
+   "keywords": [
+    "ganz",
+    "unten"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_fahrschule_vorher_scroll.mp4",
+     "start": 2,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Also zurück zu Google. Zur nächsten Fahrschule.",
+   "keywords": [
+    "nächsten"
+   ],
+   "shots": [
+    {
+     "query": "id:9490"
+    }
+   ]
+  },
+  {
+   "text": "Gefunden werden reicht nicht. Die Seite muss sofort zeigen: nächster Kurs, hier anmelden.",
+   "keywords": [
+    "sofort"
+   ],
+   "shots": [
+    {
+     "clip": "../clips/beispiel_fahrschule_nachher.mp4",
+     "start": 0,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    },
+    {
+     "clip": "../clips/beispiel_fahrschule_nachher_scroll.mp4",
+     "start": 1,
+     "quelle": "eigene Beispiel-Website (fiktiv)"
+    }
+   ]
+  },
+  {
+   "text": "Schreib mir CHECK als Nachricht und hol dir den kostenlosen Guide.",
+   "keywords": [
+    "CHECK"
+   ],
+   "shots": [
+    {
+     "query": "id:208770"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "title": "Schreib mir CHECK",
+  "sub": "Kostenloser Sichtbarkeits-Guide",
+  "button": "Nachricht schreiben"
+ }
+}

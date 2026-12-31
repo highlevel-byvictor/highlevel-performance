@@ -82,8 +82,14 @@ def keys(path):
 def http_json(url, data=None, headers=None):
     req = urllib.request.Request(url, data=json.dumps(data).encode() if data is not None else None,
                                  headers={"Content-Type": "application/json", "User-Agent": "Mozilla/5.0 HLP-Reels", **(headers or {})})
-    with urllib.request.urlopen(req, timeout=180) as r:
-        return json.load(r)
+    import time
+    for i in range(6):  # Pixabay 429: warten und neu versuchen
+        try:
+            with urllib.request.urlopen(req, timeout=180) as r:
+                return json.load(r)
+        except urllib.request.HTTPError as e:
+            if e.code != 429 or i == 5: raise
+            time.sleep(10 * (i + 1))
 
 
 def download(url, dest):
@@ -118,7 +124,7 @@ def tts(text, k, cache, speed=1.15):
                              "voice_settings": {"stability": 0.5, "similarity_boost": 0.8, "style": 0.2, "speed": speed}},
                             {"xi-api-key": k["ELEVENLABS_KEY"]})
             break
-        except urllib.error.HTTPError as e:
+        except urllib.request.HTTPError as e:
             last = e.read().decode()[:300]
             out = None
     if not out:
