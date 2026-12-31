@@ -54,12 +54,17 @@ h1{font-size:clamp(36px,3.7vw,56px);max-width:17ch}
 .hero p.lead{color:#333;margin-top:20px;max-width:50ch}
 .hero .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
 .facts{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:34px;padding-top:24px;border-top:1px solid var(--line);font-size:15px;color:var(--gr)}
-.facts b{display:block;font-size:25px;font-weight:800;color:var(--ink);letter-spacing:-.01em;font-variant-numeric:lining-nums}
+.facts b{display:block;white-space:nowrap;font-size:25px;font-weight:800;color:var(--ink);letter-spacing:-.01em;font-variant-numeric:lining-nums}
 .stars{color:#FFA41C;letter-spacing:2px;font-size:17px;text-shadow:0 1px 1px rgba(0,0,0,.18)}
 .hero .ph{position:relative;min-width:0;margin-right:calc(min(0px,(var(--w) - 100vw)/2) - 28px)}
 .hero .ph img{display:block;width:100%;height:auto;aspect-ratio:1.36;object-fit:cover;object-position:50% 40%;border-radius:26px 0 0 26px;box-shadow:0 40px 80px -40px rgba(90,60,10,.55)}
 .hero .ph::before{content:"";position:absolute;left:-16px;top:-16px;width:38%;height:42%;border-left:3px solid var(--ye);border-top:3px solid var(--ye);border-radius:34px 0 0 0;pointer-events:none}
 .glass{position:absolute;left:26px;bottom:-52px;background:rgba(255,255,255,.9);backdrop-filter:blur(14px);border:1px solid var(--line);box-shadow:0 20px 44px -22px rgba(90,60,10,.5);padding:15px 20px;border-radius:18px;max-width:300px;font-size:15px;line-height:1.4;color:var(--gr)}
+.gbadge{position:absolute;left:22px;top:22px;display:flex;align-items:center;gap:14px;background:#fff;padding:13px 20px 13px 18px;border-radius:16px;box-shadow:0 18px 40px -18px rgba(40,25,5,.6);text-decoration:none;color:var(--ink)}
+.gbadge b{font-size:34px;font-weight:800;letter-spacing:-.02em;line-height:1;font-variant-numeric:lining-nums}
+.gbadge span{display:block;line-height:1.15}.gbadge small{display:block;font-size:13.5px;font-weight:600;color:var(--gr);margin-top:3px}
+.st45{position:relative;display:inline-block;font-style:normal;font-size:19px;letter-spacing:2px;color:#ddd3c2;line-height:1}
+.st45::before{content:"★★★★★"}.st45 i{position:absolute;left:0;top:0;width:90%;overflow:hidden;white-space:nowrap;color:#FFA41C;font-style:normal}
 .glass b{display:block;font-size:16.5px;color:var(--ink);margin-bottom:2px}
 /* Schnellwahl */
 .pick{background:var(--sand);padding:0 0 78px}.pick .box{position:relative;z-index:2}
@@ -243,7 +248,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.14);paddin
  header .btn{padding:11px 15px;font-size:14px}
  h1{font-size:clamp(34px,10.4vw,46px)}
  .hero .cta .btn{width:100%}
- .facts{gap:16px 22px}.facts>div{width:calc(50% - 11px)}.facts b{font-size:22px}
+ .facts{gap:12px 14px;flex-wrap:nowrap;justify-content:space-between}.facts b{font-size:21px}.facts{font-size:13.5px}.gbadge{left:12px;top:12px;padding:9px 14px 9px 12px;gap:10px;border-radius:13px}.gbadge b{font-size:26px}.st45{font-size:15px}.gbadge small{font-size:12px}
  .glass{position:static;margin-top:12px;max-width:none;border-radius:14px}
  .hero .w{padding-bottom:30px}.hero .ph{margin:0 -18px}.pick{padding-top:26px}.pick .w{transform:none;margin-bottom:0}
  .pick .box{grid-template-columns:1fr}.pick a{border-left:0}
@@ -314,8 +319,9 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.14);paddin
 <h1>Feuchter Keller? Wir machen ihn dauerhaft dicht.</h1>
 <p class="lead">Trockene Keller, Wände ohne Schimmel und dichte Terrassen. Durch das Eilenz-Prinzip: Wir messen zuerst, woher das Wasser kommt. Erst dann dichten wir ab.</p>
 <div class="cta"><a class="btn go" href="#kontakt">Kostenlos beraten lassen</a><a class="btn line" href="tel:+496501180455"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>+49 6501 180455</a></div>
-<div class="facts"><div><b>1997</b>gegründet</div><div><b>über 2000</b>Projekte</div><div><b>30 km</b>kostenfreies Angebot</div><div><b>4,5 <span class="stars">★★★★★</span></b>bei Google (8 Bewertungen)</div></div></div>
+<div class="facts"><div><b>1997</b>gegründet</div><div><b>über 2000</b>Projekte</div><div><b>30 km</b>kostenfreies Angebot</div></div></div>
 <div class="ph"><img src="img/team.webp" alt="Das Team von Bautenschutz Eilenz" decoding="async">
+<a class="gbadge" href="#stimmen" aria-label="4,5 von 5 Sternen bei Google, 8 Bewertungen"><b>4,5</b><span><i class="st45"><i>★★★★★</i></i><small>8 Bewertungen bei Google</small></span></a>
 <div class="glass"><b>Wir schützen, was Ihnen am wichtigsten ist.</b>Ihr Zuhause. Ehrlich und zuverlässig.</div></div>
 </div></section>
 
