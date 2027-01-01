@@ -57,3 +57,22 @@ html #business h1{font-size:clamp(32px,9.6vw,44px)!important;overflow-wrap:anywh
 html #business h3{overflow-wrap:anywhere;hyphens:auto}
 html #business .btn{letter-spacing:.14em!important;font-size:11.5px!important}
 }
+/* v2: Hero mit Bild der Berufszweige, weich und abgedunkelt; Sterne vorn */
+html #business .b-hero{background:#0B1630!important;isolation:isolate}
+html #business .b-hero::before{content:""!important;display:block!important;position:absolute;inset:-24px;z-index:0;background:url(biz-hero-v3.jpg) 50% 18%/cover no-repeat;filter:blur(7px) saturate(.95) brightness(.78);transform:none;opacity:1}
+html #business .b-hero::after{content:""!important;display:block!important;position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(7,11,22,.86) 0%,rgba(7,11,22,.7) 42%,rgba(7,11,22,.38) 100%),linear-gradient(0deg,rgba(7,11,22,.55),rgba(7,11,22,0) 40%);pointer-events:none}
+html #business .b-hero .hero-bg{display:none!important}
+html #business .b-hero>svg{display:none}
+html #business .b-hero>.wrap{position:relative;z-index:2}
+html #business .b-stars{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:0 0 22px;padding:12px 18px;background:rgba(7,11,22,.72);border:1px solid rgba(255,255,255,.24);color:#F4F2EE;text-decoration:none;backdrop-filter:blur(6px)}
+html #business .b-stars i{font-style:normal;color:#FFA41C;font-size:26px;letter-spacing:3px;line-height:1;text-shadow:0 1px 2px rgba(0,0,0,.35)}
+html #business .b-stars b{font:900 20px/1 Mont,Arial,sans-serif;letter-spacing:-.01em;color:#fff}
+html #business .b-stars span{font:600 10.5px/1.4 Mont,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#C9D1E0}
+html #business .b-hero .eyebrow{display:flex}
+html #business .b-hero .lead{font-size:18px!important;line-height:1.6!important}
+html #business .bv-st,html #business .hlp-quote .st,html #business .bv-score i{color:#FFA41C!important}
+html #business .b-stars{width:max-content;max-width:100%;align-self:flex-start}
+html #business .b-hero::before{filter:blur(5px) saturate(1) brightness(.85)}
+html #business .b-hero::after{background:linear-gradient(90deg,rgba(7,11,22,.84) 0%,rgba(7,11,22,.66) 42%,rgba(7,11,22,.24) 100%),linear-gradient(0deg,rgba(7,11,22,.5),rgba(7,11,22,0) 40%)}
+@media(max-width:700px){html #business .b-hero::after{background:linear-gradient(180deg,rgba(7,11,22,.72),rgba(7,11,22,.86))}html #business .b-stars i{font-size:22px}}
+html #business .b-stars{display:inline-flex!important;width:fit-content!important;justify-self:start!important;align-self:flex-start!important}
