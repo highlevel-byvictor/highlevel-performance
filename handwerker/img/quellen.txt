@@ -1,0 +1,22 @@
+Fotos: Pixabay (Pixabay-Inhaltslizenz, kommerziell nutzbar, keine KI-Bilder)
+elektriker.webp       https://pixabay.com/photos/electrician-electric-electricity-2755682/
+verputzer.webp        https://pixabay.com/photos/man-plaster-wall-labor-chill-home-8076580/
+keller-schimmel.webp  https://pixabay.com/photos/abstract-background-bad-damp-70735/
+maurer.webp           https://pixabay.com/photos/mason-construction-bucket-brick-2492240/
+zimmerer.webp         https://pixabay.com/photos/zimmermann-roof-restore-germany-401605/
+dachdecker.webp       https://pixabay.com/photos/roofer-blanket-artisan-slate-roof-2967759/
+hero-desktop.webp     https://pixabay.com/photos/roofers-roofing-work-wool-2681351/
+hero-mobil.webp       https://pixabay.com/photos/man-roofers-handyman-roof-work-3107306/
+og.jpg                https://pixabay.com/photos/construction-top-carpenter-344801/
+verputzer.webp (neu)  https://pixabay.com/photos/workers-construction-building-6762542/
+g-fliesen.webp        https://pixabay.com/photos/building-tiler-ceramic-tiles-1080596/
+g-sanitaer.webp       https://pixabay.com/photos/plumber-handyman-repair-worker-228010/
+g-dach.webp           https://pixabay.com/photos/roofers-roof-roofing-craft-2891664/
+g-fassade.webp        https://pixabay.com/photos/framework-build-up-painter-house-3404581/
+g-umbau.webp          https://pixabay.com/photos/house-building-conversion-367403/
+g-geruest.webp        https://pixabay.com/photos/housebuilding-maurer-handyman-116286/
+g-elektro.webp        https://pixabay.com/photos/electrician-repair-electricity-1080554/
+g-dachstuhl.webp      https://pixabay.com/photos/construction-top-carpenter-344801/
+g-putz.webp           https://pixabay.com/photos/painting-wall-renovation-arm-3414652/
+g-rohbau.webp         https://pixabay.com/photos/bricklayer-building-construction-4592869/
+band.webp             https://pixabay.com/photos/tools-tool-belt-belt-work-hammer-1183374/
