@@ -113,7 +113,7 @@
       o.append('betreff', 'Bitte bestätigen Sie Ihre Anmeldung'); o.append('headline', 'Fast geschafft' + (vn ? ', ' + vn : '') + '!');
       o.append('text', 'Bitte bestätigen Sie mit einem Klick, dass Sie den Newsletter von High Level Performance erhalten möchten. Danach bekommen Sie alle paar Tage eine kurze E-Mail ' + ((L.l === 'website' || L.l === 'zimmerei') ? 'mit Tipps, wie Ihre Website Anfragen bringt statt nur gut auszusehen.' : 'mit Strategien, die Ihrem Betrieb neue Kunden bringen.'));
       o.append('button', 'Anmeldung bestätigen'); o.append('hinweis', 'Sie haben sich nicht angemeldet? Dann ignorieren Sie diese E-Mail einfach. Ohne Bestätigung tragen wir Sie nicht ein.');
-      o.append('bild', 'https://www.highlevel-performance.de/assets/mail/img/doi.jpg');
+      o.append('bild', 'https://www.highlevel-performance.de/assets/mail/img/doi2.jpg');
       fetch(DOI_HOOK, { method: 'POST', mode: 'no-cors', body: o, keepalive: true });
     }catch(e){}
   }
