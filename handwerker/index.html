@@ -159,18 +159,47 @@ body{padding-bottom:0}.bar{display:none}.sec{padding:120px 0}
 .optgrid{grid-template-columns:1fr 1fr}.optgrid .full{grid-column:1/-1}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tick div{animation:none}.btn{transition:none}}
+
+.stars{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-bottom:22px;padding:12px 18px;background:rgba(7,11,22,.72);border:1px solid rgba(255,255,255,.22);color:#F4F2EE;text-decoration:none;backdrop-filter:blur(6px)}
+.stars i{font-style:normal;color:#FFC83D;font-size:24px;letter-spacing:3px;line-height:1}
+.stars b{font:900 19px/1 var(--h);letter-spacing:-.01em}
+.stars span{font:600 10.5px/1.4 var(--h);letter-spacing:.16em;text-transform:uppercase;color:#C9D1E0}
+.rv-sc{display:grid;gap:14px;margin-top:34px}
+.rv-sc a{display:block;padding:22px 24px;background:var(--ink);color:#F4F2EE;text-decoration:none;border-left:4px solid var(--blue)}
+.rv-sc i{font-style:normal;color:#FFC83D;font-size:22px;letter-spacing:3px;display:block}
+.rv-sc b{font:900 44px/1 var(--h);letter-spacing:-.03em;display:block;margin-top:10px}
+.rv-sc span{font:600 10.5px/1.5 var(--h);letter-spacing:.18em;text-transform:uppercase;color:var(--mut);display:block;margin-top:8px}
+.rv-big{margin:44px 0 0;padding:0 0 0 22px;border-left:4px solid var(--blue);font:900 clamp(24px,3.6vw,40px)/1.08 var(--h);letter-spacing:-.03em;text-transform:uppercase}
+.rv-big cite{display:block;margin-top:14px;font:600 10.5px var(--h);letter-spacing:.18em;color:var(--mutd);font-style:normal}
+.rv-g{display:grid;gap:14px;margin-top:34px}
+.rv-g figure{margin:0;padding:22px 22px 20px;background:#fff;border:1px solid var(--lined);border-top:3px solid var(--blue)}
+.rv-g i{font-style:normal;color:#F5A900;font-size:17px;letter-spacing:2px}
+.rv-g blockquote{margin:12px 0 16px;font-size:16px;line-height:1.55;color:#1B2233}
+.rv-g figcaption{font:600 10.5px var(--h);letter-spacing:.16em;text-transform:uppercase;color:var(--mutd)}
+.rv-g figcaption b{color:var(--ink);margin-right:8px}
+.rv-n{margin-top:22px;font-size:13px;color:var(--mutd);max-width:70ch}
+@media(min-width:761px){.rv-sc{grid-template-columns:repeat(2,minmax(0,300px))}.rv-g{grid-template-columns:repeat(3,1fr)}}
 </style></head><body>
 
 <header class="top"><div class="w"><a href="../" aria-label="High Level Performance, Startseite"><img src="img/logo-hell.webp" width="520" height="226" alt="High Level Performance by Victor"></a><a href="tel:+4915901036387">01590 1036387</a></div></header>
 <main>
 <section class="hero"><picture><source media="(max-width:760px)" srcset="img/hero-mobil.webp"><img src="img/hero-desktop.webp" width="1600" height="1066" alt="" fetchpriority="high"></picture>
-<div class="w"><p class="eye"><i></i>Websites fürs Handwerk</p>
+<div class="w"><a class="stars" href="#stimmen" aria-label="5,0 von 5 Sternen bei Google aus 32 Bewertungen"><i>★★★★★</i><b>5,0 bei Google</b><span>32 Bewertungen · 4,6 auf Trustpilot</span></a><p class="eye"><i></i>Websites fürs Handwerk</p>
 <h1>Damit Kunden zuerst <span class="a">Sie</span> anrufen.</h1>
-<p class="lead">Nicht Ihre Konkurrenz. Wir bauen Ihre neue Website oder bauen Ihre alte um, fit für 2027. Damit sie Aufträge und gute Mitarbeiter bringt. Ihr Entwurf ist in 24 Stunden da. Kostenlos.</p>
+<p class="lead">Nicht Ihre Konkurrenz. Wir bauen Ihre neue Website oder bauen Ihre alte um, fit für 2027. Mit echten Fotos und Videos statt KI. Damit sie Aufträge und gute Mitarbeiter bringt. Ihr Entwurf ist in 24 Stunden da. Kostenlos.</p>
 <div class="cta"><a class="btn" href="#entwurf">Kostenlosen Entwurf anfordern →</a><a class="btn btn-o" href="tel:+4915901036387">Anrufen</a></div>
-<div class="facts"><span><b>24 Std.</b>bis zum Entwurf</span><span><b>0 €</b>bis Sie Ja sagen</span><span><b>Festpreis</b>statt Stundensatz</span></div>
+<div class="facts"><span><b>24 Std.</b>bis zum Entwurf</span><span><b>0 €</b>bis Sie Ja sagen</span><span><b>Festpreis</b>statt Stundensatz</span><span><b>Echt</b>Fotos &amp; Videos statt KI</span></div>
 </div></section>
 <div class="tick" aria-hidden="true"><div><span>Elektriker</span><span>Verputzer</span><span>Maurer</span><span>Zimmerer</span><span>Dachdecker</span><span>Kellersanierung</span><span>Heizung &amp; Sanitär</span><span>Maler</span><span>Fliesenleger</span><span>Tischler</span><span>Elektriker</span><span>Verputzer</span><span>Maurer</span><span>Zimmerer</span><span>Dachdecker</span><span>Kellersanierung</span><span>Heizung &amp; Sanitär</span><span>Maler</span><span>Fliesenleger</span><span>Tischler</span></div></div>
+
+<section class="sec lt" id="stimmen"><div class="w">
+<p class="eye"><b>★★★★★</b> — Bewertungen</p><h2>Fünf Sterne für die Arbeit mit <span class="a">Viktor.</span></h2>
+<p class="sub">So bewerten Kunden die Zusammenarbeit mit Viktor Fehl. Die Stimmen kommen aus seinem Tonstudio Saved Music Productions in Bersenbrück. Gleicher Inhaber, gleicher Anspruch.</p>
+<div class="rv-sc"><a href="https://www.google.com/maps/place/?q=place_id:ChIJgQIfritnt0cRJDx81Oyv-zg" target="_blank" rel="noopener"><i>★★★★★</i><b>5,0</b><span>bei Google · 32 Bewertungen</span></a><a href="https://de.trustpilot.com/review/saved-music-productions.de" target="_blank" rel="noopener"><i>★★★★★</i><b>4,6</b><span>von 5 auf Trustpilot</span></a></div>
+<blockquote class="rv-big">„Top, fachlich kompetent!“<cite>Eugen · Trustpilot</cite></blockquote>
+<div class="rv-g"><figure><i>★★★★★</i><blockquote>„Sehr professionell und kompetent! Sehr lockere Atmosphäre, es wird viel gelacht. Ich werde definitiv wiederkommen!“</blockquote><figcaption><b>Irina W.</b>Google</figcaption></figure><figure><i>★★★★★</i><blockquote>„Er schafft es, meine musikalische Vision glasklar umzusetzen. Gemeinsam haben wir ein Top-Ergebnis erzielt.“</blockquote><figcaption><b>Julian S.</b>Trustpilot</figcaption></figure><figure><i>★★★★★</i><blockquote>„Herz, Freude und leidenschaftlich-fleißiger Einsatz! Der Jung hat einfach Bock.“</blockquote><figcaption><b>Lorenzo D.</b>Google</figcaption></figure><figure><i>★★★★★</i><blockquote>„Wir sind aus Düsseldorf für ein Wochenende ins Studio gekommen und haben alle unsere Tracks geschafft.“</blockquote><figcaption><b>Oh Jerry</b>Trustpilot</figcaption></figure><figure><i>★★★★★</i><blockquote>„Dank Viktor habe ich es geschafft, mich bei Gesangsstellen zu überwinden und viel mehr aus den Songs rauszuholen.“</blockquote><figcaption><b>Nukri O.</b>Trustpilot</figcaption></figure><figure><i>★★★★★</i><blockquote>„Hammer Song, den ich da gemacht habe. Viktor bester Producer!“</blockquote><figcaption><b>Mister Handsome</b>Google</figcaption></figure></div>
+<p class="rv-n">Bewertungen für Saved Music Productions, Stand 01.01.2027. Alle Bewertungen lesen Sie bei <a href="https://www.google.com/maps/place/?q=place_id:ChIJgQIfritnt0cRJDx81Oyv-zg" target="_blank" rel="noopener">Google</a> und <a href="https://de.trustpilot.com/review/saved-music-productions.de" target="_blank" rel="noopener">Trustpilot</a>.</p>
+</div></section>
 
 <section class="sec dk"><div class="w split">
 <div><p class="eye"><b>01</b> — So läuft es ab</p><h2>Erst sehen. <span class="a">Dann</span> entscheiden.</h2><p class="sub">Andere Agenturen verkaufen zuerst und liefern dann. Bei uns sehen Sie Ihre neue Startseite, bevor Sie einen Cent zahlen. Das Video zeigt es in 35 Sekunden.</p></div>
@@ -222,7 +251,7 @@ body{padding-bottom:0}.bar{display:none}.sec{padding:120px 0}
 
 <section class="sec dk"><div class="w">
 <p class="eye"><b>07</b> — Was Ihre Website kann</p><h2>Eine Website, die für Sie <span class="a">arbeitet.</span></h2>
-<div class="feat"><div><i>01</i><p><b>Bringt Aufträge</b><span>Ihre Leistungen in der Sprache Ihrer Kunden. Mit klaren Knöpfen für Anfrage und Anruf.</span></p></div><div><i>02</i><p><b>Bringt Mitarbeiter</b><span>Karriereseite mit Kurzbewerbung. Ohne Anschreiben, ohne Lebenslauf.</span></p></div><div><i>03</i><p><b>Wird bei Google gefunden</b><span>Aufgebaut für Ihre Region und Ihr Gewerk.</span></p></div><div><i>04</i><p><b>Stark auf dem Handy</b><span>Lädt schnell und lässt sich mit dem Daumen bedienen.</span></p></div><div><i>05</i><p><b>Keine Anfrage geht unter</b><span>Jede Anfrage kommt sofort bei Ihnen an. Auch wenn Sie auf dem Gerüst stehen.</span></p></div><div><i>06</i><p><b>Alles aus einer Hand</b><span>Texte, Aufbau, Technik, Rechtstexte. Festpreis und 24/7 Support.</span></p></div><div><i>07</i><p><b>Neu gebaut oder umgebaut</b><span>Sie haben schon eine Website? Wir bauen sie um und bringen sie auf den Stand von 2027.</span></p></div><div><i>08</i><p><b>KI-Assistent rund um die Uhr</b><span>Beantwortet Kundenfragen auch nachts und am Wochenende. Auf Wunsch nimmt ein KI-Telefon Anrufe an.</span></p></div><div><i>09</i><p><b>CRM: alle Anfragen an einem Ort</b><span>Jede Anfrage wird gesammelt. Sie sehen, wer angefragt hat und was noch offen ist.</span></p></div><div><i>10</i><p><b>Mit Social Media verknüpft</b><span>Instagram und Facebook sind eingebunden. Ihre Kanäle und Ihre Website arbeiten zusammen.</span></p></div></div>
+<div class="feat"><div><i>01</i><p><b>Bringt Aufträge</b><span>Ihre Leistungen in der Sprache Ihrer Kunden. Mit klaren Knöpfen für Anfrage und Anruf.</span></p></div><div><i>02</i><p><b>Bringt Mitarbeiter</b><span>Karriereseite mit Kurzbewerbung. Ohne Anschreiben, ohne Lebenslauf.</span></p></div><div><i>03</i><p><b>Wird bei Google gefunden</b><span>Aufgebaut für Ihre Region und Ihr Gewerk.</span></p></div><div><i>04</i><p><b>Stark auf dem Handy</b><span>Lädt schnell und lässt sich mit dem Daumen bedienen.</span></p></div><div><i>05</i><p><b>Keine Anfrage geht unter</b><span>Jede Anfrage kommt sofort bei Ihnen an. Auch wenn Sie auf dem Gerüst stehen.</span></p></div><div><i>06</i><p><b>Alles aus einer Hand</b><span>Texte, Aufbau, Technik, Rechtstexte. Festpreis und 24/7 Support.</span></p></div><div><i>07</i><p><b>Neu gebaut oder umgebaut</b><span>Sie haben schon eine Website? Wir bauen sie um und bringen sie auf den Stand von 2027.</span></p></div><div><i>08</i><p><b>KI-Assistent rund um die Uhr</b><span>Beantwortet Kundenfragen auch nachts und am Wochenende. Auf Wunsch nimmt ein KI-Telefon Anrufe an.</span></p></div><div><i>09</i><p><b>CRM: alle Anfragen an einem Ort</b><span>Jede Anfrage wird gesammelt. Sie sehen, wer angefragt hat und was noch offen ist.</span></p></div><div><i>10</i><p><b>Echte Fotos und Videos statt KI</b><span>Auf Ihre Seite kommen Bilder und Videos von Ihrem Betrieb und Ihren Baustellen. Keine KI-Bilder.</span></p></div><div><i>11</i><p><b>Mit Social Media verknüpft</b><span>Instagram und Facebook sind eingebunden. Ihre Kanäle und Ihre Website arbeiten zusammen.</span></p></div></div>
 </div></section>
 <div class="rule"></div>
 
