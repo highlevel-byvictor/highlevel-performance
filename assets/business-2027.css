@@ -76,3 +76,5 @@ html #business .b-hero::before{filter:blur(5px) saturate(1) brightness(.85)}
 html #business .b-hero::after{background:linear-gradient(90deg,rgba(7,11,22,.84) 0%,rgba(7,11,22,.66) 42%,rgba(7,11,22,.24) 100%),linear-gradient(0deg,rgba(7,11,22,.5),rgba(7,11,22,0) 40%)}
 @media(max-width:700px){html #business .b-hero::after{background:linear-gradient(180deg,rgba(7,11,22,.72),rgba(7,11,22,.86))}html #business .b-stars i{font-size:22px}}
 html #business .b-stars{display:inline-flex!important;width:fit-content!important;justify-self:start!important;align-self:flex-start!important}
+html #business .b-stars span,html #business .b-stars b,html #business .b-stars i{flex:0 0 auto!important;width:auto!important;display:inline-block!important;margin:0!important}
+@media(min-width:701px){html #business .b-stars{flex-wrap:nowrap!important;gap:12px}html #business .b-stars span{font-size:10px;letter-spacing:.12em;white-space:nowrap}}
