@@ -1,0 +1,59 @@
+/* Business-Seite im Stil der Handwerker-Landingpage (01.01.2027). Nur Gestaltung: keine Texte, keine Bilder. Rückweg: Link in business/index.html entfernen. */
+@font-face{font-family:Mont;font-weight:500;font-display:swap;src:url(../handwerker/fonts/montserrat-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Mont;font-weight:600;font-display:swap;src:url(../handwerker/fonts/montserrat-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Mont;font-weight:800;font-display:swap;src:url(../handwerker/fonts/montserrat-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:Mont;font-weight:900;font-display:swap;src:url(../handwerker/fonts/montserrat-latin-900-normal.woff2) format("woff2")}
+html #business{--b-bg:#F4F2EE;--b-ink:#070B16;--b-muted:#4A5468;--b-line:rgba(7,11,22,.14);--b-volt:#38C8FF;--f-brand:Mont,"Helvetica Neue",Arial,sans-serif;--k-ink:#070B16;--k-cream:#F4F2EE}
+html #business h1,html #business h2,html #business h3{font-family:Mont,"Helvetica Neue",Arial,sans-serif!important;font-weight:900!important;text-transform:uppercase;letter-spacing:-.035em!important;line-height:1!important}
+html #business h3{letter-spacing:-.02em!important;line-height:1.08!important}
+html #business .eyebrow{font:600 11px/1.4 Mont,Arial,sans-serif!important;letter-spacing:.24em!important;text-transform:uppercase}
+/* Knöpfe: rund, Versalien */
+html #business .btn{border-radius:14px!important;font:600 12.5px/1.2 Mont,Arial,sans-serif!important;letter-spacing:.18em!important;text-transform:uppercase;min-height:54px;padding-inline:26px}
+html #business .btn-blue{background:#1877F2;box-shadow:0 0 0 1px rgba(56,200,255,.25),0 14px 40px rgba(24,119,242,.45)}
+/* Kästen: eckig */
+html #business :is(.ak-grid,.bz-ck-box,.plans-addon,.nx-g-box,.bz-tip,.contact,.rvf-box,.nl-box,.svc,.plan,.bz-fw-col,.nx-vn-col,.spot-box,.bz-hb-answer,.ak-card,.nx-pic,.ak-gs,.bz-ew-card,.sys-step,.bz-ab-pic,.bz-proof,.ref,.ref-logo,.hs-card,.tm,.wu-win,.hlp-quote figure,.nx-stats>div,.bz-ck form,.contact form,.nx-firms li,.bz-ab-row li),html #business :is(.svc,.sys-step,.tm,.bz-ew-card,.bz-ab-pic,.hs-card,.nx-pic,.ref,.spot-box) img,html #business :is(.svc,.sys-step,.tm,.bz-ew-card,.hs-card,.spot-box) video{border-radius:0!important}
+html #business :is(input:not([type=radio]):not([type=checkbox]),select,textarea,.bz-ck label){border-radius:0!important}
+html #business figure.bv{border-radius:18px!important}
+/* Dunkle Flächen: Kopf, Hero, Fuß */
+html #business .b-nav{background:rgba(7,11,22,.92);border-bottom:1px solid rgba(255,255,255,.12)}
+html #business .b-nav a,html #business .b-nav .logo,html #business .b-nav nav a{color:#F4F2EE}
+html #business .b-hero{background:#070B16!important;color:#F4F2EE}
+html #business .b-hero h1{color:#F4F2EE}
+html #business .b-hero h1 em{color:#38C8FF}
+html #business .b-hero .lead,html #business .b-hero p{color:#C9D1E0}
+html #business .b-hero .btn-ghost{background:transparent;color:#F4F2EE;border:1.5px solid rgba(244,242,238,.75)}
+html #business .b-foot{background:#070B16;color:#9AA6BD;margin-top:0}
+html #business .b-foot a{color:#C9D1E0}
+/* Grundfläche Creme, Karten weiß */
+html #business{background:#F4F2EE!important}
+html #business .b-nav{background:rgba(7,11,22,.94)!important;border-bottom:1px solid rgba(255,255,255,.12)!important}
+html #business .b-nav nav a,html #business .b-nav .logo,html #business .b-nav .logo *{color:#F4F2EE!important}
+html #business .b-nav nav a:hover{color:#38C8FF!important}
+html #business .b-hero .lead,html #business .b-hero .lead *{color:#DDE3EE!important}
+html #business .b-hero .lead strong,html #business .b-hero .lead b{color:#fff!important}
+html #business .b-hero .eyebrow{color:#9AA6BD!important}
+html #business .b-hero .note,html #business .b-hero .note *,html #business .b-hero .bz-hero-ck,html #business .b-hero .bz-hero-ck *{color:#C9D1E0!important}
+/* Dunkler Abschnitt: System */
+html #business #b-system{background:#070B16!important}
+html #business #b-system .sec-head h2{color:#F4F2EE!important}
+html #business #b-system .sec-head p{color:#C9D1E0!important}
+html #business #b-system .eyebrow{color:#38C8FF!important}
+html #business .sec-head h2 em,html #business h2 em{color:#1877F2;font-style:normal}
+html #business #b-system h2 em{color:#38C8FF}
+
+/* Abschnitte ohne eigene weiße Fläche, damit Creme durchgeht */
+html #business :is(.sec,.refs,.hlp-quote,.nx-ctabar,.b-nl,.rvf-sec,.bv-sec,.nx-about,.nx-vn,.nx-garantie,.team,.bz-fw,.bz-ab,.bz-check,.hs-stories,.bz-hb){background-color:transparent!important;background-image:none!important}
+html #business #b-system{background:#070B16!important}
+html #business #b-system .sys-bg{display:none!important}
+html #business #b-system::before,html #business #b-system::after{display:none!important}
+html #business :is(.sys-step,.sys-step.bz-pic,.bz-step-img,.bz-step-img img,.sys-step img){border-radius:0!important}
+html #business #b-system{-webkit-mask-image:none!important;mask-image:none!important}
+html #business .nx-stats{background:transparent!important}
+html #business .nx-stats .wrap>div,html #business .nx-firms>div,html #business .nx-firms>div img{border-radius:0!important}
+html #business .nx-stats .wrap>div{background:#fff;border:1px solid rgba(7,11,22,.14)}
+@media(max-width:700px){
+html #business h2{font-size:clamp(25px,7.4vw,34px)!important;overflow-wrap:anywhere;hyphens:auto}
+html #business h1{font-size:clamp(32px,9.6vw,44px)!important;overflow-wrap:anywhere}
+html #business h3{overflow-wrap:anywhere;hyphens:auto}
+html #business .btn{letter-spacing:.14em!important;font-size:11.5px!important}
+}
